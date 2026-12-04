@@ -1,6 +1,52 @@
 # Version History
 Track the evolution of Pixel Pulse. Here you'll find a detailed log of new features, improvements, and fixes for each version.
 
+## Version 1.26.0 Beta 3
+*(Released November 10, 2026)*
+
+Version 1.26.0 Beta 3 introduces a complete manual backup and restoration flow for Pixel Pulse+ settings across both Phone and Wear OS, complete with a 30-day post-reactivation retention window. Alongside this user-facing upgrade, we've unified our Plus entitlement architecture around a single cross-platform provider, resolved critical Wear OS JWT synchronization and R8 reflection issues, polished top-bar branding across adaptive layouts, and aligned the Wear OS target SDK with Android SDK 37.
+
+#### 📱 Phone
+
+* **New Additions: Pixel Pulse+ Settings Backup & Restore:** Full manual control over restoring your saved premium preferences when returning to Plus.
+  * **30-Day Retention Window:** Added `PlusBackupInfo` and a reactive `backupInfoFlow` in `PlusSettingsBackupManager`, introducing a 30-day post-reactivation restore window, automatic expiration purging, and lifecycle hooks in `SubscriptionLifecycleManager` to trigger the Welcome Back flow whenever a valid backup exists.
+  * **Restore Banner & Bottom Sheet:** Added a dismissible `RESTORE_PLUS_BACKUP` banner in Settings (which can be dismissed without deleting the underlying backup) alongside a dedicated restoration entry in `AccountManagementSection` across both compact and expanded `UserExperienceScreen` layouts.
+  * **Interactive Restore UI:** Built `RestorePlusBackupBottomSheet`, displaying the backup creation date, remaining retention days, and clear Restore or Discard actions.
+  * **Global Localization:** Added complete translations across all supported language locales for backup banners, restoration sheets, expiration countdowns, and action buttons.
+
+* **UI & UX Polish: Unified Branding & Top Bar Architecture:** Cleaner visual identity and reduced UI boilerplate across primary screens.
+  * **Adaptive `AppBrandIcon`:** Introduced a colored `AppBrandIcon` with shared sizing and adaptive launcher foreground scaling (`1.6f`) across the top bar and navigation rail. Added `LocalIsNavRailVisible` so `PixelPulseTopBar` automatically suppresses its leading brand icon when the navigation rail is visible on expanded screens, preventing icon duplication.
+  * **Smooth Top Bar Transitions:** Refactored `PixelPulseTopBar` slots into dedicated composables with fluid transitions between `TopBarStatusIndicator`, `AppBrandIcon`, and empty leading states, enabling the brand icon across `MeterScreen`, `HistoryListScaffold`, and `ExposureScreen`.
+  * **Centralized Status Handling:** Created `AppStatusTopBarGroup` to encapsulate `PixelPulseTopBar`, `rememberUniversalTopBarState`, `StatusModalSheet`, and `BackupProgressSheet`, eliminating duplicated top-bar state boilerplate across core screens.
+
+* **Core & Architecture: Unified `PlusEntitlementProvider`:** Standardized entitlement validation as the single source of truth across the entire app.
+  * **Cross-Module Entitlement Interface:** Introduced `PlusEntitlementProvider` in `:shared` exposing `isPlusUserFlow`. Implemented it in `PlusFeatureGuard` (combining online Play Billing with offline RS256 JWT validation) and bound it via Hilt in `AppModule`.
+  * **Decoupled Preference Gating:** Removed legacy `IS_PLUS_USER_CACHED` and 30-day grace period checks from `UserPreferencesRepository.backgroundStyleFlow`, delegating premium style gating exclusively to `PlusFeatureGuard` and exposing `plusStatusLastSyncTimestampFlow` directly.
+  * **Unified Worker & Sync Consumers:** Migrated `RoutineInsightWorker`, `BootReceiver`, `PlusStatusSyncManager`, `SubscriptionCheckWorker`, and `WearableDataListenerService` to evaluate entitlement state through `PlusEntitlementProvider`.
+
+* **Fixes & Stability: Billing Persistence & JWT Revocation:**
+  * **Sync Metadata Ordering:** Fixed an ordering issue in `BillingClientManager.queryPurchases()` so purchase dates, cached states, and JWT revocations are persisted *before* triggering `SubscriptionLifecycleManager`, ensuring Wear OS sync broadcasts always carry up-to-date metadata.
+  * **Stale Offline Token Cleanup:** `BillingClientManager` now immediately clears stored JWT tokens when Google Play confirms no active purchase, preventing expired or refunded offline tokens from granting access. Initialized offline state transitions directly through `JwtOfflineValidator`.
+
+#### ⌚ Wear OS
+
+* **New Additions: On-Watch Plus Settings Backup & Restore:** Manage and restore your saved Plus preferences directly from your wrist.
+  * **Manual Restore Screen (`RestorePlusBackupScreen`):** Created a dedicated Wear OS screen displaying the backup creation date, remaining retention days in the 30-day window, a primary restore `EdgeButton`, and a secondary discard action.
+  * **User Experience Integration:** Registered `Screen.RestorePlusBackup` in `AppDestinations` and `AppNavHost`, injected `SubscriptionLifecycleManager` and `PlusSettingsBackupManager` into `WearSettingsViewModel`, and added a conditional tonal restore button to `UserExperienceScreen` whenever an unexpired backup is available.
+  * **Global Localization:** Inherited all new multi-language translations for backup restoration screens, countdowns, and actions from the shared module.
+
+* **Core & Architecture: Unified Entitlements & Uniform Verification:**
+  * **Unified `PlusEntitlementProvider`:** Implemented `PlusEntitlementProvider` in `WearPlusFeatureGuard` (backed by offline RS256 JWT validation), bound it via Hilt in `WearAppModule`, and migrated `WearExposureViewModel`, `WearableDataListenerService`, `RoutineInsightWorker`, `BootReceiver`, `NoiseBudgetComplicationService`, `Last24hTileService`, and `NoiseBudgetTileService` to consume it.
+  * **Reactive JWT Lifecycle Transitions:** Updated `WearMainViewModel` to observe `wearPlusFeatureGuard.isPlusUserFlow` and trigger `SubscriptionLifecycleManager.onPurchaseStatusChanged()` on Plus state transitions, while modernizing legacy `TimeUnit` delays to Kotlin's `Duration` API.
+  * **Uniform Offline App Verification:** Removed debug build bypasses from `checkOfflineAppVerification()` in `WearMainViewModel` so offline installer integrity checks run consistently across all build configurations.
+
+* **Fixes & Stability: Wear JWT Sync & R8 Safety:**
+  * **UTF-8 JWT Message Decoding Fix:** Fixed `WearableDataListenerService.onMessageReceived()` to properly decode UTF-8 JWT replies instead of reading a legacy 1-byte boolean payload. Updated `handlePlusStatusUpdate()` to persist `DATA_KEY_SIGNED_TOKEN`, `DATA_KEY_PURCHASE_DATE`, and `plusStatusLastSyncTimestamp`, and cleanly clear them upon Plus revocation.
+  * **Removed R8-Unsafe Reflection:** Replaced reflection in `WearSettingsViewModel.lastPlusSyncTimestamp` with the direct `userPreferencesRepository.plusStatusLastSyncTimestampFlow` stream.
+
+* **Build & Dependencies:**
+  * **Android SDK 37 Alignment:** Updated Wear OS `targetSdk` from `36` to `37` to align with the mobile module.
+
 ## Version 1.26.0 Beta 2
 *(Released October 29, 2026)*
 
