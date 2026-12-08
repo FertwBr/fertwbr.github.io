@@ -1,6 +1,45 @@
 # Version History
 Track the evolution of Pixel Pulse. Here you'll find a detailed log of new features, improvements, and fixes for each version.
 
+### Version 1.26.0 Beta 4
+*(Released November 15, 2026)*
+
+Version 1.26.0 Beta 4 is a deep under-the-hood engineering release focused on architectural modularity, aggressive APK size reduction, and runtime stability across both Phone and Wear OS. By decomposing the monolithic preferences layer into domain-scoped repositories, switching native C++ linking to static STL, and enforcing strict resource shrinking and cache caps, this update lays a leaner, faster, and more resilient foundation for the upcoming stable release.
+
+#### 📱 Phone
+* **Core & Architecture:** Major structural refactoring of the preferences and data layer to improve maintainability, type safety, and crash resilience.
+  * **Domain-Scoped Preference Repositories:** Decomposed the monolithic `UserPreferencesRepository` into six focused, single-responsibility repositories: `AppPreferencesRepository`, `SubscriptionPreferencesRepository`, `MeterPreferencesRepository`, `MonitoringPreferencesRepository`, `SyncAndBackupPreferencesRepository`, and `WearPreferencesRepository`. `UserPreferencesRepository` now acts as a pure, backwards-compatible facade with zero breaking changes to existing callers or persisted keys.
+  * **Centralized DataStore Safety & Serialization:** Centralized DataStore access in `DataStoreExtensions.kt` with a `ReplaceFileCorruptionHandler` and reusable helpers (`safeData`, `observeValue`, `observeNullableValue`, `observeEnum`, `setValue`). All preference flows now consistently handle `IOException` and safe enum deserialization, eliminating direct `dataStore.data` reads and unguarded `ThemeSetting.valueOf` calls. Cooldown map serialization logic was also extracted into `PreferencesSerializers.kt`.
+  * **Package Reorganization & Domain Model Separation:** Relocated `UserPreferencesRepository` to `shared.data.preferences` and moved the `ThemeSetting` enum into its own dedicated file under `shared.domain.model` to cleanly separate domain models from data repository definitions. Updated all module imports and corrected KDoc references (`MeterActionType.Companion.DEFAULT_LAYOUT`).
+* **Performance & Build Optimization:** Extensive build-pipeline, native library, and storage optimizations to shrink the APK footprint and prevent unbounded disk growth.
+  * **Static Native STL Linking & Dependency Pruning:** Switched native library linking (`pixelpulse-shared`) from `c++_shared` to `c++_static` (`-static-libstdc++`), completely eliminating `libc++_shared.so` across all ABIs. Removed unused `commons-math3`, `coil-compose`, and `firebase-appcheck-debug` dependencies from the shared module so they are no longer transitively bundled.
+  * **Centralized Scoped R8 Consumer Rules:** Added `consumer-rules.pro` to the shared module with targeted keep rules for Room database entities, backup models, Moshi JSON types, and shared enums, allowing release builds to inherit precise rules without broad package-wide keep directives.
+  * **Resource Shrinking, Locale Filtering & Debug App Check Isolation:** Enabled `isShrinkResources` in release builds, configured `localeFilters` and safe packaging resource excludes in `app/build.gradle.kts`, moved `firebase-appcheck-debug` to `debugImplementation`, and isolated `DebugAppCheckProviderFactory` into the debug source set.
+  * **ProGuard Cleanup & Release Log Stripping:** Removed duplicate ProGuard rules in favor of `shared/consumer-rules.pro`, added explicit protection for app enums and OSS Licenses, and configured R8 to strip Timber verbose and debug log calls in release builds.
+  * **Coil Disk Cache Cap & WorkManager Pruning:** Implemented `ImageLoaderFactory` in `PixelPulseApplication` to cap Coil's disk cache at 8 MB, automatically trimming oversized caches on existing installs. Added startup pruning for completed WorkManager entries to prevent database bloat and restricted release WorkManager logs to errors only.
+  * **Obsolete Asset Removal:** Deleted the unused `img_whats_new_generic.png` drawable resource from the app module.
+* **UI & UX Polish:** Fine-tuned visual alignment in the top app bar.
+  * **App Brand Icon Scaling:** Lowered `DEFAULT_APP_ICON_SCALE` in `AppBrandIcon` from `1.6f` to `1.25f` so the brand icon aligns cleanly within standard top bar icon bounds.
+* **Fixes & Stability:** Hardened file logging to eliminate memory and concurrency risks.
+  * **Thread-Safe `FileLogger` with Automatic Tail Trimming:** Enforced a strict 512 KB maximum size on `app_debug_log.txt` with automatic tail truncation down to 256 KB on startup and writes, safely cleaning up oversized logs from older versions without OOM risk. Synchronized all file I/O using a `Mutex` and a thread-safe `DateTimeFormatter`.
+
+#### ⌚ Wear OS
+* **Core & Architecture:** Major structural refactoring of the shared preferences and data layer to improve maintainability, type safety, and crash resilience on the watch.
+  * **Domain-Scoped Preference Repositories:** Decomposed the monolithic `UserPreferencesRepository` into six focused, single-responsibility repositories: `AppPreferencesRepository`, `SubscriptionPreferencesRepository`, `MeterPreferencesRepository`, `MonitoringPreferencesRepository`, `SyncAndBackupPreferencesRepository`, and `WearPreferencesRepository`. `UserPreferencesRepository` now acts as a pure, backwards-compatible facade with zero breaking changes to existing callers or persisted keys.
+  * **Centralized DataStore Safety & Serialization:** Centralized DataStore access in `DataStoreExtensions.kt` with a `ReplaceFileCorruptionHandler` and reusable helpers (`safeData`, `observeValue`, `observeNullableValue`, `observeEnum`, `setValue`). All preference flows now consistently handle `IOException` and safe enum deserialization, eliminating direct `dataStore.data` reads and unguarded `ThemeSetting.valueOf` calls. Cooldown map serialization logic was also extracted into `PreferencesSerializers.kt`.
+  * **Package Reorganization & Domain Model Separation:** Relocated `UserPreferencesRepository` to `shared.data.preferences` and moved the `ThemeSetting` enum into its own dedicated file under `shared.domain.model` to cleanly separate domain models from data repository definitions. Updated all module imports and corrected KDoc references (`MeterActionType.Companion.DEFAULT_LAYOUT`).
+* **Performance & Build Optimization:** Targeted Wear OS asset compression, build-pipeline tightening, and background database maintenance to minimize watch storage usage.
+  * **Static Native STL Linking & Dependency Pruning:** Switched native library linking (`pixelpulse-shared`) from `c++_shared` to `c++_static` (`-static-libstdc++`), completely eliminating `libc++_shared.so` across all ABIs. Removed unused `commons-math3`, `coil-compose`, and `firebase-appcheck-debug` dependencies from the shared module so they are no longer transitively bundled.
+  * **Centralized Scoped R8 Consumer Rules:** Added `consumer-rules.pro` to the shared module with targeted keep rules for Room database entities, backup models, Moshi JSON types, and shared enums, allowing release builds to inherit precise rules without broad package-wide keep directives.
+  * **WebP Conversion for Tile & Widget Previews:** Migrated all Wear OS tile previews (`tile_preview_budget`, `tile_preview_current`, `tile_preview_history`) and large/small widget previews (current, last, and noise) from PNG to WebP format, significantly reducing APK size and optimizing watch resource storage.
+  * **Resource Shrinking, Locale Filtering & Debug App Check Isolation:** Enabled `isShrinkResources` in Wear release builds, configured `localeFilters` and safe packaging resource excludes, moved `firebase-appcheck-debug` to `debugImplementation`, and isolated `DebugAppCheckProviderFactory` into the debug source set.
+  * **Startup WorkManager Pruning & Tightened Logging:** Added asynchronous pruning of completed WorkManager entries on Wear OS startup to prevent database growth across updates, and restricted release WorkManager logs to errors only.
+* **Fixes & Stability:** Resolved dependency injection, logging, and string resource issues.
+  * **Thread-Safe `FileLogger` with Automatic Tail Trimming:** Enforced a strict 512 KB maximum size on `app_debug_log.txt` with automatic tail truncation down to 256 KB on startup and writes, safely cleaning up oversized logs from older versions without OOM risk. Synchronized all file I/O using a `Mutex` and a thread-safe `DateTimeFormatter`.
+  * **Hilt Dependency Injection Cleanup:** Removed the stale manual `UserPreferencesRepository` provider in `WearAppModule`, allowing Hilt to construct it automatically via constructor injection with its new domain-scoped preference repositories instead of manually passing `Context`.
+  * **Missing String Resource:** Added the `backup_found_label` string resource to Wear OS `strings.xml`.
+
+
 ## Version 1.26.0 Beta 3
 *(Released November 10, 2026)*
 
