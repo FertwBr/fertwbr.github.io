@@ -1,40 +1,47 @@
 # Elevate Your Experience with Pixel Measure+ {: data-toc-key="top" }
 
-Upgrade to Pixel Measure+ with a **simple one-time purchase** and unlock a suite of professional-grade tools. Transform Pixel Measure from a quick measuring tape into a comprehensive spatial mapping and architectural companion.
+Core AR measurements in **Pixel Measure** are—and will stay—**free, unlimited, offline, and 100% ad-free**. Upgrading to **Pixel Measure+** unlocks optional personalization extras, gives you early access to upcoming Plus tools, and directly supports independent development so the app can stay free of ads and trackers.
 
 ## The Plus Advantage: What You Unlock {: data-toc-key="features" }
 
 | Feature | Description |
 | :--- | :--- |
-| <md-icon>all_inclusive</md-icon> **Unlimited History** | **Infinite Storage:** Break past the free tier limits. Save, organize, and revisit as many room layouts and measurements as you need without restriction. |
-| <md-icon>picture_as_pdf</md-icon> **Professional PDF Exports** | **Share with Pros:** Generate high-quality PDF reports of your measured rooms, including dimension lists and wireframe overviews, perfect for contractors and interior designers. |
-| <md-icon>table_chart</md-icon> **Raw CSV Data Export** | **Your Data, Your Rules:** Export the raw coordinate data and measurements of your sessions to a CSV file for advanced spreadsheet analysis or 3D modeling imports. |
-| <md-icon>view_in_ar</md-icon> **Custom 3D Objects** | **Will it fit?:** Create and save a personal library of custom-sized 3D bounding boxes. Drop them into your AR view to test if multiple pieces of furniture will fit your space. |
-| <md-icon>palette</md-icon> **Premium Themes** | **Make it Yours:** Access exclusive Material You color themes. Enable the **Pure AMOLED Black** mode to save significant battery life during heavy camera use. |
-| <md-icon>block</md-icon> **Ad-Free Workspace** | **Zero Distractions:** Enjoy a completely uninterrupted, ad-free experience, allowing you to focus entirely on mapping your environment safely. |
-| <md-icon>rocket_launch</md-icon> **Support Development** | **Indie Dev:** Your purchase directly funds ongoing improvements, AR algorithm optimizations, and the creation of powerful new features. Thank you for supporting independent software! |
+| <md-icon>palette</md-icon> **Exclusive Themes & Pure Black AMOLED** | Customize the entire interface with curated Material 3 color palettes (*Pixel Blue*, *Emerald*, *Sunset*, *Royal Purple*, *Crimson*, *Ocean*, *Sakura*, *Earth*) plus true-black **AMOLED** dark mode for OLED battery savings. |
+| <md-icon>vibration</md-icon> **Custom Haptic Intensity** | Dial in tactile feedback strength (**Light**, **Medium**, or **Strong**) across point placement, magnetic snapping, angle locks, and UI controls. |
+| <md-icon>auto_awesome</md-icon> **Upcoming Plus Extras** | Get access to upcoming Plus capabilities as they launch on our roadmap—including visual measurement cards, professional exports, and home screen widgets. |
+| <md-icon>backup</md-icon> **30-Day Local Settings Backup** | Automatically saves a local on-device backup of your Plus preferences if access is ever paused, giving you 30 days to restore your setup upon reactivating. |
+| <md-icon>favorite</md-icon> **Support Indie Development** | Directly fund ongoing AR math optimizations, Android SDK updates, and new features while helping keep the core app 100% ad-free for everyone. |
 
 ## Compare Editions {: data-toc-key="comparison" }
 
-| Feature | Free | Plus |
+| Feature | Standard (Free) | Pixel Measure+ |
 | :--- | :--- | :--- |
-| Real-time AR Measurement | Included | Included |
-| Area & Shape Tools | Included | Included |
-| Basic History Saves | Limited (3) | **Unlimited** |
-| **PDF Report Generation** | X | **Included** |
-| **CSV Data Export** | X | **Included** |
-| **Custom 3D Object Library** | X | **Included** |
-| **AMOLED Black Theme** | X | **Included** |
-| Ad-Free & Privacy Focused | Included | Included |
+| **100% Ad-Free & Offline Processing** | Included | Included |
+| Unlimited Real-Time AR Distance & Multi-Segment Paths | Included | Included |
+| Floor & Wall Detection (with ARCore Depth Support) | Included | Included |
+| Smart Angle Snap (0°, 90°, 180°) & Magnetic Point Welding | Included | Included |
+| 3D Volume Extrusion (Push / Pull) & Snapshot Undo | Included | Included |
+| Flexible Units, Regional Formats & Single Unit Mode | Included | Included |
+| Dynamic Material You & Night Vision (Red Light) Theme | Included | Included |
+| **Exclusive Color Palettes & Pure Black AMOLED** | — | **Included** |
+| **Custom Haptic Intensity (Light / Medium / Strong)** | Light Only | **Full Control** |
+| **Upcoming Plus Extras (Exports, Visual Cards, Widgets)** | — | **Included** |
+| **30-Day Local Plus Settings Backup** | — | **Included** |
+| **Support Independent Ad-Free Development** | — | **Included** |
 
 ## Frequently Asked Questions {: data-toc-key="faq" }
 
 | Question | Answer |
 | :--- | :--- |
-| **Is this a subscription?** | No. Pixel Measure+ is a one-time purchase. You pay once and own it forever, including future updates. |
-| **Can I use it on multiple devices?** | Yes. If you use the same Google Account, you can restore your purchase on any compatible Android device. |
-| **Does it work offline?** | Yes. All features, including AR tracking, saves, and PDF exports, work 100% offline. No data ever leaves your device. |
+| **How is Pixel Measure+ licensed?** | Pixel Measure+ is offered as a straightforward **Lifetime** one-time purchase via Google Play—no recurring bills required. *(Optional subscription tiers, if introduced in the future, are managed transparently via Google Play.)* |
+| **Does Pixel Measure+ work offline?** | Yes. After Google Play validates your purchase, a cryptographically signed RS256 token is cached locally on your device so all AR tools and Plus extras work **100% offline**. |
+| **Can I restore my purchase on a new phone?** | Yes. Sign in with the same Google Account, open **Settings > Pixel Measure+**, and tap **Restore Purchases**. |
+| **Do I need Plus to take unlimited AR measurements?** | No. Unlimited real-time AR measurements, surface detection, Smart Angle Snap, and flexible units are completely free for everyone. |
 
-## Why a One-Time Purchase? {: data-toc-key="why" }
+## Why Upgrade to Pixel Measure+? {: data-toc-key="why" }
 
-We believe in providing lasting value. Instead of a recurring subscription, Pixel Measure+ is a single purchase that permanently unlocks all current and future premium features. It's an honest, transparent way to get the most out of the app while supporting the continuous evolution of our AR technology.
+| Reason | The Impact |
+| :--- | :--- |
+| <md-icon>block</md-icon> **Zero Ads, Zero Trackers** | Instead of monetizing with intrusive ads or behavioral trackers, Pixel Measure stays clean and private thanks to users who voluntarily upgrade. |
+| <md-icon>architecture</md-icon> **Continuous AR Engineering** | Funds ongoing improvements to projection precision, 3D geometry tools, device compatibility, and upcoming roadmap milestones. |
+| <md-icon>support_agent</md-icon> **Direct Developer Support** | Enables responsive bug fixes and direct assistance via in-app feedback or **support@fertwbr.com**. |

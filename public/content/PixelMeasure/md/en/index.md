@@ -1,6 +1,6 @@
 # Your Smart AR Measurement Tool 📐✨
 
-Transform your smartphone into a powerful tape measure. **Pixel Measure** leverages Augmented Reality (AR) to let you measure rooms, test furniture fits, and analyze spaces instantly—all with a beautiful Material 3 interface and absolute privacy.
+Transform your Android phone into a fast, precision Augmented Reality tape measure. **Pixel Measure** combines **Google ARCore**, custom 3D spatial geometry, and **Material 3 Expressive** design to measure real-world distances, angles, and 3D volumes—**100% offline, private, and ad-free**.
 
 <div class="hero-cta-buttons">
     <a href="https://play.google.com/store/apps/details?id=com.fertwbr.pixelmeasure" target="_blank" class="cta-link">
@@ -13,58 +13,57 @@ Transform your smartphone into a powerful tape measure. **Pixel Measure** levera
 
 ## Features Designed for You {: data-toc-key="features" }
 
-We blend complex AR computer vision with a simple, intuitive design. Whether you're hanging a picture frame or moving into a new house, Pixel Measure makes it effortless.
+Every interaction is engineered for real-world accuracy, tactile clarity, and effortless speed—without clutter, accounts, or ads.
 
 <div>
     <div class="feature-highlights">
         <div class="highlight-item">
-            <md-icon>architecture</md-icon>
-            <h5>Precision AR Tracking</h5>
-            <p>Powered by ARCore, draw lines across your room just by pointing your camera. Measure distances, heights, and angles in real-time.</p>
-        </div> 
-        <div class="highlight-item">
-            <md-icon>view_in_ar</md-icon>
-            <h5>Object Fitting</h5>
-            <p>Create a virtual 3D box with exact dimensions and drop it into your room to see if that new sofa or fridge will actually fit your space.</p>
+            <md-icon>straighten</md-icon>
+            <h5>Unlimited AR & Depth Tracking</h5>
+            <p>Measure single distances and multi-segment paths across floors, tables, and vertical walls in real time, backed by ARCore Depth support and a 50,000-point surface grid.</p>
         </div>
         <div class="highlight-item">
-            <md-icon>polyline</md-icon>
-            <h5>Smart Shape Generation</h5>
-            <p>Don't measure side by side. Drop geometric shapes like rectangles and triangles directly onto the floor to instantly calculate areas and perimeters.</p>
+            <md-icon>architecture</md-icon>
+            <h5>Smart Angle Snap & Point Welding</h5>
+            <p>Magnetically snap lines to clean <strong>0°, 90°, and 180°</strong> angles with visual guide lines, spatial hysteresis, and automatic 5 cm corner welding.</p>
+        </div>
+        <div class="highlight-item">
+            <md-icon>view_in_ar</md-icon>
+            <h5>3D Volume Extrusion</h5>
+            <p>Close a flat polygon and use intuitive <strong>Push / Pull</strong> extrusion to inspect 3D volumes and spatial dimensions directly in your camera view.</p>
         </div>
         <div class="highlight-item">
             <md-icon>shield</md-icon>
-            <h5>Absolute Privacy</h5>
-            <p>Your camera feed never leaves your device. All AR processing and measurement history are saved entirely offline. No accounts, no cloud uploads.</p>
+            <h5>100% Offline, Private & Ad-Free</h5>
+            <p>Your camera feed and measurements never leave your device. No accounts, no location tracking, no cloud uploads, and zero ads across every plan.</p>
         </div>
         <div class="highlight-item">
-            <md-icon>analytics</md-icon>
-            <h5>Save & Analyze</h5>
-            <p>Keep a detailed history of your measurements organized by room or project, so you never have to measure the same wall twice.</p>
+            <md-icon>tune</md-icon>
+            <h5>Flexible Units & Power Saving</h5>
+            <p>Switch instantly between Metric and Imperial with Regional Formats and <strong>Single Unit Mode</strong>, plus automatic 45-second AR Power Saving and Quick Settings Tile launch.</p>
         </div>
         <div class="highlight-item">
             <md-icon>palette</md-icon>
-            <h5>Material You</h5>
-            <p>An interface that dynamically adapts to your wallpaper, built around our signature vibrant orange (#F57C00) for maximum visibility.</p>
+            <h5>Material 3 Expressive & Night Vision</h5>
+            <p>Adaptive Material You colors, morphing FAB controls, precision drag crosshairs, tactile haptics, and a free <strong>Night Vision (Red Light)</strong> theme.</p>
         </div>
     </div>
 </div>
 
-## Unlock the Ultimate Experience with Pixel Measure+ {: data-toc-key="plus" }
+## Support Indie Dev & Unlock Pixel Measure+ {: data-toc-key="plus" }
 
-Elevate your digital toolkit with Pixel Measure+. Built for those who need more out of their space analysis.
+All core AR measurement tools are free forever—with zero ads. Upgrade with a simple **Lifetime** purchase to personalize your workspace and help fund future spatial tools:
 
-* **Unlimited History:** Break past the free tier limits and save as many measurements and rooms as you need.
-* **Professional Exports:** Quickly export your measurements to PDF or CSV to share with designers, roommates, or contractors.
-* **Custom Object Library:** Save templates of custom 3D bounding boxes to test multiple pieces of furniture effortlessly.
-* **Premium Themes:** Unlock specialized high-contrast color palettes and pure AMOLED Black themes to save battery while using AR.
-* **Ad-Free Experience:** A completely distraction-free workspace.
+- **Exclusive Themes & Pure Black AMOLED:** Unlock curated Material 3 color palettes and true-black AMOLED dark mode.
+- **Custom Haptic Intensity:** Fine-tune vibration strength (**Light**, **Medium**, **Strong**) across snapping, point placement, and controls.
+- **Upcoming Plus Extras:** Receive early access to upcoming visual measurement cards, exports, and home screen widgets as they arrive.
+- **30-Day Local Settings Backup:** Automatically preserve your Plus preferences locally on-device if your access is ever paused.
 
 <a href="#" data-page-id="plus" class="cta-link-secondary">Learn More about Plus <md-icon>arrow_forward</md-icon></a>
 
 ## What's Next? {: data-toc-key="roadmap" }
 
-We are actively developing new features to make spatial computing more accessible. Check out our roadmap to see what's coming next!
+Pixel Measure is actively evolving through its Alpha cycle toward **Version 1.0.0 Stable** and beyond. Check out our public roadmap to see what's built and what's coming next!
 
 <div id="roadmap-summary-container">
 </div>
