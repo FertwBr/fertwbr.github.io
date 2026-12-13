@@ -587,7 +587,7 @@ Following the major acoustic engine and onboarding upgrades in 1.22.0, this foll
 ## Version 1.22.0
 *(Released June 23, 2026)*
 
-Welcome to Pixel Compass 1.22.0. This update introduces profound enhancements to our acoustic analysis engine, specifically integrating global safety standards directly into your health dashboard. Alongside this, we have completely overhauled the app's onboarding experience, introducing a highly expressive, hardware-accelerated introductory flow that now includes seamless backup restoration for returning users.
+Welcome to Pixel Pulse 1.22.0. This update introduces profound enhancements to our acoustic analysis engine, specifically integrating global safety standards directly into your health dashboard. Alongside this, we have completely overhauled the app's onboarding experience, introducing a highly expressive, hardware-accelerated introductory flow that now includes seamless backup restoration for returning users.
 
 #### 📱 Phone
 * **New: ITU-T H.870 Safe Listening Standard:** We have integrated the World Health Organization and ITU's global standard for safe listening devices.
