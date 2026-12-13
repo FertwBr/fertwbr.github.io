@@ -2,15 +2,11 @@
 
 **Zuletzt aktualisiert:** 17. März 2026
 
-Willkommen bei Pixel Pulse! Diese Datenschutzrichtlinie erklärt, wie der **fertwbr** ("wir", "uns" oder "unser")
-Informationen behandelt, wenn Sie unsere mobilen und tragbaren Pixel Pulse-Anwendungen (der "Dienst") nutzen.
+Willkommen bei Pixel Pulse! Diese Datenschutzrichtlinie erklärt, wie **fertwbr** ("wir", "uns" oder "unser") Informationen behandelt, wenn Sie unsere mobilen und tragbaren Pixel Pulse-Anwendungen (der "Dienst") nutzen.
 
-Unser Engagement gilt Ihrer Privatsphäre. Der Dienst ist so konzipiert, dass er in erster Linie die **lokale
-Verarbeitung auf Ihrem Gerät** nutzt und die externe Datenübertragung wann immer möglich minimiert.
+Unser Engagement gilt Ihrer Privatsphäre. Der Dienst ist so konzipiert, dass er in erster Linie die **lokale Verarbeitung auf Ihrem Gerät** nutzt und die externe Datenübertragung wann immer möglich minimiert.
 
-Diese Richtlinie spiegelt auch die Einhaltung der brasilianischen Datenschutzbestimmungen wider, einschließlich der *
-*Lei Geral de Proteção de Dados (LGPD)** und des **Lei nº 15.211/2025 ("ECA Digital")**, das zusätzliche Schutzmaßnahmen
-für Minderjährige in digitalen Umgebungen festlegt.
+Diese Richtlinie spiegelt auch die Einhaltung der brasilianischen Datenschutzbestimmungen wider, einschließlich der **Lei Geral de Proteção de Dados (LGPD)** und der **Lei nº 15.211/2025 ("ECA Digital")**, das zusätzliche Schutzmaßnahmen für Minderjährige in digitalen Umgebungen festlegt.
 
 ## 1. Informationen, die wir verarbeiten
 
@@ -18,8 +14,7 @@ für Minderjährige in digitalen Umgebungen festlegt.
 
 **Zweck:**
 
-Die Kernfunktionalität des Dienstes erfordert den Zugriff auf das Mikrofon Ihres Geräts, um die Schalldruckpegel der
-Umgebung (Dezibel) zu messen.
+Die Kernfunktionalität des Dienstes erfordert den Zugriff auf das Mikrofon Ihres Geräts, um die Schalldruckpegel der Umgebung (Dezibel) zu messen.
 
 **Verarbeitung:**
 
@@ -47,27 +42,25 @@ Zur Bereitstellung von Diagrammen, Verlauf, Expositionsanalysen und Erkenntnisse
 
 **Gespeicherte Daten:**
 
-* Zeitstempel (timestamps)
-* Expositionsdauer
-* berechnete Dezibelwerte (Min. / Durchschn. / Max.)
-* Expositionsdosis-Metriken
-* analytische Zusammenfassungen, die aus aufgezeichneten Sitzungen abgeleitet wurden
+- Zeitstempel (timestamps)
+- Expositionsdauer
+- Berechnete Dezibelwerte (Min. / Durchschn. / Max.)
+- Expositionsdosis-Metriken
+- Analytische Zusammenfassungen, die aus aufgezeichneten Sitzungen abgeleitet wurden
 
 **Speicherung:**
 
 Diese Informationen werden **lokal in einer privaten Datenbank auf Ihrem Gerät** gespeichert.
 
-Sie werden **nicht an Server übertragen, die vom fertwbr betrieben werden**.
+Sie werden **nicht an Server übertragen, die von fertwbr betrieben werden**.
 
 Benutzer können diese Daten jederzeit über die In-App-Datenverwaltungstools löschen.
 
 ### c) Wear OS-Synchronisierung
 
-Wenn Sie die Wear OS-Begleitanwendung verwenden, können berechnete Messdaten zwischen Ihrer Uhr und Ihrem Telefon
-synchronisiert werden.
+Wenn Sie die Wear OS-Begleitanwendung verwenden, können berechnete Messdaten zwischen Ihrer Uhr und Ihrem Telefon synchronisiert werden.
 
-Diese Synchronisierung erfolgt über die **Android Wearable Data Layer API**, die Daten direkt zwischen Ihren
-persönlichen Geräten über Bluetooth, WLAN oder andere lokale Verbindungsmethoden überträgt.
+Diese Synchronisierung erfolgt über die **Android Wearable Data Layer API**, die Daten direkt zwischen Ihren persönlichen Geräten über Bluetooth, WLAN oder andere lokale Verbindungsmethoden überträgt.
 
 Rohes Audio wird **niemals** zwischen Geräten **übertragen**.
 
@@ -77,13 +70,11 @@ Der Dienst kann es Benutzern ermöglichen, persönliche Routinen wie **Arbeitspl
 
 Diese Einstellungen helfen bei der Generierung kontextbezogener Warnungen und analytischer Erkenntnisse.
 
-Alle Routineninformationen werden **ausschließlich lokal auf Ihrem Gerät** gespeichert und niemals an unsere Server
-übertragen.
+Alle Routineninformationen werden **ausschließlich lokal auf Ihrem Gerät** gespeichert und niemals an unsere Server übertragen.
 
 ### e) In-App-Kaufinformationen (Pixel Pulse+)
 
-premium-Funktionen werden durch einen **einmaligen Kauf** freigeschaltet, der vollständig über die **Google
-Play-Abrechnung** (Google Play Billing) abgewickelt wird.
+Premium-Funktionen werden durch einen **einmaligen Kauf** freigeschaltet, der vollständig über die **Google Play-Abrechnung** (Google Play Billing) abgewickelt wird.
 
 Wir erfassen oder speichern keine Zahlungsdetails.
 
@@ -97,17 +88,17 @@ Das Einreichen von Feedback ist **völlig freiwillig**.
 
 Benutzer können wählen, Folgendes einzuschließen:
 
-* eine Kontakt-e-mail-Adresse
-* schriftliches Feedback
-* Screenshots oder Anhänge
-* optionale Diagnoseinformationen
+- Eine Kontakt-E-Mail-Adresse
+- Schriftliches Feedback
+- Screenshots oder Anhänge
+- Optionale Diagnoseinformationen
 
 Diagnoseinformationen können technische Details umfassen, wie zum Beispiel:
 
-* Gerätemodell
-* Android-Version
-* Anwendungsversion
-* Sprach- / Gebietsschema-Einstellungen
+- Gerätemodell
+- Android-Version
+- Anwendungsversion
+- Sprach- / Gebietsschema-Einstellungen
 
 Diese Informationen werden ausschließlich zur Fehlerbehebung und zur Verbesserung des Dienstes verwendet.
 
@@ -117,28 +108,26 @@ Benutzer können Informationen vor dem Einreichen bearbeiten oder entfernen.
 
 Die Anwendung kann die folgenden Berechtigungen anfordern:
 
-* **Mikrofon:** Erforderlich, um Schallpegel zu messen.
-* **Benachrichtigungen:** Wird für Expositionsalarme und Indikatoren für Vordergrunddienste verwendet.
-* **Vordergrunddienst:** Erforderlich, um genaue Messungen bei ausgeschaltetem Bildschirm aufrechtzuerhalten.
+- **Mikrofon:** Erforderlich, um Schallpegel zu messen.
+- **Benachrichtigungen:** Wird für Expositionsalarme und Indikatoren für Vordergrunddienste verwendet.
+- **Vordergrunddienst:** Erforderlich, um genaue Messungen bei ausgeschaltetem Bildschirm aufrechtzuerhalten.
 
 ## 3. Informationsweitergabe und Offenlegung
 
 Wir verkaufen, vermieten oder teilen persönliche Informationen **nicht** mit Werbetreibenden.
 
-Da die meisten Anwendungsdaten lokal auf dem Gerät des Benutzers verarbeitet und gespeichert werden, hat der fertwbr im
-Allgemeinen **keinen Zugriff auf die Messdaten der Benutzer**.
+Da die meisten Anwendungsdaten lokal auf dem Gerät des Benutzers verarbeitet und gespeichert werden, hat **fertwbr** im Allgemeinen **keinen Zugriff auf die Messdaten der Benutzer**.
 
 Informationen dürfen nur unter den folgenden eingeschränkten Umständen weitergegeben werden:
 
-* wenn ein Benutzer freiwillig Support-Feedback einreicht
-* wenn dies gesetzlich oder durch eine gültige rechtliche Anfrage vorgeschrieben ist
+- Wenn ein Benutzer freiwillig Support-Feedback einreicht
+- Wenn dies gesetzlich oder durch eine gültige rechtliche Anfrage vorgeschrieben ist
 
 ## 4. Datensicherheit, Aufbewahrung und Löschung
 
 ### Sicherheit
 
-Lokale Expositionsdaten können mithilfe von Verschlüsselungsmechanismen geschützt werden, die vom Android-Betriebssystem
-und nativen Bibliotheken unterstützt werden.
+Lokale Expositionsdaten können mithilfe von Verschlüsselungsmechanismen geschützt werden, die vom Android-Betriebssystem und nativen Bibliotheken unterstützt werden.
 
 ### Aufbewahrung
 
@@ -146,11 +135,9 @@ Daten werden so lange auf dem Gerät des Benutzers aufbewahrt, wie der Benutzer 
 
 ### System-Backup-Integration
 
-Einige Geräte können Anwendungsdaten automatisch in **Android-System-Backups** (zum Beispiel Google Backup oder Google
-Drive-Backups) einbeziehen.
+Einige Geräte können Anwendungsdaten automatisch in **Android-System-Backups** (zum Beispiel Google Backup oder Google Drive-Backups) einbeziehen.
 
-Diese Backups werden **vollständig vom Betriebssystem des Geräts und den Kontoeinstellungen des Benutzers gesteuert**,
-nicht vom fertwbr.
+Diese Backups werden **vollständig vom Betriebssystem des Geräts und den Kontoeinstellungen des Benutzers gesteuert**, nicht von **fertwbr**.
 
 Pixel Pulse **greift nicht auf diese Backups zu, verwaltet sie nicht und speichert sie nicht**.
 
@@ -166,8 +153,7 @@ Die Deinstallation der Anwendung entfernt auch die lokal auf dem Gerät gespeich
 
 Pixel Pulse ist **kein medizinisches Gerät**.
 
-Die bereitgestellten Daten und Erkenntnisse sind informative Schätzungen und sollten nicht für eine professionelle
-medizinische Diagnose oder als Ersatz für professionelle Gehörschutzausrüstung verwendet werden.
+Die bereitgestellten Daten und Erkenntnisse sind informative Schätzungen und sollten nicht für eine professionelle medizinische Diagnose oder als Ersatz für professionelle Gehörschutzausrüstung verwendet werden.
 
 ## 6. Privatsphäre von Kindern
 
@@ -175,16 +161,13 @@ Der Dienst ist nicht für Kinder unter **13** Jahren bestimmt.
 
 Die App kann jedoch je nach den Verteilungseinstellungen der Plattform für jugendliche Benutzer zugänglich sein.
 
-In Übereinstimmung mit den brasilianischen Vorschriften zum digitalen Schutz, einschließlich des **ECA Digital (Lei nº
-15.211/2025)**, ist die Anwendung so konzipiert, dass sie die Verarbeitung personenbezogener Daten minimiert, und
-implementiert keine Verhaltensverfolgungs- oder Werbesysteme.
+In Übereinstimmung mit den brasilianischen Vorschriften zum digitalen Schutz, einschließlich des **ECA Digital (Lei nº 15.211/2025)**, ist die Anwendung so konzipiert, dass sie die Verarbeitung personenbezogener Daten minimiert, und implementiert keine Verhaltensverfolgungs- oder Werbesysteme.
 
 ## 7. Änderungen an dieser Datenschutzrichtlinie
 
 Wir können diese Datenschutzrichtlinie regelmäßig aktualisieren.
 
-Wesentliche Änderungen werden durch Aktualisierung der Richtlinie auf dieser Seite und Aktualisierung des Datums "
-Zuletzt aktualisiert" mitgeteilt.
+Wesentliche Änderungen werden durch Aktualisierung der Richtlinie auf dieser Seite und Aktualisierung des Datums "Zuletzt aktualisiert" mitgeteilt.
 
 ## 8. Kontaktieren Sie uns
 

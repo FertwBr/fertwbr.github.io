@@ -1,16 +1,12 @@
-# Política de Privacidade para o Pixel Pulse
+# Política de Privacidade do Pixel Pulse
 
-**Última Atualização:** 17 de março de 2026
+**Última atualização:** 17 de março de 2026
 
-Bem-vindo ao Pixel Pulse! Esta Política de Privacidade explica como o **fertwbr** ("nós", "nos" ou "nosso") lida com as
-informações quando você usa os nossos aplicativos móveis e vestíveis Pixel Pulse (o "Serviço").
+Bem-vindo ao Pixel Pulse! Esta Política de Privacidade explica como **fertwbr** ("nós", "nos" ou "nosso") trata as informações quando você utiliza os nossos aplicativos móveis e vestíveis Pixel Pulse (o "Serviço").
 
-O nosso compromisso é com a sua privacidade. O Serviço é projetado para funcionar principalmente por meio do *
-*processamento local no seu dispositivo**, para minimizar a transmissão de dados externos sempre que possível.
+O nosso compromisso é com a sua privacidade. O Serviço é projetado para utilizar prioritariamente o **processamento local no seu dispositivo** e minimizar a transferência externa de dados sempre que possível.
 
-Esta política também reflete a conformidade com os regulamentos brasileiros de privacidade, incluindo a **Lei Geral de
-Proteção de Dados (LGPD)** e a **Lei nº 15.211/2025 ("ECA Digital")**, a qual estabelece proteções adicionais para
-menores de idade em ambientes digitais.
+Esta política também reflete a conformidade com as normas brasileiras de proteção de dados, incluindo a **Lei Geral de Proteção de Dados (LGPD)** e a **Lei nº 15.211/2025 ("ECA Digital")**, que estabelece salvaguardas adicionais para menores de idade em ambientes digitais.
 
 ## 1. Informações que Processamos
 
@@ -18,180 +14,163 @@ menores de idade em ambientes digitais.
 
 **Finalidade:**
 
-A funcionalidade principal do Serviço exige o acesso ao microfone do seu dispositivo para medir os níveis de pressão
-sonora ambiente (decibéis).
+A funcionalidade principal do Serviço exige o acesso ao microfone do seu dispositivo para medir os níveis de pressão sonora do ambiente (decibéis).
 
 **Processamento:**
 
-Os sinais de áudio são processados **em tempo real localmente no seu dispositivo** a fim de calcular os níveis de
-decibéis.
+Os sinais de áudio são processados **em tempo real localmente no seu dispositivo** para calcular os níveis de decibéis.
 
-O sinal de áudio bruto é descartado imediatamente após a medição ser calculada.
+O sinal de áudio bruto é descartado imediatamente após o cálculo da medição.
 
-**Nós não armazenamos, gravamos ou transmitimos o áudio bruto para fora do seu dispositivo.**
+**Nós não armazenamos, registramos nem transmitimos áudio bruto a partir do seu dispositivo.**
 
-**Gatilho de Coleta:**
+**Gatilhos de Coleta:**
 
 O acesso ao microfone pode estar ativo quando:
 
-1. Você está usando ativamente o aplicativo.
+1. Você utiliza o aplicativo ativamente.
 2. Você ativa o **Monitoramento em Segundo Plano** (Background Monitoring) ou as **Sessões ao Vivo** (Live Sessions).
-3. A medição está em execução em um dispositivo **Wear OS** conectado.
+3. A medição é executada em um dispositivo **Wear OS** conectado.
 
-Uma notificação persistente sempre será exibida quando a medição em segundo plano estiver ativa.
+Uma notificação persistente é sempre exibida quando a medição em segundo plano está ativa.
 
 ### b) Dados de Sessão e Exposição (Armazenados Localmente)
 
 **Finalidade:**
 
-Para fornecer gráficos, histórico, análise de exposição e percepções de segurança auditiva.
+Para fornecer gráficos, histórico, análises de exposição e insights de segurança auditiva.
 
 **Dados Armazenados:**
 
-* registros de data e hora (timestamps)
-* duração da exposição
-* valores calculados de decibéis (mín. / méd. / máx.)
-* métricas de dose de exposição
-* resumos analíticos derivados das sessões gravadas
+- Carimbos de data e hora (timestamps)
+- Duração da exposição
+- Valores calculados em decibéis (Mín. / Méd. / Máx.)
+- Métricas de dose de exposição
+- Resumos analíticos derivados de sessões gravadas
 
 **Armazenamento:**
 
-Estas informações são armazenadas **localmente num banco de dados privado no seu dispositivo**.
+Essas informações são armazenadas **localmente em um banco de dados privado no seu dispositivo**.
 
-Elas **não são transmitidas para os servidores operados pelo fertwbr**.
+Elas **não são transmitidas para servidores operados por fertwbr**.
 
-Os usuários podem excluir estes dados a qualquer momento ao usar as ferramentas de gerenciamento de dados no aplicativo.
+Os usuários podem excluir esses dados a qualquer momento por meio das ferramentas de gerenciamento de dados no aplicativo.
 
 ### c) Sincronização com o Wear OS
 
-Se você usar o aplicativo complementar Wear OS, os dados de medição calculados podem ser sincronizados entre o seu
-relógio e o seu telefone.
+Quando você utiliza o aplicativo companheiro do Wear OS, os dados calculados de medição podem ser sincronizados entre o seu relógio e o seu telefone.
 
-Esta sincronização ocorre por meio do uso da **Android Wearable Data Layer API**, a qual transfere os dados diretamente
-entre os seus dispositivos pessoais via Bluetooth, Wi-Fi ou outros métodos de conectividade local.
+Essa sincronização ocorre por meio da **Android Wearable Data Layer API**, que transfere dados diretamente entre os seus dispositivos pessoais via Bluetooth, Wi-Fi ou outros métodos locais de conexão.
 
-O áudio bruto **nunca é transferido** entre os dispositivos.
+O áudio bruto **nunca** é **transmitido** entre dispositivos.
 
-### d) Rotinas Definidas pelo Usuário
+### d) Rotinas Personalizadas
 
-O Serviço pode permitir que os usuários configurem rotinas pessoais, tais como **horários de trabalho ou períodos de
-sono**.
+O Serviço pode permitir que os usuários configurem rotinas pessoais, como **escalas de trabalho ou períodos de sono**.
 
-Estas configurações ajudam a gerar alertas contextuais e percepções analíticas.
+Essas configurações ajudam na geração de alertas contextuais e insights analíticos.
 
-Todas as informações de rotina são armazenadas **apenas localmente no seu dispositivo** e nunca são transmitidas para os
-nossos servidores.
+Todas as informações de rotinas são armazenadas **exclusivamente de forma local no seu dispositivo** e nunca são transmitidas para os nossos servidores.
 
-### e) Informações de Compra no Aplicativo (Pixel Pulse+)
+### e) Informações de Compras no Aplicativo (Pixel Pulse+)
 
-Os recursos premium são desbloqueados por meio de uma **compra única** processada inteiramente pelo **Faturamento do
-Google Play** (Google Play Billing).
+Os recursos premium são desbloqueados por meio de uma **compra única**, processada integralmente pelo **Faturamento do Google Play** (Google Play Billing).
 
-Nós não coletamos ou armazenamos os detalhes de pagamento.
+Nós não coletamos nem armazenamos detalhes de pagamento.
 
-Nós recebemos apenas um token de validação de licença do Google Play para confirmar o status da compra.
+Recebemos apenas um token de validação de licença do Google Play para confirmar o status da compra.
 
-### f) Feedback, Registros e Dados de Diagnóstico Opcionais
+### f) Feedback Opcional, Registros e Dados de Diagnóstico
 
-O aplicativo fornece uma **ferramenta opcional de suporte no aplicativo** que permite aos usuários o envio de feedback.
+O aplicativo oferece uma **ferramenta opcional de suporte no aplicativo** por meio da qual os usuários podem enviar feedback.
 
 O envio de feedback é **totalmente voluntário**.
 
-Os usuários podem escolher incluir:
+Os usuários podem optar por incluir:
 
-* um endereço de e-mail para contato
-* feedback escrito
-* capturas de tela ou anexos
-* informações de diagnóstico opcionais
+- Um endereço de e-mail de contato
+- Feedback por escrito
+- Capturas de tela ou anexos
+- Informações opcionais de diagnóstico
 
-As informações de diagnóstico podem incluir detalhes técnicos, tais como:
+As informações de diagnóstico podem incluir detalhes técnicos, como:
 
-* modelo do dispositivo
-* versão do Android
-* versão do aplicativo
-* configurações de idioma / localidade
+- Modelo do dispositivo
+- Versão do Android
+- Versão do aplicativo
+- Configurações de idioma / localidade
 
-Estas informações são usadas exclusivamente para a solução de problemas e para a melhoria do Serviço.
+Essas informações são utilizadas exclusivamente para solução de problemas e melhoria do Serviço.
 
-Os usuários podem editar ou remover as informações antes do envio.
+Os usuários podem editar ou remover informações antes do envio.
 
 ## 2. Permissões
 
 O aplicativo pode solicitar as seguintes permissões:
 
-* **Microfone:** Exigida para medir os níveis de som.
-* **Notificações:** Usada para alertas de exposição e indicadores de serviço de primeiro plano.
-* **Servicio de Primeiro Plano:** Exigida para manter as medições precisas enquanto a tela está desligada.
+- **Microfone:** Necessária para medir os níveis sonoros.
+- **Notificações:** Utilizada para alertas de exposição e indicadores de serviços em primeiro plano.
+- **Serviço em Primeiro Plano:** Necessária para manter medições precisas com a tela desligada.
 
 ## 3. Compartilhamento e Divulgação de Informações
 
-Nós **não** vendemos, alugamos ou compartilhamos as informações pessoais com anunciantes.
+Nós **não** vendemos, alugamos nem compartilhamos informações pessoais com anunciantes.
 
-Como a maior parte dos dados do aplicativo é processada e armazenada localmente no dispositivo do usuário, o fertwbr
-geralmente **não tem acesso aos dados de medição do usuário**.
+Como a maior parte dos dados do aplicativo é processada e armazenada localmente no dispositivo do usuário, **fertwbr** em geral **não tem acesso aos dados de medição dos usuários**.
 
-As informações podem ser compartilhadas apenas nas seguintes circunstâncias limitadas:
+As informações só podem ser divulgadas nas seguintes circunstâncias restritas:
 
-* quando um usuário envia voluntariamente um feedback de suporte
-* quando exigido por lei ou solicitação legal válida
+- Quando um usuário envia voluntariamente feedback de suporte
+- Quando exigido por lei ou por uma solicitação legal válida
 
-## 4. Segurança, Retenção e Exclusão de Dados
+## 4. Segurança de Dados, Retenção e Exclusão
 
 ### Segurança
 
-Os dados de exposição locais podem ser protegidos por meio dos mecanismos de criptografia suportados pelo sistema
-operacional Android e pelas bibliotecas nativas.
+Os dados locais de exposição podem ser protegidos por meio de mecanismos de criptografia suportados pelo sistema operacional Android e por bibliotecas nativas.
 
 ### Retenção
 
-Os dados são retidos no dispositivo do usuário pelo tempo que o usuário escolher mantê-los.
+Os dados permanecem no dispositivo do usuário enquanto o usuário desejar mantê-los.
 
-### Integração com o Backup do Sistema
+### Integração com Backup do Sistema
 
-Alguns dispositivos podem incluir automaticamente os dados do aplicativo nos **backups do sistema Android** (por
-exemplo, backups do Google ou backups do Google Drive).
+Alguns dispositivos podem incluir automaticamente dados de aplicativos em **backups do sistema Android** (por exemplo, Backup do Google ou backups do Google Drive).
 
-Estes backups são **controlados inteiramente pelo sistema operacional do dispositivo e pelas configurações de conta do
-usuário**, não pelo fertwbr.
+Esses backups são **controlados integralmente pelo sistema operacional do dispositivo e pelas configurações de conta do usuário**, e não por **fertwbr**.
 
-O Pixel Pulse **não acessa, gerencia ou armazena estes backups**.
+O Pixel Pulse **não acessa, não gerencia nem armazena esses backups**.
 
-Os usuários podem controlar o comportamento do backup por meio das configurações do seu dispositivo.
+Os usuários podem controlar o comportamento de backup por meio das configurações do dispositivo.
 
 ### Exclusão
 
-Os usuários podem excluir os dados de exposição gravados a qualquer momento por meio das ferramentas de gerenciamento de
-dados no aplicativo.
+Os usuários podem excluir os dados gravados de exposição a qualquer momento por meio das ferramentas de gerenciamento de dados no aplicativo.
 
-A desinstalação do aplicativo também removerá os dados armazenados localmente no dispositivo.
+A desinstalação do aplicativo também remove os dados armazenados localmente no dispositivo.
 
-## 5. Aviso de Isenção de Responsabilidade Médica
+## 5. Aviso Legal Médico
 
 O Pixel Pulse **não é um dispositivo médico**.
 
-Os dados e as percepções fornecidos são estimativas informativas e não devem ser usados para diagnóstico médico
-profissional ou como um substituto para o equipamento de proteção auditiva profissional.
+Os dados e os insights fornecidos são estimativas informativas e não devem ser utilizados para diagnóstico médico profissional nem como substitutos de equipamentos profissionais de proteção auditiva.
 
-## 6. Privacidade das Crianças
+## 6. Privacidade Infantil
 
-O Serviço não é destinado a crianças menores de **13** anos.
+O Serviço não se destina a crianças menores de **13** anos.
 
-No entanto, o aplicativo pode estar acessível a usuários adolescentes a depender das configurações de distribuição da
-plataforma.
+No entanto, o aplicativo pode estar acessível a usuários adolescentes conforme as configurações de distribuição da plataforma.
 
-De acordo com os regulamentos brasileiros de proteção digital, incluindo o **ECA Digital (Lei nº 15.211/2025)**, o
-aplicativo é projetado para minimizar o processamento de dados pessoais e não implementa o rastreamento comportamental
-ou sistemas de publicidade.
+Em conformidade com as normas brasileiras de proteção digital, incluindo o **ECA Digital (Lei nº 15.211/2025)**, o aplicativo é projetado para minimizar o tratamento de dados pessoais e não implementa sistemas de rastreamento comportamental nem de publicidade.
 
-## 7. Alterações a Esta Política de Privacidade
+## 7. Alterações Nesta Política de Privacidade
 
-Nós podemos atualizar esta Política de Privacidade periodicamente.
+Podemos atualizar esta Política de Privacidade periodicamente.
 
-As alterações significativas serão comunicadas ao atualizar a política nesta página e ao atualizar a data de "Última
-Atualização".
+As alterações relevantes serão comunicadas por meio da atualização da política nesta página e da atualização da data de "Última atualização".
 
-## 8. Fale Conosco
+## 8. Entre em Contato
 
-Se você tem quaisquer dúvidas sobre esta Política de Privacidade, por favor, entre em contato conosco em:
+Se você tiver dúvidas sobre esta Política de Privacidade, entre em contato conosco pelo endereço:
 
 **[contact@fertwbr.com](mailto:contact@fertwbr.com)**

@@ -1,147 +1,216 @@
-# Pixel Pulse - Ajuda e Perguntas Frequentes {: data-toc-key="top" }
+# Pixel Pulse — Ajuda e Perguntas Frequentes {: data-toc-key="top" }
 
-Bem-vindo à página de Ajuda e Perguntas Frequentes do Pixel Pulse! O nosso objetivo é ajudá-lo a medir e a compreender o seu ambiente acústico com precisão e clareza, seja no seu telefone ou no seu pulso.
+Bem-vindo ao guia oficial de Ajuda e Perguntas Frequentes do **Pixel Pulse**! Quer você esteja medindo decibéis em tempo real, acompanhando a exposição acústica de 24 horas ou monitorando o seu limite auditivo no seu telefone Android e no seu smartwatch **Wear OS**, este guia abrange todos os recursos, formatos de backup e etapas de solução de problemas.
 
-## Primeiros passos {: data-toc-key="getting-started" }
+## Primeiros Passos {: data-toc-key="getting-started" }
 
-### 1. Compreender a tela principal do medidor {: data-toc-key="main-screen" }
--   **Medidor de decibéis:** O medidor grande e semicircular fornece uma visualização em tempo real do nível de som atual. A sua cor muda dinamicamente para lhe dar um contexto instantâneo.
--   **Estatísticas da sessão:** As leituras MIN, AVG e MAX exibem as estatísticas da sua sessão de gravação atual.
--   **Botões de ação:**
-    -   **Parar/Retomar:** O botão principal para pausar e continuar a medição.
-    -   **Reiniciar:** Redefine todas as estatísticas da sessão e o temporizador.
-    -   **Barra de ferramentas:** Ícones para acesso rápido à Calibração, ao Salvamento e a este guia de Informações.
+### 1. Como Entender a Tela Principal do Medidor {: data-toc-key="main-screen" }
 
-### 2. Como funciona a Calibração? {: data-toc-key="calibration" }
-A ferramenta de **Calibração** permite-lhe ajustar as leituras do aplicativo. Se você tiver acesso a um medidor de nível de som profissional, poderá usar o controle deslizante na caixa de diálogo de calibração para aplicar um deslocamento positivo ou negativo (por exemplo, -2,5 dB). Esse deslocamento será aplicado a todas as medições futuras (Telefone e Relógio) para melhorar a precisão. Esta é uma funcionalidade gratuita para todos os utilizadores.
+- **Indicador Expressivo de Decibéis:** Impulsionado pelo **Acoustic Engine v2.1** (`AudioRecord` + FFT personalizado com compensação de janela de Hann), o indicador altera dinamicamente a cor e o peso tipográfico em 7 zonas de intensidade (**Fraco**, **Silencioso**, **Normal**, **Alto**, **Muito Alto**, **Prejudicial**, **Doloroso**).
+- **Estatísticas da Sessão ao Vivo:** Exibe leituras em tempo real de **MÍN**, **MÉD** e **MÁX** em decibéis ao lado de uma forma de onda com rolagem ao vivo e de um cronômetro de tempo decorrido.
+- **Controles de Estado da Gravação:** Utiliza uma máquina de estados limpa (**Iniciar**, **Pausar / Retomar**, **Parar**, **Reiniciar**) que libera imediatamente o microfone sempre que a gravação é pausada para economizar bateria.
+- **Gravação Verdadeira em Segundo Plano:** Ative a **Gravação em Segundo Plano** em **Configurações > Medidor** (ou **Notificações**) para continuar a gravar mesmo quando você minimizar o aplicativo. Uma notificação fixa ao vivo colorida conforme os dB permite que você **Salve** ou **Pare** diretamente pela central de notificações (com layouts expandidos nativos em dispositivos Samsung). Você também pode ativar a **Gravação Automática ao Iniciar** para começar a medir no instante em que o aplicativo abrir.
+- **Barra de Ações e Visualizadores Personalizáveis:** Usuários gratuitos podem alternar entre os fundos **Legacy** e **Fluid Wave**, enquanto o **Pixel Pulse+** desbloqueia a física **Dynamic Wave**, **9+ temas de cores**, **Preto Puro AMOLED** e o **Editor da Barra de Ferramentas do Medidor** com arrastar e soltar.
 
-## Histórico de sessões {: data-toc-key="session-history" }
+### 2. Como Funciona a Calibração do Microfone? {: data-toc-key="calibration" }
 
-### 1. Como guardo e faço a gestão de sessões? {: data-toc-key="manage-sessions" }
-Após pausar uma gravação, toque no ícone **Salvar**. Na tela de Histórico, **pressione longamente** qualquer sessão para entrar no modo de seleção. Isso permite-lhe selecionar múltiplas gravações para excluí-las ou marcá-las como favoritas de uma só vez. As sessões gravadas no seu relógio Wear OS também aparecerão aqui após a sincronização.
+Todo microfone de smartphone e smartwatch apresenta pequenas diferenças de sensibilidade de hardware e de ganho automático. A ferramenta gratuita de **Calibração** permite que você alinhe o Pixel Pulse com um medidor de nível sonoro de referência:
 
-### 2. Como exporto os meus dados? {: data-toc-key="exporting" }
-A partir da tela de Detalhes da Sessão, você pode usar o menu para exportar os seus dados.
--   **Copiar como Texto:** Esta opção gratuita copia um resumo simples da sessão para a sua área de transferência.
--   **Exportar como CSV `[Plus+]`:** Este recurso premium salva um registro completo e com carimbo de data/hora do histórico de decibéis da sessão em um arquivo CSV, perfeito para análise em software de planilhas.
+- **Ampla Faixa de ±50 dB:** Ajuste o deslocamento com suavidade pelo controle deslizante ou faça ajustes finos em incrementos exatos de **1,0 dB** com os botões **`-`** e **`+`**.
+- **Proteção contra Deslocamento Extremo:** Se você aplicar um deslocamento de **±25 dB ou mais**, o Pixel Pulse exibirá um banner adaptativo de aviso para lembrar que deslocamentos extremos podem cortar ou distorcer as leituras máximas.
+- **Observação sobre o Engine v2.1:** Se você calibrou o Pixel Pulse antes da versão **1.25.0**, recomenda-se uma recalibração rápida devido à nova base física do Acoustic Engine v2.1.
 
-## Complemento para Wear OS {: data-toc-key="wear-os" }
+## Histórico de Sessões, Exportações e Lixeira {: data-toc-key="session-history" }
 
-O aplicativo Pixel Pulse para Wear OS foi projetado para interações rápidas e gravações independentes. Eis como navegar pela interface:
+### 1. Como Salvar, Filtrar e Reproduzir Sessões? {: data-toc-key="manage-sessions" }
 
-### 1. Gravação independente {: data-toc-key="wear-recording" }
-Você pode gravar sessões diretamente no seu relógio sem que o seu telefone esteja presente. A interface é otimizada para telas AMOLED com o intuito de poupar bateria. Ao terminar uma gravação no relógio, você pode salvá-la localmente.
+- **Salvamento e Reprodução:** Pause ou pare uma gravação e toque em **Salvar** (ou toque em **Salvar** diretamente na notificação de gravação em segundo plano). Abra qualquer sessão para inspecionar a sua forma de onda interativa — projetada com subamostragem de preservação de picos para rolagem fluida a 60 fps mesmo em gravações de várias horas — e reproduza-a com **Velocidade Automática** (ajusta automaticamente a reprodução para cerca de 15 segundos) ou com velocidades manuais.
+- **Busca, Filtros Múltiplos e Metadados:** Pesquise gravações por nome, ordene por data ou título e combine filtros (**Origem do Telefone**, **Origem do Relógio**, **Monitoramento ao Vivo**, **Favoritos**) no painel de filtros. Toque em **Metadados** em qualquer sessão para inspecionar o dispositivo de gravação, o deslocamento de calibração, a ponderação de frequência e a velocidade de atualização utilizadas.
+- **Seleção em Massa:** Pressione e segure qualquer sessão para selecionar várias gravações, favoritar ou excluir (com **Selecionar Tudo** abrangendo todo o seu banco de dados filtrado).
 
-### 2. Sincronização {: data-toc-key="wear-sync" }
-Quando o seu relógio se reconecta ao seu telefone, ele pode transferir automaticamente as suas sessões salvas para a aba de Histórico do aplicativo no telefone. Você pode configurar esse comportamento em **Configurações > Sincronização e Backup** no seu relógio.
+### 2. Como Exportar os Meus Dados? {: data-toc-key="exporting" }
 
-### 3. Noções básicas de navegação {: data-toc-key="wear-nav" }
-O aplicativo utiliza um **Layout Horizontal** para organizar as suas funcionalidades principais. Deslize para a **Esquerda** ou para a **Direita** para alternar entre as telas:
--   **Centro:** O Medidor Principal.
--   **Direita:** Histórico de Sessões.
--   **Extrema Direita:** Configurações.
+Abra qualquer sessão salva e toque em **Exportar**:
 
-### 4. Usar o Medidor Principal {: data-toc-key="wear-meter" }
--   **Iniciar Gravação:** Toque no botão grande de **Reproduzir** para iniciar o monitoramento.
--   **Modo Imersivo:** Durante a gravação, **toque na tela** para ocultar os botões de Parar/Salvar. Isso amplia a leitura de decibéis e revela as estatísticas em tempo real (Min/Avg/Max). Toque novamente para exibir os controles.
--   **Informações Rápidas:** Deslize para **Cima** a partir da borda inferior para visualizar detalhes específicos sobre o layout da sessão atual ou dicas.
+- **Copiar como Texto Simples (Gratuito):** Copia para a área de transferência um resumo textual limpo com a duração e as estatísticas Mín/Méd/Máx.
+- **Exportações de Imagem Compartilháveis `[Plus+]`:** Gera resumos visuais em alta resolução (**Imagem com Estatísticas** ou **Apenas Gráfico**) com uma janela de pré-visualização instantânea para salvar na galeria ou compartilhar diretamente.
+- **Exportar como CSV `[Plus+]`:** Exporta o histórico completo de decibéis com carimbo de data e hora para uma planilha `.csv` destinada ao Excel, Google Sheets ou análise acadêmica ou de engenharia.
 
-### 5. Visualizar Histórico e Detalhes {: data-toc-key="wear-history" }
-Deslize para a tela de **Histórico** para visualizar a sua lista de gravações.
--   **Reprodutor de Sessões:** Toque em qualquer sessão para abrir os detalhes. A primeira tela exibe um gráfico e controles de reprodução.
--   **Ações da Sessão:** Na tela de detalhes, deslize para **Cima** para revelar o menu de ações. Aqui você pode **Renomear**, **Excluir**, **Favoritar** ou **Sincronizar** manualmente aquela sessão específica com o seu telefone.
+### 3. Lixeira e Excluir por Período {: data-toc-key="recycle-bin" }
 
-### 6. Configurações e Personalização {: data-toc-key="wear-settings" }
-Deslize para a tela de **Configurações** (extrema direita) para configurar a sua experiência:
--   **Configurações do Medidor:** Ajuste a Velocidade de Atualização e a Ponderação de Frequência `[Plus+]` ou Calibre o microfone.
--   **Personalização:** Altere a cor do tema do aplicativo para corresponder ao mostrador do seu relógio.
--   **Sincronização e Backup:** Configure se as sessões são sincronizadas de forma automática.
+O Pixel Pulse utiliza **exclusão reversível** tanto no telefone quanto no Wear OS para que exclusões acidentais sempre possam ser recuperadas:
 
-## Pixel Pulse+: Exposição Sonora e Alertas {: data-toc-key="plus-features" }
+- **Lixeira:** Sessões e registros de exposição excluídos vão para **Configurações > Gerenciamento de Dados > Lixeira** (separados nas abas **Sessões** e **Exposição** com rolagem infinita baseada em SQL). Restaure itens individualmente ou em massa, ou apague-os de forma permanente a qualquer momento.
+- **Retenção de Exclusão Automática:** Configure a limpeza automática da lixeira (**7, 14, 30, 45 dias** ou **Nunca**) nas configurações da Lixeira — com sincronização automática entre o telefone e o relógio.
+- **Excluir por Período:** Aplique exclusão reversível cirúrgica aos registros de exposição de um **Único Dia** (incluindo intervalos específicos de horas) ou de um **Intervalo de Datas** personalizado. O Pixel Pulse exibe uma prévia da contagem estimada de registros e do impacto no armazenamento antes de exigir a confirmação por **deslizar para confirmar**.
 
-A aba de Exposição é o núcleo da experiência do Pixel Pulse+. Ela transforma o aplicativo em um treinador automatizado de saúde auditiva.
+## Companheiro Wear OS {: data-toc-key="wear-os" }
 
-### 1. O que é a Análise de Exposição Sonora? {: data-toc-key="exposure-analysis" }
-Quando você ativa esta funcionalidade `[Plus+]`, o aplicativo atua de forma silenciosa em segundo plano e coleta amostras de som periódicas para construir um panorama do seu ambiente. Isso alimenta uma tela dedicada com vários componentes:
--   **Gráficos Diários, Semanais e Mensais:** Visualize os seus padrões sonoros em diferentes escalas de tempo.
--   **Orçamento de Ruído Semanal:** Uma ferramenta visual baseada nas diretrizes da OMS para ajudá-lo a gerir a sua exposição a sons altos (acima de 80 dB).
--   **Painel de Métricas Principais:** Visualize a sua média de dB, níveis de pico e os períodos mais movimentados/mais silenciosos das últimas 24 horas.
--   **Informações Personalizadas:** O aplicativo fornece dicas contextuais e observações com base nas tendências dos seus dados.
+O aplicativo **Pixel Pulse** para Wear OS oferece uma experiência independente no smartwatch, funciona diretamente no seu pulso e sincroniza-se sem interrupções com o seu telefone.
 
-### 2. Como funcionam os Alertas de Ruído? {: data-toc-key="noise-alerts" }
-Os Alertas de Ruído `[Plus+]` são um recurso de segurança proativo. Nas configurações da tela de Exposição, você pode definir um **Limite de Ruído** (por exemplo, 85 dB) e uma **Duração do Alerta** (por exemplo, 15 minutos). Se o monitor em segundo plano detetar que você permaneceu em um ambiente que excede esse limite por mais tempo do que a duração especificada, ele lhe enviará uma notificação, como um lembrete para fazer uma pausa ou usar proteção auditiva.
+### 1. Gravação Independente e Medidor {: data-toc-key="wear-recording" }
 
-### 3. Quais são as Configurações Avançadas `[Plus+]`? {: data-toc-key="advanced-settings" }
-O Pixel Pulse+ desbloqueia diversas configurações de nível profissional:
--   **Ponderação de Frequência (dBC/dBZ):** Embora a opção dBA (o padrão para a audição humana) seja gratuita, os utilizadores Plus podem alternar para dBC (para ruído de baixa frequência) ou dBZ (uma leitura plana e não ponderada) para análise técnica.
--   **Velocidade de Atualização Ajustável:** Controle a rapidez com que o medidor responde, equilibrando a vida útil da bateria com a necessidade de capturar mudanças sonoras rápidas.
--   **Feedback Háptico Ambiental:** Ative uma vibração contínua e sutil que acompanha a intensidade do som ambiente, de modo a proporcionar uma conexão sensorial única com o seu entorno.
+Grave sessões manuais ou execute o monitoramento contínuo de 24 horas em segundo plano diretamente no relógio, mesmo quando o telefone estiver fora de alcance. Escolha entre os fundos circulares OLED **Legacy**, **Fluid Wave** e **Dynamic Wave** `[Plus+]`.
+
+### 2. Sincronização V2 Sem Lacunas {: data-toc-key="wear-sync" }
+
+Quando o relógio se reconecta ao telefone, o Pixel Pulse executa um **Handshake de Inventário V2** sobre a **Camada de Dados Wearable do Android (`ChannelClient`)** para comparar os carimbos de data e hora do banco de dados e transmitir apenas as sessões ausentes ou os deltas de exposição — o que elimina duplicatas e mantém ambos os dispositivos alinhados. Você também pode acionar uma **Ressincronização Completa dos Dados** nas Configurações a qualquer momento.
+
+### 3. Noções Básicas de Navegação {: data-toc-key="wear-nav" }
+
+Deslize na horizontal pelo aplicativo do relógio para alternar entre **Medidor Principal**, **Histórico de Sessões**, **Painel de Exposição** `[Plus+]` e **Configurações**. Deslize para cima a partir do medidor para abrir a **Tela de Informações** (chips rápidos de status, deslocamento de calibração e alternadores inteligentes).
+
+### 4. Como Usar o Medidor Principal no Wear OS {: data-toc-key="wear-meter" }
+
+- **Controles com Transição de Forma:** Toque em **Iniciar**, **Pausar / Retomar** ou **Parar** com botões expressivos de transição de forma e um indicador animado de cronômetro pausado.
+- **Modo Imersivo:** Durante a gravação, toque no centro da tela para ocultar os controles e ampliar a leitura ao vivo de decibéis e as estatísticas Mín/Méd/Máx.
+
+### 5. Análises de Exposição, Blocos, Complicações e Widgets Glance do Wear OS 7+ {: data-toc-key="wear-history" }
+
+- **Exposição e Histórico no Pulso:** Navegue pelas sessões salvas (com reprodução no relógio, renomeação, favorito, exclusão e sincronização manual), inspecione as **Telas Completas de Detalhes de Saúde Acústica** (Qualidade do Sono, Fadiga Acústica, Padrões de Hábito, Tendências de 90 Dias) e gerencie a **Lixeira no Pulso** e a opção **Excluir por Período** diretamente no relógio.
+- **Widgets Glance do Wear OS 7+:** No Wear OS 7+, fixe widgets modernos Material 3 Glance para **dB Atuais**, **Últimas 24 h** e **Orçamento Semanal de Ruído**.
+- **Blocos e Complicações ao Vivo:** Adicione os Blocos **dB Atuais** (com acionamento instantâneo de **Verificação Rápida**), **Últimas 24 h** e **Orçamento de Ruído**, além das Complicações de mostrador de relógio **Nível de dB** e **Orçamento de Ruído**.
+- **Inteligência Fora do Pulso e Assunção Emergencial do Microfone:** Utiliza o sensor de baixa latência de detecção fora do pulso do relógio para entrar automaticamente no **Modo de Espera** quando você remove o relógio, e pode assumir o monitoramento contínuo sem falhas se o microfone do telefone for bloqueado por uma chamada.
+
+### 6. Pixel Pulse+ e Configurações no Wear OS {: data-toc-key="wear-settings" }
+
+A sua compra avulsa do **Pixel Pulse+** no telefone desbloqueia automaticamente o Wear OS sem custo adicional por meio de um JWT offline assinado criptograficamente. Abra **Configurações > Experiência do Usuário** no relógio para virar o **Cartão de Licença 3D**, acionar manualmente uma sincronização do Plus ou restaurar um backup local de 30 dias das configurações do Plus diretamente no pulso.
+
+## Pixel Pulse+: Saúde Acústica, Monitoramento e Alertas {: data-toc-key="plus-features" }
+
+A aba **Exposição** transforma o Pixel Pulse em um assistente proativo de saúde auditiva alinhado à **OMS** e à **ITU-T H.870** no telefone e no Wear OS.
+
+### 1. Motor de Saúde Acústica e Análise de Exposição {: data-toc-key="exposure-analysis" }
+
+Todas as médias utilizam **média acústica logarítmica** verdadeira e **Médias Ponderadas pelo Tempo (TWA)** ponderadas pelo intervalo de monitoramento, exigindo no mínimo **70% de confiança diária nos dados** antes de emitir alertas de recuperação ou fadiga para que períodos pausados nunca gerem alarmes falsos.
+
+- **Orçamento Semanal de Ruído (OMS e ITU-T H.870):** Acompanha a sua dose sonora semanal cumulativa em relação ao padrão de escuta segura **ITU-T H.870** (80 dB por 40 horas/semana) com um analisador de esgotamento de dose de 48 horas e um gráfico de histórico de orçamento de 4 semanas.
+- **Telas Interativas de Detalhes (Histórico de 90 Dias):** Toque em qualquer cartão do painel para abrir gráficos completos exploráveis por toque com sinais táteis:
+    - **Análise Diária, Semanal e Mensal:** Linha do tempo horária de 24 h, médias de 7 dias, **Picos Semanais** e progresso de 4 semanas.
+    - **Qualidade do Sono:** Avalia o ruído do quarto em relação à **meta de 30 dB da OMS**, acompanhando níveis médios, picos e **Interrupções Súbitas por Ruído**.
+    - **Recuperação Auditiva (Fadiga Acústica):** Acompanha a sua **"Bateria Auditiva"** e as horas silenciosas de recuperação em um gráfico de Bézier de 7 dias.
+    - **Padrões de Hábito:** Visualiza um **Mapa de Calor Diário** selecionável por toque (Manhã, Tarde, Noite), a divisão entre **Dias Úteis e Fim de Semana** e uma **Pontuação de Consistência** de 0 a 100.
+    - **Distribuição de Ruído e Calendário de Tendência de 90 Dias:** Gráfico de rosca com o tempo gasto em cada zona de ruído e uma grade interativa de calendário de 90 dias.
+- **Rotinas Diárias Personalizadas:** Configure os seus horários exatos de **Janela de Sono**, **Janela de Trabalho/Estudo** e **Dias de Trabalho** (sincronizados entre o telefone e o relógio) para desbloquear insights de **Estresse no Local de Trabalho** e **Ruído Pré-Sono**.
+
+### 2. Modos de Monitoramento, Intervalos e Sessões ao Vivo {: data-toc-key="monitoring-modes" }
+
+- **Modos de Monitoramento Multidispositivo:** Escolha entre **Automático** (delega de forma inteligente o monitoramento entre o telefone e o relógio com detecção fora do pulso e fallback de 5 minutos para dados antigos), **Apenas Telefone**, **Apenas Relógio** ou **Ambos**.
+- **Intervalos Personalizados de Monitoramento (5–60 min):** Ajuste a frequência com que o monitoramento em segundo plano coleta amostras do ambiente (padrão de 15 minutos) para equilibrar precisão e autonomia de bateria.
+- **Sessões ao Vivo:** Monitore continuamente eventos específicos (shows, voos, turnos de trabalho) com taxas de atualização selecionáveis (**Tempo real 1 s**, **Responsivo 15 s** ou **Equilibrado 1 min**), notificações ao vivo coloridas dinamicamente conforme os dB (com suporte ao **Now Bar** da Samsung) e um gráfico de resumo pós-sessão.
+
+### 3. Alertas Proativos de Ruído e Alertas Inteligentes de Saúde com Expiração Automática {: data-toc-key="noise-alerts" }
+
+- **Alertas Proativos de Ruído:** Defina um **Limite de Ruído** (dB) e uma **Duração do Alerta** personalizados (limitados dinamicamente ao intervalo de monitoramento para evitar configurações impossíveis). Todos os alertas disparados são registrados com o contexto completo.
+- **Alertas Inteligentes de Saúde (Baseados em Rotina):** Tarefas em segundo plano (`RoutineInsightWorker`) avaliam as suas rotinas diárias e enviam avisos contextuais com períodos de espera rigorosos por categoria e links diretos para o gráfico de detalhes correspondente.
+- **Notificações com Expiração Automática:** Para manter a central de notificações organizada, os alertas se dispensam automaticamente quando deixam de ser oportunos — após **1 hora** para alertas de exposição ambiental, **2 horas** para alertas de perigo, **8 horas** para insights da rotina diária e **16 horas** para resumos de tendências de longo prazo.
+
+### 4. Controles Avançados `[Plus+]` e Backup Local de 30 Dias das Configurações do Plus {: data-toc-key="advanced-settings" }
+
+- **Ponderação de Frequência (`dBC` / `dBZ`):** Alterne da opção gratuita **dBA** (audição humana) para **dBC** (ruído de baixa frequência ou com predominância de graves) ou **dBZ** (resposta plana, sem ponderação).
+- **Velocidade de Atualização Ajustável:** Desbloqueie as taxas de atualização **Lenta** e **Rápida** do medidor ao lado da taxa padrão **Normal**.
+- **Resposta Tátil Ambiente e Intensidade Personalizada:** Sinta a intensidade sonora em tempo real por meio de vibração contínua e personalize a força tátil (**Leve**, **Média**, **Forte**).
+- **Personalização Profunda:** Desbloqueie o **Editor da Barra de Ferramentas do Medidor**, **9+ Temas de Cores**, **Preto Puro AMOLED** e o visualizador **Dynamic Wave**.
+- **Backup Local de 30 Dias das Configurações:** Se o acesso ao Plus for interrompido (como após um reembolso ou alteração de pagamento), o Pixel Pulse salva automaticamente um **backup estritamente local** das suas preferências do Plus no dispositivo. Ao recuperar o acesso ao Plus enquanto o aplicativo permanecer instalado, você terá **30 dias** para restaurar ou descartar essas configurações por meio do banner de Configurações ou da janela de restauração (tanto no telefone quanto no Wear OS).
+
+## Backups Manuais e Automatizados (`.ppbk` V1 vs. V2) {: data-toc-key="manual-backup" }
+
+O Pixel Pulse inclui um sistema de backup criptografado que prioriza a privacidade com o formato **`.ppbk` (Pixel Pulse Backup)** para que você possa arquivar o seu histórico ou migrar sem dificuldades para um novo dispositivo.
+
+### 1. O Que Há Dentro de um Arquivo `.ppbk`? {: data-toc-key="ppbk-format" }
+
+Ao contrário das exportações em texto simples ou CSV, um arquivo `.ppbk` preserva o seu registro acústico completo:
+
+- **Sessões Gravadas:** Todas as sessões salvas, carimbos de data e hora, estatísticas, favoritos e formas de onda.
+- **Histórico de Exposição e Alertas:** Registros de exposição de longo prazo em segundo plano e registros de alertas disparados.
+- **Metadados:** Dispositivo de origem (telefone ou relógio), versão do esquema e cabeçalhos de integridade.
+
+### 2. Versão 1 de Backup (Legado) vs. Versão 2 (Atual) e Migração {: data-toc-key="backup-v1-v2" }
+
+O Pixel Pulse evoluiu o seu mecanismo `.ppbk` para suportar históricos de vários anos de forma confiável e sem limites de memória:
+
+- **Formato de Backup V1 (Legado — v1.18.0 a v1.22.3):** Criptografado com **AES-256-GCM** e carregava dados na memória para históricos menores de sessões.
+- **Formato de Backup V2 (Atual — v1.22.4+):** Reconstruído em torno de uma arquitetura de **JSON em fluxo contínuo** protegida por **criptografia nativa em C++ AES-256-CBC** (`c++_static`). A V2 é executada dentro de tarefas em segundo plano seguras em relação à memória, com progresso ao vivo na Barra Superior e estimativas de tempo restante, inclui o histórico de alertas de exposição, processa anos de dados sem falhas por falta de memória e gera um resumo detalhado de conclusão (intervalo de datas, tamanho do arquivo, duração, duplicatas ignoradas e itens corrompidos ignorados).
+- **Migração Automática e Compatibilidade com Versões Anteriores:** Você **não** precisa converter backups antigos manualmente. Quando você seleciona um arquivo legado **V1 `.ppbk`** durante a Restauração (ou durante a configuração inicial), o Pixel Pulse detecta automaticamente o cabeçalho, descriptografa o arquivo e migra todas as sessões e entradas de exposição de forma limpa para o esquema atual do banco de dados — com aplicação automática de desduplicação por carimbo de data e hora exclusivo e sinalizadores de exclusão reversível. Todos os novos backups manuais e agendados são sempre gravados no formato moderno **V2**.
+
+### 3. Restauração Inteligente (Mesclagem Não Destrutiva) {: data-toc-key="smart-restore" }
+
+A restauração de um arquivo `.ppbk` **nunca sobrescreve nem exclui** os dados existentes no seu dispositivo:
+
+- **Detecção de Duplicatas:** Verifica carimbos de data e hora exclusivos nas sessões e entradas de exposição para que os registros já presentes sejam ignorados com segurança.
+- **Mesclagem entre Dispositivos:** Combina com segurança backups de vários telefones ou relógios em uma única linha do tempo unificada sem criar duplicatas.
+
+### 4. Segurança, Criptografia e Agendamentos Automatizados {: data-toc-key="backup-security" }
+
+- **Criptografia Nativa em C++:** Os arquivos `.ppbk` não podem ser lidos em um editor de texto e incluem cabeçalhos mágicos e verificações de integridade antes da descriptografia.
+- **Backups Locais Automatizados:** Agende backups automáticos **Diários**, **Semanais** ou **Mensais** em **Configurações > Backup e Sincronização**. Os backups automatizados são armazenados localmente em uma pasta compatível com o Backup / Drive do Google integrado ao Android, sob a sua própria conta Google — nunca nos servidores de **fertwbr**.
+
+### 5. Como Fazer Backup ou Restaurar {: data-toc-key="using-backup" }
+
+- **Backup Manual:** Acesse **Configurações > Backup e Sincronização > Fazer Backup Agora** (executa em segundo plano com progresso na Barra Superior) e salve o arquivo `.ppbk` no dispositivo, no cartão SD ou no Google Drive.
+- **Restaurar a Qualquer Momento:** Acesse **Configurações > Backup e Sincronização > Restaurar**, toque diretamente em qualquer arquivo `.ppbk` no seu gerenciador de arquivos ou aplicativo de e-mail, ou utilize a etapa dedicada de **Restaurar Backup** integrada ao fluxo de configuração inicial em um novo telefone.
 
 ## Privacidade e Tratamento de Dados {: data-toc-key="data-privacy" }
 
-A sua privacidade é fundamental. Eis exatamente quais os dados que o aplicativo trata e de que forma.
+O Pixel Pulse é **100% livre de anúncios** e foi desenvolvido para manter a sua vida acústica privada:
 
-### 1. Medição em Tempo Real e Sessões Salvas (Todos os Utilizadores) {: data-toc-key="privacy-sessions" }
--   **O áudio é gravado?** Não. O microfone é utilizado para medir a pressão sonora, e o áudio bruto é descartado de imediato. **Nenhum áudio é salvo em momento algum.**
--   **O que é salvo?** Ao salvar uma sessão, o aplicativo armazena uma lista de números de decibéis calculados (por exemplo, 65.4, 66.1, 65.9) e estatísticas da sessão (min, max, duração).
--   **Onde fica armazenado?** Estes dados são armazenados em um banco de dados local e privado, **apenas no seu dispositivo**. Eles nunca saem do seu telefone, a menos que você opte por exportá-los.
+### 1. Medição em Tempo Real e Sessões Salvas {: data-toc-key="privacy-sessions" }
 
-### 2. Monitoramento de Exposição Sonora (Utilizadores do Pixel Pulse+) {: data-toc-key="privacy-exposure" }
--   **Como funciona?** A cada 15 minutos, aproximadamente, o aplicativo desperta por alguns segundos, mede o nível de som médio e salva duas informações: um **carimbo de data/hora** e um único **número de decibéis**.
--   **O áudio é gravado em segundo plano?** Absolutamente não. O processo é o mesmo do medidor em tempo real: medir, calcular e descartar o áudio instantaneamente.
--   **Onde esses dados são armazenados?** Eles também são armazenados no mesmo banco de dados local e privado no seu dispositivo.
--   **Algum dado é partilhado?** Não. Todas as análises, gráficos e informações são gerados 100% no próprio dispositivo.
+- **Zero Gravação de Áudio:** Os buffers brutos do microfone são convertidos em valores de decibéis na memória em tempo real e descartados imediatamente. **Nenhuma voz ou áudio é gravado ou armazenado.**
+- **Banco de Dados 100% Local:** Sessões salvas, registros de exposição, rotinas e itens da Lixeira permanecem estritamente dentro do banco de dados privado Room do seu dispositivo.
 
-### 3. Sincronização e Backup (Wear OS) {: data-toc-key="sync-data-privacy" }
--   **Como ocorre a transferência dos dados?** Utilizamos a segura **API Android Wearable Data Layer** (parte do Google Play Services) para transferir os dados da sessão do seu Relógio para o seu Telefone.
--   **Os dados são armazenados em servidores?** Não. O Pixel Pulse não possui servidores de backend próprios. O processo de sincronização é estritamente de **Dispositivo para Dispositivo**.
--   **E quanto ao Cloud Sync?** Se o seu relógio e o seu telefone não estiverem conectados via Bluetooth, o sistema poderá usar o Google Cloud Sync (criptografado) para retransmitir os dados via Wi-Fi/LTE. Isso é gerido integralmente pelo Sistema Android para garantir a entrega; o Pixel Pulse não acessa nem armazena esses dados de forma externa.
--   **Posso desativar isso?** Sim. Você pode desativar a "Sincronização Automática" no menu **Configurações > Sincronização e Backup** do seu relógio a qualquer momento.
+### 2. Monitoramento em Segundo Plano e Painel de Privacidade {: data-toc-key="privacy-exposure" }
 
-Nós **não** coletamos, não partilhamos e não temos qualquer acesso ao seu áudio ou aos seus dados de medição.
+Quando ativado, o monitoramento em segundo plano coleta periodicamente amostras do som ambiente por alguns segundos no intervalo escolhido (5–60 min) e armazena apenas um **carimbo de data e hora** e um **valor de decibéis**. Você pode verificar a atividade do microfone a qualquer momento no **Painel de Privacidade** do Android.
 
-## Backup Manual e Restauração (.ppbk) {: data-toc-key="manual-backup" }
+### 3. Esclarecimento sobre Sincronização no Wear OS e Serviços em Nuvem {: data-toc-key="sync-data-privacy" }
 
-O Pixel Pulse oferece um sistema de backup manual robusto e focado na privacidade, o que lhe permite transferir os seus dados entre dispositivos ou manter arquivos offline. Esse sistema utiliza um formato de arquivo proprietário: **`.ppbk` (Backup do Pixel Pulse)**.
+- **Dados Acústicos (Apenas de Dispositivo para Dispositivo):** Sessões, histórico de exposição e rotinas sincronizam-se estritamente entre o relógio e o telefone por meio da **API da Camada de Dados Wearable do Android** — eles **nunca** são enviados para os servidores de **fertwbr**.
+- **Backend Mínimo Apenas para Segurança e Suporte:** O Pixel Pulse utiliza **Firebase Cloud Functions**, **Anonymous Auth**, **Cloud Firestore** (que armazena apenas um sinalizador anônimo de licença vinculado a um UID aleatório), **Play Integrity / App Check** e **Resend** exclusivamente para verificação de compra, proteção contra adulteração e feedback voluntário do usuário.
 
-### 1. O que é um arquivo `.ppbk`? {: data-toc-key="ppbk-format" }
-Um arquivo `.ppbk` é um contêiner seguro e criptografado que guarda todo o seu histórico do Pixel Pulse. Diferente de exportações simples em texto ou CSV, este arquivo contém:
--   **Gravações de Sessão:** Todas as suas sessões salvas de medição de áudio.
--   **Histórico de Exposição:** Os seus dados de monitoramento em segundo plano de longo prazo.
--   **Metadados:** Informações sobre qual dispositivo (Telefone ou Relógio) gerou os dados e a versão do aplicativo.
+## Recursos Experimentais {: data-toc-key="experimental-features" }
 
-### 2. Restauração Inteligente (Estratégia de Mesclagem) {: data-toc-key="smart-restore" }
-A restauração de dados no Pixel Pulse **não é destrutiva**. Utilizamos uma estratégia de "Mesclagem Inteligente":
--   **Sem Substituição:** A restauração de um backup **não** excluirá nem substituirá os seus dados existentes.
--   **Deteção de Duplicatas:** O aplicativo verifica o carimbo de data/hora exclusivo de cada sessão e entrada de exposição.
--   **Integração Contínua:** Ele apenas importa os registos que não existem atualmente no seu dispositivo. Isso permite-lhe combinar dados de múltiplos backups ou de dispositivos diferentes sem criar duplicatas.
+Usuários avançados e testadores podem desbloquear os **Recursos Experimentais** ao abrir **Configurações > Sobre e Ajuda** e **tocar e manter pressionada a versão do aplicativo**. Isso revela alternadores de interface e recursos em estágio inicial, além de ferramentas de diagnóstico, antes que eles passem para versões padrão. Você pode desativar os Recursos Experimentais a qualquer momento sem afetar os seus dados salvos.
 
-### 3. Segurança e Criptografia {: data-toc-key="backup-security" }
-Os seus dados sonoros são confidenciais, pelo que os nossos backups são criptografados por padrão. Não é possível simplesmente abrir um arquivo `.ppbk` num editor de texto.
--   **Padrão de Criptografia:** Utilizamos **AES-256-GCM** (Advanced Encryption Standard in Galois/Counter Mode) com NoPadding. Este é um algoritmo padrão da indústria utilizado para proteger dados confidenciais.
--   **Verificação de Integridade:** O arquivo inclui um "Cabeçalho Mágico" exclusivo e vetores de inicialização para garantir que o arquivo não foi corrompido ou adulterado antes da descriptografia.
+## Solução de Problemas e Perguntas Frequentes {: data-toc-key="troubleshooting" }
 
-### 4. Como utilizá-lo {: data-toc-key="using-backup" }
--   **Para fazer Backup:** Aceda a **Configurações > Gestão de Dados > Backup**. Isto irá gerar um arquivo `.ppbk` que você poderá salvar no Google Drive, enviar por e-mail ou armazenar no sistema de arquivos do seu telefone.
--   **Para Restaurar:** Aceda a **Configurações > Gestão de Dados > Restaurar** e selecione um arquivo `.ppbk` válido. O aplicativo processará o arquivo e informá-lo-á sobre quantos itens novos foram importados.
+### Por Que Aparece "Microfone em Uso por Outro Aplicativo"? {: data-toc-key="mic-blocked" }
 
-## Resolução de Problemas e Perguntas Frequentes {: data-toc-key="troubleshooting" }
+O Android permite que apenas um aplicativo capture o microfone por vez (por exemplo, durante chamadas telefônicas, mensagens de voz do WhatsApp ou gravação de vídeo):
 
-### Por que motivo exibe a mensagem "Microfone em uso por outro aplicativo"? {: data-toc-key="mic-blocked" }
-Por razões de privacidade e segurança, o sistema operacional Android permite que apenas um aplicativo acesse o microfone de cada vez. Se você realizar uma chamada telefônica, gravar uma mensagem de voz (por exemplo, no WhatsApp) ou utilizar a câmera, o Android bloqueará temporariamente o acesso do Pixel Pulse ao hardware.
-- **Gravação Manual:** Se você tentar iniciar uma gravação enquanto o microfone estiver bloqueado, verá um aviso. Se já houver uma gravação em andamento e outro aplicativo assumir o controle, o Pixel Pulse **pausará** a sua gravação de forma adequada para evitar a perda de dados.
-- **Sessões Contínuas e ao Vivo:** Se uma sessão em segundo plano estiver ativa, o aplicativo entrará num estado de "Espera". Ele monitorará o hardware de forma silenciosa e retomará o rastreamento de forma automática assim que a sua chamada ou nota de voz for concluída. Você não precisa fazer nada!
-- **Isso é um erro?** Não, este é o comportamento padrão do Android. No entanto, se você tiver certeza absoluta de que nenhum outro aplicativo utiliza o microfone e o problema persistir, experimente reiniciar o seu dispositivo. Se o problema continuar, por favor, envie-nos o seu feedback através do aplicativo!
+- **Gravação Manual:** O Pixel Pulse exibe um estado claro de bloqueio (em vez de leituras zeradas contínuas) e pausa com segurança a sua sessão sem perda de dados.
+- **Monitoramento Contínuo e ao Vivo (Retomada Automática e Assunção pelo Relógio):** O Pixel Pulse monitora passivamente o encerramento do aplicativo concorrente, verifica a disponibilidade com intervalo progressivo limitado (15 s, 30 s, 60 s) e **retoma automaticamente** no momento em que o microfone fica livre. No modo multidispositivo **Automático**, o seu relógio **Wear OS** pareado pode até interceptar o bloqueio e assumir o monitoramento até que o microfone do telefone volte a ficar disponível.
 
-### O monitoramento em segundo plano parece parar de funcionar. {: data-toc-key="background-stop" }
-Alguns fabricantes de telefones utilizam medidas agressivas de economia de bateria que podem encerrar aplicativos em segundo plano. Para garantir um monitoramento confiável, por favor, **desative a Otimização de Bateria** para o Pixel Pulse. O aplicativo exibirá um banner para orientá-lo caso detete que a otimização se encontra ativa.
+### O Monitoramento em Segundo Plano Para Após a Reinicialização ou é Encerrado. {: data-toc-key="background-stop" }
 
-### As minhas leituras parecem imprecisas. {: data-toc-key="readings-inaccurate" }
-Para obter os melhores resultados, aponte o microfone principal do seu dispositivo em direção à fonte de som e certifique-se de que ele não está coberto. Utilize o recurso de **Calibração** para ajustar as leituras em relação a um dispositivo de referência.
+- **Desative a Otimização de Bateria:** Defina o Pixel Pulse como **Sem restrições** nas Configurações de Bateria do Android (o aplicativo exibe um banner se a otimização de bateria estiver ativa).
+- **Reinicialização e Monitoramento de Integridade:** Após a reinicialização do dispositivo ou a atualização do aplicativo, o Pixel Pulse exibe imediatamente uma notificação de toque único para retomar o monitoramento e executa verificações de integridade a cada 30 minutos para recuperar automaticamente serviços interrompidos.
+
+### As Minhas Leituras Parecem Imprecisas. {: data-toc-key="readings-inaccurate" }
+
+Aponte o microfone principal do dispositivo na direção da fonte sonora, mantenha-o descoberto por capas espessas ou dedos e utilize a **Calibração do Microfone** (até ±50 dB) em comparação com um medidor de referência. Se você não recalibrou o aplicativo desde a versão **1.25.0**, execute uma calibração rápida para adequá-lo ao Acoustic Engine v2.1.
+
+### Erros de Verificação do Aplicativo e Segurança (`CLOCK_SKEW` / Versão Não Oficial) {: data-toc-key="verification-errors" }
+
+- **"Data e Hora Incorretas" (`CLOCK_SKEW`):** Certificados HTTPS seguros e a verificação do Firebase exigem um relógio preciso. Toque em **Configurações de Data e Hora** na tela de erro (ou abra **Configurações > Sistema > Data e hora** no Android/Wear), ative **Data e hora automáticas** e **Fuso horário automático** e, em seguida, abra o Pixel Pulse novamente.
+- **"Versão Não Oficial Detectada" / Falha na Verificação:** Certifique-se de que o Pixel Pulse foi instalado diretamente da **Google Play Store** oficial, de que o Google Play Services está atualizado e de que a data e a hora automáticas estão ativadas. Usuários legítimos offline **nunca** ficam bloqueados — as licenças verificadas do Pixel Pulse+ permanecem desbloqueadas offline por meio de tokens JWT RS256 assinados.
+
+### Como Restaurar o Pixel Pulse+ e a Sincronização do Plus no Wear OS {: data-toc-key="restore-plus" }
+
+- **No Telefone:** Abra **Configurações > Pixel Pulse+** e toque em **Restaurar Compras** enquanto estiver conectado à conta Google utilizada na compra. A janela de restauração exibe diagnósticos específicos caso ocorra um erro de rede ou de verificação.
+- **No Wear OS:** Certifique-se de que o relógio esteja conectado ao telefone via Bluetooth ou Wi-Fi, abra o Pixel Pulse no telefone, abra **Configurações > Experiência do Usuário** no relógio e toque no **Sync EdgeButton**.
 
 ## Suporte e Feedback {: data-toc-key="support" }
 
-- **Feedback no Aplicativo:** A melhor forma de nos contatar é através de **Configurações > Sobre e Ajuda > Enviar Feedback**.
-- **Contato:** [Envie-nos uma mensagem aqui](/feedback?source=pixelpulse).
+- **Feedback no Aplicativo (Recomendado):** Abra **Configurações > Sobre e Ajuda > Enviar Feedback**. Oferece salvamento automático de rascunho, categorias expandidas (Bug, Falha, Desempenho, Widgets e Wearables, Reembolso, Solicitação de Recurso), até **7 MB** em capturas de tela ou anexos e logs operacionais de diagnóstico anexados automaticamente (limitados a 512 KB). Se a verificação bloquear o formulário na nuvem, um botão alternativo de e-mail aparecerá automaticamente.
+- **Portal na Web e Feedback:** [https://apps.fertwbr.com](https://apps.fertwbr.com)
+- **E-mail de Suporte:** [support@fertwbr.com](mailto:support@fertwbr.com)
 
-Obrigado por escolher o **Pixel Pulse**!
+## Aspectos Legais e Privacidade {: data-toc-key="privacy" }
+
+Consulte as nossas políticas legais completas a qualquer momento:
+
+- **Política de Privacidade:** [https://apps.fertwbr.com/pixelpulse/privacy](https://apps.fertwbr.com/pixelpulse/privacy)
+- **Termos de Uso:** [https://apps.fertwbr.com/pixelpulse/terms](https://apps.fertwbr.com/pixelpulse/terms)
+
+Agradecemos por escolher o **Pixel Pulse**!
