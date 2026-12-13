@@ -1,47 +1,58 @@
 # Elevate Your Experience with Pixel Pulse+ {: data-toc-key="top" }
 
-Upgrade to Pixel Pulse+ with a **simple one-time purchase** and unlock a suite of proactive, professional-grade tools. Transform Pixel Pulse from a powerful sound meter into a comprehensive hearing health, analysis, and customization companion.
+Core sound metering, session recording, interactive playback, plain-text summaries, and **100% ad-free, offline-first privacy** are built into **Pixel Pulse** for everyone. Upgrading to **Pixel Pulse+** with a **one-time purchase** unlocks proactive hearing health analytics, background monitoring, deep customization, and Wear OS Plus features—while directly funding independent development so the app stays ad-free.
 
 ## The Plus Advantage: What You Unlock {: data-toc-key="features" }
 
 | Feature | Description |
 | :--- | :--- |
-| <md-icon>auto_awesome</md-icon> **Sound Exposure Analysis** | **The Big Picture:** Unlock a dedicated screen that automatically tracks your sound exposure in the background. Visualize your daily, weekly, and monthly trends to understand your environment over time. |
-| <md-icon>notifications_active</md-icon> **Proactive Noise Alerts** | **Stay Safe:** Protect your hearing automatically. Set a custom dB threshold and time duration, and receive a notification if you are exposed to potentially harmful noise levels for too long. |
-| <md-icon>shield</md-icon> **Weekly Noise Budget** | **WHO Recommended:** Turn hearing health into a simple, visual goal. Based on WHO recommendations, this tool tracks your weekly exposure to loud sounds, ensuring you stay within a safe range. |
-| <md-icon>palette</md-icon> **Deep Customization** | **Make it Yours:** Unlock the **Meter Toolbar Editor** to rearrange your workspace, access **9 exclusive color themes** (like Emerald, Sunset, and Teal), and enable **AMOLED Mode** for pure black battery savings. |
-| <md-icon>podcasts</md-icon> **Live Notifications** | **Real-time Status:** Track real-time decibel levels and session duration directly from your notification shade and lock screen with a live, updating notification. |
-| <md-icon>image</md-icon> **Shareable Image Exports** | **Visual Sharing:** Turn your data into visuals. Generate and export beautiful, shareable images of your session summaries and waveform charts to post on social media or keep for your records. |
-| <md-icon>table_chart</md-icon> **Full Data Export (CSV)** | **Your Data, Your Rules:** Export the complete, timestamped history of your sessions to a CSV file. Perfect for creating reports, academic use, or importing into Excel/Sheets. |
-| <md-icon>equalizer</md-icon> **Professional Weighting** | **Expert Analysis:** Switch between A, C, and Z weighting filters (dBA, dBC, dBZ) for technical analysis trusted by audio engineers and acousticians. |
-| <md-icon>speed</md-icon> **Adjustable Update Speed** | **Precision Control:** Fine-tune your meter's responsiveness. Switch between Slow, Normal, and Fast update speeds to balance battery life with the need to capture rapid sound changes. |
-| <md-icon>vibration</md-icon> **Ambient Haptic Feedback** | **Feel the Sound:** Enable a subtle, continuous vibration that reflects the real-time intensity of your environment, adding a new layer of sensory awareness. |
-| <md-icon>rocket_launch</md-icon> **Support Development** | **Indie Dev:** Your purchase directly funds ongoing improvements, visual polish, and the creation of powerful new features. Thank you for supporting independent software! |
+| <md-icon>security</md-icon> **Background Monitoring** | Periodically samples ambient noise in the background with configurable intervals (5–60 min) and battery-conscious scheduling. |
+| <md-icon>podcasts</md-icon> **Live Notifications** | Real-time foreground recording notifications with dynamic dB coloring, session controls, and Samsung **Now Bar** support. |
+| <md-icon>insights</md-icon> **Deep Analytics & Smart Insights** | Dedicated **Exposure** dashboard and 90-day detail views (Daily, Weekly, Monthly, Sleep Quality, Ear Recovery, Habit Patterns, Noise Distribution, and 90-day trends) plus personalized health insights. |
+| <md-icon>notifications_active</md-icon> **Proactive & Smart Health Alerts** | Custom noise-limit/duration warnings and auto-expiring routine-based health alerts with deep links into your analytics. |
+| <md-icon>data_usage</md-icon> **Weekly Noise Budget** | Track your weekly sound dose against **WHO** and **ITU-T H.870** safe listening recommendations. |
+| <md-icon>palette</md-icon> **Advanced Customization & Dynamic Wave** | Unlock **9+ color themes**, **Pure Black AMOLED**, the drag-and-drop **Meter Toolbar Editor**, and the **Dynamic Wave** background visualizer. |
+| <md-icon>image</md-icon> **Rich Image & CSV Exports** | Export session summaries and waveform charts as shareable images (with preview) or export full timestamped session data to **CSV**. |
+| <md-icon>tune</md-icon> **Frequency Weighting (`dBC` / `dBZ`)** | Switch beyond standard `dBA` to **dBC** (low-frequency noise) or **dBZ** (flat/unweighted response). |
+| <md-icon>speed</md-icon> **Adjustable Update Speed** | Unlock **Slow** and **Fast** meter refresh rates alongside standard **Normal**. |
+| <md-icon>vibration</md-icon> **Ambient Haptics** | Continuous tactile vibration that scales with real-time sound intensity. |
+| <md-icon>backup</md-icon> **30-Day Local Settings Backup** | Automatically saves a strictly local backup of your Plus preferences if access is ever interrupted, giving you 30 days to restore them upon regaining Plus. |
+| <md-icon>favorite</md-icon> **Support Development** | Directly support independent software development and help keep the app 100% ad-free. |
+
+## ⌚ Included on Wear OS at No Extra Cost {: data-toc-key="wearos" }
+
+Your one-time **Pixel Pulse+** license synchronizes automatically from your phone to your paired **Wear OS** watch via Google Play Services (Wearable Data Layer) using a cryptographically signed offline token:
+
+- Unlock on-wrist **Background Monitoring**, **Exposure Analytics**, **Noise Budget**, **Smart Health Alerts**, `dBC`/`dBZ` weighting, adjustable speed, **Ambient Haptics**, **Dynamic Wave**, and the **3D Flippable License Card**.
+- Includes **Wear OS 7+ Glance Widgets**, **Tiles**, and **Live Complications** on your watch face, plus 30-day local Plus settings restoration on the watch.
 
 ## Compare Editions {: data-toc-key="comparison" }
 
-| Feature | Free | Plus |
+| Feature | Free | Pixel Pulse+ (Phone & Wear OS) |
 | :--- | :--- | :--- |
-| Real-time Meter (dBA) | Included | Included |
-| Session Recording | Included | Included |
-| Interactive Playback | Included | Included |
-| **Background Monitoring** | X | **Included** |
-| **Daily/Weekly Analysis** | X | **Included** |
-| **Noise Budget & Alerts** | X | **Included** |
-| **Live Notifications** | X | **Included** |
-| **Themes & AMOLED** | System Only | **9+ Themes** |
-| **Image & CSV Export** | Text Only | **Full Export** |
-| **Weighting (C & Z)** | X | **Included** |
-| Ad-Free & Privacy Focused | Included | Included |
+| **100% Ad-Free & Local Processing** | Included | Included |
+| Real-Time Meter (`dBA`) & Live Min/Avg/Max Stats | Included | Included |
+| Session Recording, Interactive Playback & Text Export | Included | Included |
+| Microphone Calibration (±50 dB) & Recycle Bin | Included | Included |
+| Material You & Legacy / Fluid Wave Backgrounds | Included | Included |
+| **Background Monitoring, Modes & Intervals** | — | **Included** |
+| **Daily/Weekly/Monthly Analytics & 90-Day Trends** | — | **Included** |
+| **Weekly Noise Budget (WHO / ITU-T H.870)** | — | **Included** |
+| **Proactive Noise & Auto-Expiring Health Alerts** | — | **Included** |
+| **Live Notifications & Samsung Now Bar** | — | **Included** |
+| **9+ Color Themes, AMOLED, Toolbar Editor & Dynamic Wave** | — | **Included** |
+| **Shareable Image & CSV Exports** | — | **Included** |
+| **Frequency Weighting (`dBC` & `dBZ`) & Adjustable Speed** | — | **Included** |
+| **Ambient Haptics & 30-Day Local Plus Backup** | — | **Included** |
 
 ## Frequently Asked Questions {: data-toc-key="faq" }
 
 | Question | Answer |
 | :--- | :--- |
-| **Is this a subscription?** | No. Pixel Pulse+ is a one-time purchase. You pay once and own it forever, including future updates. |
-| **Can I use it on multiple devices?** | Yes. If you use the same Google Account, you can restore your purchase on any Android device. |
-| **Does it work offline?** | Yes. All features, including analysis and exports, work 100% offline. No data ever leaves your device. |
+| **Is this a subscription?** | No. Pixel Pulse+ is a **one-time purchase**—pay once and keep access to the Plus feature set without recurring payments. |
+| **Does it work offline?** | Yes. Once verified, a locally cached RS256 signed token keeps Pixel Pulse+ unlocked on both your phone and Wear OS watch even without internet access. |
+| **Can I restore my purchase on another device?** | Yes. Sign in with the same Google Account, tap **Restore Purchases** under **Settings > Pixel Pulse+**, and sync with your Wear OS watch if needed. |
 
 ## Why a One-Time Purchase? {: data-toc-key="why" }
 
-We believe in providing lasting value. Instead of a recurring subscription, Pixel Pulse+ is a single purchase that permanently unlocks all current and future premium features—including new additions like the Toolbar Editor and Image Exports. It's a simple, honest way to get the most out of the app and support its continued evolution.
+Instead of recurring subscription fatigue or ads, a single purchase unlocks the Pixel Pulse+ toolkit across Phone and Wear OS while funding ongoing acoustic engine improvements, platform updates, and independent development.

@@ -1,74 +1,63 @@
 # Your Personal Sound Expert & Hearing Coach 🎙️✨ {: data-toc-key="top" }
 
-Measure your world with unmatched style and precision. **Pixel Pulse** is more than just a decibel meter; it's a beautifully designed, privacy-focused audio companion for Android. Whether you are monitoring noise levels at work, ensuring safe listening habits, or just curious about your environment, Pixel Pulse gives you the data you need in a modern package.
+Measure real-world sound levels, monitor daily noise exposure, and protect your hearing across your Android phone, tablet, foldable, and **Wear OS** smartwatch. **Pixel Pulse** is built with **Material 3 Expressive** design, **100% ad-free**, and engineered to keep your audio and measurement history on-device.
 
-## What's New in Version 1.17 {: data-toc-key="whats-new" }
+## What's New in Version 1.26 {: data-toc-key="whats-new" }
 
-The latest update brings a massive focus on **Deep Customization** and **User Experience**. We believe your tools should adapt to you, not the other way around.
+Version **1.26.0** delivers up to **30% faster cold starts** and up to **40% smaller app size** via Baseline Profiles and build optimizations, plus major upgrades across Phone and Wear OS:
 
 <div class="feature-grid">
     <div class="feature-card">
-        <md-icon>edit_attributes</md-icon>
-        <h4>Meter Toolbar Editor</h4>
-        <p>Make the app truly yours. You can now use a drag-and-drop editor to fully customize the main action bar. Reorder, add, or remove actions like Speed, Theme, or Calibration to fit your exact workflow.</p>
+        <md-icon>watch</md-icon>
+        <h4>Wear OS Plus & 3D License Card</h4>
+        <p>Experience dedicated Wear Material 3 Plus screens, a <strong>3D flippable license card</strong>, 30-day local Plus settings restore on your wrist, and reliable offline entitlement validation.</p>
     </div>
     <div class="feature-card">
-        <md-icon>palette</md-icon>
-        <h4>9 New Color Themes</h4>
-        <p>Express yourself with an expanded palette including <strong>Emerald, Sunset, Crimson, Teal</strong>, and more. Plus, a dedicated <strong>AMOLED Mode</strong> for pure black battery savings.</p>
+        <md-icon>notifications_active</md-icon>
+        <h4>Auto-Expiring Smart Alerts</h4>
+        <p>Keep your notification shade clean—exposure warnings, danger alerts, routine insights, and trend summaries automatically dismiss themselves once no longer timely.</p>
     </div>
     <div class="feature-card">
-        <md-icon>share</md-icon>
-        <h4>Shareable Image Exports</h4>
-        <p>Turn your data into beautiful visuals. Export session summaries and waveform charts as shareable images directly to your gallery or social media.</p>
+        <md-icon>backup</md-icon>
+        <h4>30-Day Local Backup & Multi-File Feedback</h4>
+        <p>Restore saved Plus settings within a 30-day window after regaining access, and send feedback with up to <strong>7 MB</strong> of multi-file attachments and smart guidance.</p>
     </div>
 </div>
 
 ## A Powerful Toolkit, Free for Everyone {: data-toc-key="free-features" }
 
-Pixel Pulse provides a suite of professional-grade features completely free. We are committed to providing high-quality tools for understanding your immediate sound environment without ads or paywalls for core functionality.
+Core sound metering, session recording, calibration, and privacy protections are free for everyone—with **zero ads** and no tracking.
 
 <div class="feature-highlights">
     <div class="highlight-item">
         <md-icon>speed</md-icon>
-        <h5>High-Precision Meter</h5>
-        <p>Powered by a custom FFT implementation and <code>AudioRecord</code> engine, our meter offers professional accuracy. Choose between <strong>Slow, Normal, and Fast</strong> update speeds to capture every peak or get a stable average.</p>
+        <h5>Acoustic Engine v2.1 Meter</h5>
+        <p>Powered by <code>AudioRecord</code> and a custom FFT with Hann window compensation, live <strong>MIN / AVG / MAX</strong> stats, 7 intensity zones, and <strong>A-Weighting (dBA)</strong>.</p>
     </div>
     <div class="highlight-item">
         <md-icon>graphic_eq</md-icon>
-        <h5>Interactive History & Playback</h5>
-        <p>Don't just measure—analyze. Save your sessions and review them with a detailed, interactive scrolling chart. Scrub through the timeline to see exactly when and how loud a specific event was.</p>
+        <h5>History, Replay & Recycle Bin</h5>
+        <p>Save recordings, scrub interactive waveforms at 60fps with <strong>Auto Speed</strong>, filter by source or favorites, copy plain-text summaries, and recover items from the <strong>Recycle Bin</strong>.</p>
     </div>
     <div class="highlight-item">
         <md-icon>tune</md-icon>
-        <h5>Calibration & Weighting</h5>
-        <p>Tailor the app to your hardware. Use the <strong>Microphone Calibration</strong> to apply a decibel offset against a reference device. (A-Weighting is included standard for human hearing perception).</p>
+        <h5>±50 dB Calibration & Wave Visualizers</h5>
+        <p>Calibrate your microphone with fine 1.0 dB steps and extreme-offset warnings, and choose between <strong>Legacy</strong> and <strong>Fluid Wave</strong> backgrounds.</p>
     </div>
     <div class="highlight-item">
         <md-icon>design_services</md-icon>
-        <h5>Material You Design</h5>
-        <p>Winner of the aesthetic game. Pixel Pulse is built from the ground up with <strong>Material 3</strong>. It supports dynamic colors that adapt to your wallpaper, responsive layouts for tablets/foldables, and delightful animations throughout.</p>
+        <h5>Material 3 Expressive & Foldables</h5>
+        <p>Dynamic Material You colors, responsive tablet/foldable layouts, and tactile haptics—with all sound data processed locally on your device.</p>
     </div>
 </div>
 
+## Wear OS Companion & Pixel Pulse+ {: data-toc-key="plus" }
 
-## Pixel Pulse+ : The Ultimate Experience {: data-toc-key="plus" }
+Use **Pixel Pulse** standalone on **Wear OS** for wrist recording, off-body detection, **Tiles**, **Complications**, and **Wear OS 7+ Glance Widgets**. Unlock **Pixel Pulse+** (one-time purchase, automatically synced to Wear OS) to turn the app into a proactive hearing health coach:
 
-Unlock the full potential of your device with **Pixel Pulse+**. This one-time purchase transforms the app from a passive tool into a proactive **Hearing Health Coach**.
-
-### 🛡️ Protect Your Hearing
-* **Automatic Background Monitoring:** The app efficiently checks sound levels periodically throughout the day (without draining your battery) to build a complete picture of your exposure.
-* **Weekly Noise Budget:** Based on **WHO recommendations**, this smart feature tracks your "safe" listening hours for the week, giving you a simple visual goal to prevent hearing fatigue.
-* **Proactive Alerts:** Get notified *before* damage happens. Receive alerts when you've been in a loud environment for too long.
-
-### 📊 Deep Analysis & Insights
-* **Daily, Weekly & Monthly Reports:** Spot trends in your life. Are your Tuesdays louder than your Sundays? Is your commute the problem? Our beautiful charts visualize your habits over time.
-* **Live Sessions:** Actively monitor specific events (like a concert or work shift) with real-time stats, a sparkline notification chart, and a detailed post-session summary.
-
-### 🎨 Pro Customization & Tools
-* **Advanced Frequency Weighting:** Unlock **C-Weighting** (for low-frequency noise) and **Z-Weighting** (flat response) for professional measurements.
-* **Data Export:** Take your data with you. Export full session logs to **CSV** for analysis in Excel or Sheets.
-* **Ambient Haptics:** Feel the sound. Enable haptic feedback that vibrates your phone in sync with the sound intensity—a unique sensory experience.
+- **Hearing Health & Exposure Analytics:** Periodic background monitoring, **WHO & ITU-T H.870** Weekly Noise Budget, custom **Sleep & Work routines**, auto-expiring **Smart Health Alerts**, and 90-day interactive charts (Sleep Quality, Ear Recovery, Habit Heatmap, Trends).
+- **Live Notifications & Monitoring Modes:** Real-time dB-colored recording notifications (including Samsung **Now Bar**), **Automatic** multi-device monitoring with fallback, and custom intervals (5–60 min).
+- **Pro Tools & Deep Customization:** **dBC / dBZ** weighting, **Slow / Normal / Fast** update speeds, **Ambient Haptics**, **Dynamic Wave** background, **9+ color themes**, **Pure Black AMOLED**, **Meter Toolbar Editor**, and **Image / CSV exports**.
 
 <br>
 
@@ -76,13 +65,12 @@ Unlock the full potential of your device with **Pixel Pulse+**. This one-time pu
     <md-outlined-button>Explore Pixel Pulse+ Features</md-outlined-button>
 </a>
 
-
 ## Privacy First {: data-toc-key="privacy" }
 
-Your audio is your business. Pixel Pulse is designed with privacy as a core tenet.
+Your audio stays yours:
 
-* **On-Device Processing:** All sound analysis happens directly on your phone.
-* **No Audio Recording:** When monitoring exposure, the app calculates the decibel level and immediately discards the raw audio data. No conversation or sound is ever saved to storage or sent to a server.
-* **Transparent Permissions:** We only ask for the microphone permission when you are ready to measure.
+- **100% On-Device Audio:** Microphone signals are analyzed locally in real time and discarded immediately—**no raw audio is ever recorded, saved, or uploaded**.
+- **Device-to-Device Sync:** Sessions and exposure data sync directly between your phone and Wear OS watch via the Wearable Data Layer.
+- **100% Ad-Free & Zero Behavioral Tracking:** No ads, no ad identifiers, and no behavioral profiling.
 
 <div class="spacer"></div>

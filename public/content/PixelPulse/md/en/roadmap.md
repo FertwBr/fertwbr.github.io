@@ -3,40 +3,35 @@
 Welcome to the Pixel Pulse roadmap! Our mission is to build the most reliable, beautiful, and intuitive sound meter and hearing health coach for Android. This document outlines our recent launches and future directions.
 
 We believe in continuous improvement. Your feedback is crucial to this process, so if you have ideas or suggestions, we'd love to hear them!
+# Pixel Pulse Roadmap {: data-toc-key="top" }
 
-## ✅ Recently Launched {: data-toc-key="launched" }
+Welcome to the **Pixel Pulse** roadmap! Our mission is to build a reliable, privacy-first, **100% ad-free** sound level meter and hearing health companion for Android and **Wear OS**.
 
-This is the powerful foundation of Pixel Pulse, available now.
+## ✅ Recently Launched (Through Version 1.26.0) {: data-toc-key="launched" }
 
-### **The Core Experience**
-- **Real-Time Meter:** A beautiful, expressive gauge with dynamic coloring and live Min/Avg/Max statistics.
-- **Session History & Playback:** Robust local database for saving, searching, and interactively replaying recording sessions.
-- **Advanced UI/UX:** A fully featured history screen with multi-select, a contextual action bar, and a detailed session view.
-- **Microphone Calibration:** A simple tool for all users to apply a dB offset for higher accuracy.
-- **Core Settings:** A complete settings suite including "Keep Screen On" and dynamic theming.
+### **Core Metering, History & Backups**
+- **Acoustic Engine v2.1 & Metering:** `AudioRecord` + FFT with Hann window compensation, ±50 dB calibration (with 1.0 dB steps and ±25 dB warnings), `dBA`/`dBC`/`dBZ` weighting, adjustable update speeds, and **Fluid Wave** / **Dynamic Wave** backgrounds.
+- **Session History, Recycle Bin & `.ppbk` V2:** 60fps downsampled waveform playback with Auto Speed, multi-filters, image/CSV exports, soft-delete **Recycle Bin** with retention policies and **Delete by Period**, and streaming **V2 `.ppbk`** backups with native C++ encryption and automatic **V1** migration.
+- **Performance & Security:** Baseline Profiles (up to 30% faster launches), build optimizations (up to 40% smaller footprint), **30-day local Plus settings backup**, multi-attachment feedback (up to 7 MB), and Firebase App Check / Play Integrity / `CLOCK_SKEW` / offline RS256 JWT verification.
 
-### **The Awareness Engine (Pixel Pulse+)**
-- **Full Sound Exposure Analysis:** A dedicated screen with automatic background monitoring to generate daily, weekly, and monthly trend charts.
-- **Weekly Noise Budget:** A proactive tool to help users manage their exposure to loud environments based on WHO guidelines.
-- **Proactive Noise Alerts:** A customizable notification system for hearing safety.
-- **Professional Tools:** Advanced features including A/C/Z Frequency Weighting, CSV data export, adjustable meter speed, and ambient haptic feedback.
-- **Billing Integration:** A simple, one-time purchase to unlock all Plus features permanently.
+### **Acoustic Health & Wear OS Ecosystem**
+- **WHO & ITU-T H.870 Health Analytics:** Background monitoring (5–60 min), **Automatic** multi-device mode with fallback, live dB-colored notifications (including Samsung Now Bar), custom Sleep/Work routines, 90-day detail views, and auto-expiring Smart Health Alerts (`1h` / `2h` / `8h` / `16h`).
+- **Standalone Wear OS App & Surfaces:** On-wrist recording, off-body detection, V2 inventory sync, **Tiles**, **Complications**, **Wear OS 7+ Glance Widgets** (WebP previews), on-watch Plus experience with a **3D flippable license card**, and 30-day local Plus restore.
 
-## 🧭 Future Directions {: data-toc-key="future" }
+## 🛠️ Upcoming Priorities (Next Releases) {: data-toc-key="future" }
 
-Looking further ahead, these are some of the concepts we are exploring to make Pixel Pulse even better.
+### **Individual Health Analytics Refinements**
+- **Deeper Sleep & Noise Budget Analytics:** Enhance individual analysis views—including **Sleep Quality** and **Weekly Noise Budget**—with richer breakdowns, clearer context, and refined visualizations.
 
-### **Home Screen Integration**
-- **Pixel Pulse+ Widgets:** Design and build a suite of beautiful, configurable home screen widgets that display real-time or recent average dB levels.
+### **Community Device Calibration**
+- **Community-Shared Device Calibrations:** Enable users to share and browse device-specific microphone calibration offsets contributed by the community (for example, when a user calibrates a specific phone model such as a Galaxy S24 and makes that profile available for others using the same device model).
 
-### **Advanced Analysis & Usability**
-- **Chart Interactions:** Add the ability to tap or long-press on chart bars to see the exact value.
-- **Session Tagging & Notes:** Allow users to add custom tags (e.g., #concert, #work) or notes to saved sessions for better organization and search.
+### **Phone Home Screen Widgets**
+- **Android Home Screen Widgets:** Design and introduce configurable home screen widgets for the mobile app (while Wear OS already provides Tiles, Complications, and Wear OS 7+ Glance Widgets).
 
-### **Wear OS Companion**
-- **Standalone Watch App:** Create a fully independent Wear OS app that uses the watch's microphone for on-the-go measurements.
-- **Complications & Tiles:** Develop a Complication for at-a-glance readings on the watch face and a Tile for quick access to the meter.
+### **Low-Priority Usability Ideas**
+- **Session Tags & Notes *(Low Priority)*:** Optional custom tags and notes on saved sessions for extra organization when reviewing recordings.
 
 ## Your Voice Matters {: data-toc-key="feedback" }
 
-This roadmap is a living document. The best ideas come from our community. If you have a feature request or feedback, please get in touch via **Settings > About & Help > Send Feedback**.
+This roadmap evolves with your feedback. Share suggestions or report issues via **Settings > About & Help > Send Feedback**, through **[https://apps.fertwbr.com](https://apps.fertwbr.com)**, or by emailing **[support@fertwbr.com](mailto:support@fertwbr.com)**.
