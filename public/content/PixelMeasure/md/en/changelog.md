@@ -1,7 +1,7 @@
 # Version History
 Track the evolution of Pixel Measure. Here you'll find a detailed log of new features, improvements, and fixes for each version.
 
-### Version 1.0.0 Alpha 2
+## Version 1.0.0 Alpha 2
 *(Released December 13, 2026)*
 
 Pixel Measure 1.0.0 Alpha 2 delivers a massive architectural and experiential leap forward, transforming the AR measurement engine with full vertical wall detection, depth-backed raycasting, surface-aware 3D dragging, and a fluid 60 FPS rendering pipeline. Under the hood, cold-start latency has been drastically reduced by unlocking the camera on the very first frame, while a new hybrid power-saving lifecycle and watchdog recovery system ensure rock-solid tracking stability and dramatically lower battery drain.
