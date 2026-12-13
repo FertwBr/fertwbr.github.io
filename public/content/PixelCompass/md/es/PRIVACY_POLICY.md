@@ -1,199 +1,175 @@
-# Política de Privacidad para Pixel Compass
+# Política de Privacidad de Pixel Compass
 
-**Última Actualización:** 26 de julio de 2026
+**Última actualización:** 25 de diciembre de 2026
 
-¡Bienvenido a Pixel Compass! Esta Política de Privacidad explica cómo **fertwbr** ("nosotros", "nos" o "nuestro") maneja la información cuando usted utiliza nuestra aplicación móvil Pixel Compass (el "Servicio").
+¡Te damos la bienvenida a Pixel Compass! Esta Política de Privacidad explica cómo **fertwbr** ("nosotros", "nos" o "nuestro") trata la información cuando utilizas la aplicación Pixel Compass en dispositivos móviles Android (teléfonos, tabletas y dispositivos plegables) y smartwatches **Wear OS** (en conjunto, el "Servicio").
 
-Nuestro compromiso es con su privacidad. Si bien Pixel Compass requiere sensores específicos y conectividad para funcionar, nuestro objetivo es procesar los datos localmente siempre que sea posible y minimizar la transmisión externa.
+Nuestro compromiso es con tu privacidad. Pixel Compass es **100 % libre de anuncios** y está diseñado como una herramienta utilitaria técnica: procesamos los datos de sensores y de contexto personal de forma local en tu dispositivo siempre que sea posible y minimizamos la transferencia externa de datos.
 
-Esta Política de Privacidad también refleja el cumplimiento de las leyes brasileñas de privacidad y protección digital, incluyendo la **Lei Geral de Proteção de Dados (LGPD)** y la **Lei nº 15.211/2025 ("ECA Digital")**, la cual establece protecciones adicionales para menores en entornos digitales.
+Esta Política de Privacidad refleja el cumplimiento de las leyes brasileñas de privacidad y protección digital, incluidas la **Lei Geral de Proteção de Dados (LGPD)** y la **Lei nº 15.211/2025 ("ECA Digital")**, que establece protecciones adicionales para menores de edad en entornos digitales.
 
 ## 1. Información que Procesamos
 
-Para proporcionar una navegación precisa, datos del clima y funciones de widgets inteligentes, la aplicación procesa los siguientes tipos de información:
+Para ofrecer navegación precisa, pronósticos meteorológicos, alertas inteligentes y widgets en la pantalla de inicio, el Servicio procesa las siguientes categorías de información:
 
 ### a) Datos de Ubicación (Precisa)
 
-**Propósito:** La funcionalidad principal del Servicio depende del acceso a la ubicación precisa de su dispositivo (latitud y longitud). Usamos esto para:
+**Finalidad:** Las funciones principales dependen de las coordenadas precisas de tu dispositivo (latitud y longitud) para:
 
-* Mostrar sus coordenadas geográficas.
-* Calcular el **Norte Verdadero** (determinando la declinación magnética para su ubicación específica).
-* Obtener las condiciones climáticas locales y los datos de elevación a través de API externas.
-* Alimentar los widgets basados en la ubicación (si Pixel Compass+ está activo).
+- Mostrar tus coordenadas geográficas y el nombre de ubicación obtenido mediante geocodificación inversa.
+- Calcular localmente en tu dispositivo el **Norte Verdadero** (declinación magnética), las posiciones del **Sol y la Luna**, el rumbo de la **Qibla** y los rumbos de **Puntos de Ruta GPS**.
+- Obtener condiciones climáticas locales, pronósticos y datos topográficos de elevación.
+- Anclar calibraciones manuales de altitud a nivel local para el motor de **Autorreparación de Altitud**.
+- Impulsar **Widgets de la Pantalla de Inicio**, **Mosaicos y Complicaciones de Wear OS** y **Alertas Inteligentes de Clima** en segundo plano (cuando estén habilitadas).
 
-**Procesamiento y Compartición:**
+**Procesamiento y Uso Compartido:**
 
-* **Uso Local:** Usado internamente por la API `android.hardware.GeomagneticField` de Android para corregir errores de la brújula.
-* **API Externas:** Sus coordenadas se envían a proveedores externos (**Google Weather API** y **Google Elevation API**) estrictamente para recuperar los datos ambientales mostrados en su pantalla.
+- **Procesamiento Local:** La declinación magnética (`GeomagneticField`), las trayectorias celestes, la Qibla, los Puntos de Ruta GPS y los puntos de anclaje de Autorreparación de Altitud se calculan por completo en tu dispositivo.
+- **API Externas de Clima y Elevación:** Tus coordenadas se transmiten de forma segura a través de nuestro proxy en **Firebase Cloud Functions** hacia **Google Weather API** y **Google Maps Elevation API** —o hacia **OpenWeatherMap** como respaldo automático en regiones no cubiertas por Google Weather—, estrictamente para devolver datos ambientales a tu dispositivo.
 
-**Desencadenante de Recopilación:**
+**Activador de Recopilación:**
 
-A los datos de ubicación se accede solo cuando la aplicación está en uso (primer plano) o cuando un widget requiere una actualización programada. Utilizamos un **Servicio en Primer Plano** (indicado por una notificación persistente) para garantizar que la precisión del sensor y las actualizaciones de datos permanezcan activas mientras usted utiliza la aplicación.
+Se accede a la ubicación mientras la aplicación está abierta en primer plano, o de forma periódica mediante procesos en segundo plano únicamente cuando tienes widgets activos, mosaicos o complicaciones de Wear OS o Alertas Inteligentes de Clima habilitados. Las llamadas a la API de Elevación se restringen estrictamente al uso en primer plano. **Nunca rastreamos, registramos ni almacenamos tu historial de ubicación en servidores externos.**
 
-**Nosotros no rastreamos ni almacenamos su historial de ubicación en segundo plano.**
+### b) Datos de Sensores (Solo Locales)
 
-### b) Datos de Sensores
+**Tipos:** Magnetómetro (Brújula), Acelerómetro, Acelerómetro Lineal, Sensor de Gravedad, Vector de Rotación y Barómetro (Presión Atmosférica).
 
-**Tipos:** Acelerómetro, Magnetómetro (Brújula), Vector de Rotación y Sensor de Presión (Barómetro).
+**Finalidad:** Necesarios para calcular Acimut, Cabeceo, Balanceo, fusión de sensores para Velocidad, inclinación de Nivel, detección de interferencias magnéticas y altitud barométrica.
 
-**Propósito:** Esencial para calcular estimaciones de Azimut (rumbo de la brújula), Cabeceo (Pitch), Alabeo (Roll) y Altitud.
+**Procesamiento:** Se procesan **100 % de forma local en la memoria del dispositivo**. Los flujos sin procesar de los sensores nunca se graban, se almacenan en servidores externos ni se nos transmiten.
 
-**Procesamiento:** Estos datos se procesan **completamente de forma local en su dispositivo**. **No** se registran, ni se almacenan en servidores externos, ni se transmiten a nosotros.
+### c) Insights Inteligentes e Integraciones del Sistema (Solo Locales)
 
-### c) Datos de Información Inteligente e Integraciones (Solo Local)
+**Finalidad:** Para alimentar el widget **At a Glance** y los insights contextuales, la aplicación puede solicitar acceso opcional a funciones del sistema:
 
-**Propósito:** Para impulsar el widget "De un vistazo" y las funciones de Información Inteligente, la aplicación puede solicitar acceso opcional a los datos del sistema:
-* **Calendario:** Para mostrar su próximo evento.
-* **Oyente de notificaciones:** Para interceptar y mostrar cuentas regresivas en vivo de temporizadores y alarmas activos desde aplicaciones de reloj compatibles.
-* **Bluetooth:** Para detectar periféricos conectados (como auriculares) y mostrar sus niveles de batería.
-* **Cámara (Linterna):** Para detectar si su linterna se encuentra encendida en este momento.
+- **Calendario:** Muestra tu próximo evento en las próximas 24 horas.
+- **Escucha de Notificaciones:** Lee cuentas regresivas activas de temporizadores en ejecución y alarmas próximas en aplicaciones de reloj compatibles.
+- **Bluetooth:** Detecta periféricos conectados (auriculares, altavoces) y muestra sus niveles de batería.
+- **Estado de la Batería:** Muestra estimaciones de tiempo de carga, advertencias de batería baja y el estado del Ahorro de Batería.
+- **Cámara (Linterna):** Detecta si la linterna está activa (para el widget At a Glance) y emite pulsos con el LED de la cámara durante el modo opcional de nivel **Flip-to-Align**.
 
-**Procesamiento:** Todos los datos de Información Inteligente se procesan **estrictamente de forma local en su dispositivo**. Nosotros **no** leemos el contenido de su calendario personal para realizar un seguimiento, ni almacenamos, registramos ni transmitimos los eventos de su calendario, las notificaciones o los nombres de dispositivos Bluetooth a ningún servidor externo. El permiso de Cámara se utiliza exclusivamente para verificar el estado de la linterna; nunca se capturan imágenes ni videos.
+**Procesamiento:** Todos los datos de Insights Inteligentes se procesan **de forma estrictamente local en tu dispositivo** y se descartan de la memoria de inmediato tras mostrarse. Nunca almacenamos, registramos ni transmitimos tus eventos de calendario, notificaciones ni nombres de dispositivos Bluetooth a servidores externos. El permiso de Cámara se utiliza exclusivamente para controlar o comprobar la linterna LED; **nunca se capturan fotos ni videos**.
 
-### d) Acceso a la Red, Datos de API e Integridad del Dispositivo
+### d) Infraestructura de Backend, Autenticación Anónima e Integridad de la Aplicación
 
-**Propósito:** Se requiere acceso a Internet para comunicarse con las API de Clima y Elevación, para validar las Compras en la Aplicación y para verificar la seguridad del dispositivo.
+**Finalidad:** El acceso a internet se emplea para intermediar solicitudes de API de forma segura, verificar compras, obtener vistas previas dinámicas de fondos de pantalla para widgets y metadatos de políticas legales, y proteger el Servicio frente a manipulaciones no autorizadas.
 
-**Datos Transmitidos:**
+**Tecnologías Utilizadas:**
 
-* Latitud, Longitud e información estándar de la dirección IP requerida para las solicitudes HTTPS a los servicios de Google.
-* **Google Play Integrity API:** Durante el inicio, la aplicación se comunica de forma segura con Google para verificar que la aplicación y el dispositivo no hayan sido manipulados. Esto ayuda a prevenir el fraude y garantiza un entorno seguro.
+- **Firebase Cloud Functions:** Intermedia las solicitudes de clima, elevación, verificación de compras y comentarios voluntarios para proteger las claves de API de terceros.
+- **Firebase Anonymous Authentication:** Genera automáticamente un ID de Usuario (UID) aleatorio y anónimo por instalación sin requerir cuenta, nombre ni dirección de correo electrónico. Este UID anónimo se utiliza estrictamente para autenticar solicitudes en Cloud Functions y aplicar límites de frecuencia.
+- **Google Play Integrity API y Firebase App Check:** Comprueba que la aplicación sea una instalación oficial y sin modificar que se ejecuta en un entorno de confianza.
+- **Comprobación del Reloj del Sistema:** Cuando ocurre un error de seguridad o de certificado TLS, la aplicación puede comprobar la configuración local del sistema Android `AUTO_TIME` únicamente para mostrar un mensaje útil de solución de problemas si la fecha o la hora del dispositivo están desincronizadas.
 
-### e) Información de Compra en la Aplicación (Pixel Compass+)
+### e) Compras en la Aplicación, Derechos de Acceso y Sincronización con Wear OS
 
-**Propósito:** Para gestionar el acceso a las funciones premium a través de una **compra única (Legado)** o una **suscripción recurrente**.
+**Finalidad:** Administra el acceso a **Pixel Compass+** (Suscripción Mensual, Compra Vitalicia o Licencia Legada) en tu teléfono y en tu reloj Wear OS vinculado.
 
-**Datos Procesados por Google Play:**
+- **Facturación de Google Play:** Todos los detalles de pago y mensajes transaccionales dentro de la aplicación son procesados exclusivamente por Google Play. Nunca vemos ni almacenamos la información de tu tarjeta de crédito ni datos bancarios.
+- **Verificación de Compra en el Servidor (Cloud Firestore):** Para prevenir fraudes, los tokens de compra se verifican frente a la Google Play Developer API mediante Firebase Cloud Functions. Los registros mínimos y no personales de derechos de acceso (`isPlus`, marcas de tiempo de vencimiento o validez) se almacenan en **Cloud Firestore** vinculados únicamente a tu UID anónimo de Firebase.
+- **Token Sin Conexión y Sincronización con Wear OS:** Tras la verificación, el backend emite un JSON Web Token (JWT) firmado criptográficamente (RS256) almacenado en caché local en Jetpack DataStore. Este token habilita el acceso a Plus sin conexión y se sincroniza con tu reloj Wear OS vinculado a través de **Google Play Services Wearable Data Layer** (y se envía opcionalmente con las solicitudes de clima o elevación de Wear OS para que el reloj reciba el enrutamiento de API del nivel Plus).
 
-Todas las transacciones financieras y las alertas transaccionales (Mensajes en la aplicación) se manejan de forma segura a través del **sistema de facturación de Google Play**. Nosotros **no** recopilamos, accedemos ni almacenamos su información de pago (como números de tarjetas de crédito o detalles de cuentas bancarias).
+### f) Comentarios Opcionales, Registros de Diagnóstico y Archivos Adjuntos
 
-**Almacenamiento Local:**
+Pixel Compass ofrece un sistema **voluntario** de comentarios dentro de la aplicación y en nuestro sitio web para informes de errores, consultas de reembolso y sugerencias de funciones.
 
-Almacenamos un indicador local en su dispositivo (a través de las preferencias de DataStore) que señala su estado "premium". Esto permite a la aplicación verificar su licencia sin conexión y desbloquear funciones sin acceso constante a Internet.
+Al enviar comentarios, puedes optar por incluir:
 
-### f) Comentarios, Registros y Archivos Adjuntos Opcionales
+- Tu dirección de correo electrónico de contacto (utilizada para enviar una confirmación automática y responder a tu ticket)
+- Descripción por escrito y categoría del comentario
+- Capturas de pantalla o archivos adjuntos opcionales (hasta 7 MB en total)
+- Registro operativo opcional de depuración (`app_debug_log.txt`, almacenado localmente y limitado de forma estricta a 512 KB)
+- Diagnósticos técnicos opcionales no sensibles (modelo del dispositivo, versión de Android, versión de la aplicación y configuración regional)
 
-Pixel Compass proporciona un **sistema de soporte opcional en la aplicación** que permite a los usuarios enviar comentarios, informes de errores o sugerencias.
+Ejemplo de información de diagnóstico:
 
-El envío de comentarios es **completamente voluntario**.
+> Device: Google Pixel  
+> Android Version: 16 (API 36)  
+> App Version: 2.0.0  
+> Locale: en_US
 
-Los usuarios pueden elegir incluir:
-
-* una dirección de e-mail de contacto
-* comentarios escritos
-* capturas de pantalla o archivos adjuntos
-* información de diagnóstico opcional
-
-La información de diagnóstico puede incluir detalles técnicos como:
-
-* modelo del dispositivo
-* versión de Android
-* versión de la aplicación
-* configuración regional
-
-Ejemplos de información de diagnóstico pueden aparecer de manera similar a:
-
-Device: Google sdk_gphone64_x86_64
-Android Version: 16 (API 36)
-App Version: 1.22.0
-Locale: pt_BR
-
-Esta información ayuda a diagnosticar problemas y mejorar la aplicación. Los usuarios pueden revisar o eliminar la información antes de enviarla.
+Los envíos de comentarios se enrutan a través de Firebase Cloud Functions y se despachan mediante **Resend** exclusivamente para entregar tu informe a nuestra bandeja de soporte y enviarte un correo electrónico automático de confirmación. Puedes revisar o quitar cualquier archivo adjunto o dato de diagnóstico antes de enviar.
 
 ## 2. Permisos
 
-Para proporcionar el Servicio, solicitamos los siguientes permisos en su dispositivo. Algunos son necesarios para la funcionalidad principal, mientras que otros son completamente opcionales para la personalización de los widgets:
+Algunos permisos son necesarios para el funcionamiento principal, mientras que otros son totalmente opcionales:
 
-* **Ubicación (Precisa):** Requerida para calcular el Norte Verdadero, la declinación magnética y obtener datos precisos de Clima/Elevación.
-* **Internet:** Requerida para obtener datos de la API y verificar la integridad de la suscripción y del dispositivo.
-* **Servicio en Primer Plano:** Requerida para mantener activas las lecturas de los sensores y las actualizaciones de ubicación sin interrupción mientras la aplicación se está ejecutando o la pantalla está activa.
-* **Notificaciones (Opcional):** Utilizada para mostrar el estado del servicio en primer plano o para proporcionar alertas meteorológicas.
-* **Calendario (Opcional):** Utilizada para mostrar los próximos eventos en el widget.
-* **Acceso a Notificaciones (Opcional):** Utilizada para mostrar temporizadores y alarmas activos en el widget.
-* **Bluetooth (Opcional):** Utilizada para mostrar el estado de conexión de los periféricos en el widget.
-* **Cámara (Opcional):** Utilizada únicamente para detectar el estado de la linterna para el widget.
+- **Ubicación Precisa:** Necesaria para Norte Verdadero, rumbos celestes, de la Qibla o de Puntos de Ruta, Clima y Elevación.
+- **Ubicación en Segundo Plano (Opcional):** Se utiliza solo si habilitas las actualizaciones en segundo plano para los Widgets de la Pantalla de Inicio o las Alertas Inteligentes de Clima.
+- **Internet:** Necesaria para Clima, Elevación, Verificación de Compra, Integridad de la Aplicación y Comentarios.
+- **Servicio en Primer Plano:** Mantiene confiables los sensores activos de brújula y nivel y las actualizaciones en segundo plano mientras están en ejecución.
+- **Notificaciones (Opcional):** Muestra el estado del servicio en primer plano y las Alertas Inteligentes de Clima.
+- **Calendario (Opcional):** Muestra los próximos eventos en el widget At a Glance.
+- **Acceso a Notificaciones (Opcional):** Muestra cuentas regresivas en vivo de temporizadores y alarmas en el widget At a Glance.
+- **Conexión Bluetooth (Opcional):** Muestra el estado de batería de periféricos conectados en el widget At a Glance.
+- **Cámara (Opcional):** Se utiliza exclusivamente para leer o alternar la linterna LED (nunca captura imágenes ni video).
 
-## 3. Compartición y Divulgación de Información
+## 3. Proveedores de Servicios de Terceros y Divulgación
 
-Nosotros **no** vendemos, alquilamos ni compartimos su información personal con anunciantes o terceros no autorizados.
+Nosotros **no** vendemos, alquilamos ni comercializamos tu información personal, y **no** incluimos SDK publicitarios ni redes publicitarias de terceros.
 
-Sin embargo, para proporcionar las características de la aplicación, datos específicos se comparten con los siguientes proveedores de servicios:
+Los datos técnicos específicos se comparten únicamente con los siguientes proveedores de infraestructura para operar el Servicio:
 
-* **Google Weather & Elevation APIs:** Su latitud y longitud se envían a estos servicios únicamente para devolver los datos de clima y altitud a su dispositivo.
-* **Google Play Services (Facturación e Integridad):** Utilizados para procesar pagos, enviar mensajes transaccionales y verificar la seguridad del dispositivo para evitar abusos.
-* **Requisitos Legales:** Podemos divulgar información si así lo exige la ley o en respuesta a solicitudes válidas de autoridades públicas (por ejemplo, un tribunal o una agencia gubernamental).
+- **Google Cloud y Firebase (Functions, Anonymous Auth, Firestore, App Check):** Intermediación segura de backend, autenticación anónima de sesión, almacenamiento anónimo de derechos de acceso y verificación contra abusos.
+- **Google Weather API y Google Maps Elevation API:** Reciben coordenadas únicamente para devolver datos de clima y elevación.
+- **OpenWeatherMap:** Recibe coordenadas únicamente como respaldo automático en regiones no compatibles con Google Weather.
+- **Google Play Services (Billing, Play Integrity, Wearable Data Layer):** Procesa pagos, verifica la integridad de la aplicación y sincroniza tokens de derechos de acceso entre el teléfono y Wear OS.
+- **Resend:** Entrega correos electrónicos voluntarios de soporte o comentarios y respuestas automáticas de tickets.
+- **Requisitos Legales:** Podemos divulgar información si es necesario para cumplir con la ley aplicable o solicitudes gubernamentales válidas.
 
-## 4. Seguridad, Retención y Eliminación de Datos
+## 4. Seguridad de los Datos, Conservación y Eliminación
 
 **Seguridad:**
 
-Utilizamos **encriptación HTTPS** estándar de la industria para todas las solicitudes de API.
+Todas las comunicaciones de red utilizan **cifrado HTTPS/TLS**, protegido por Firebase App Check y Play Integrity. Los datos de sensores y los Insights Inteligentes locales se procesan en memoria y se descartan de inmediato.
 
-Los datos de los sensores y los datos de Información Inteligente (Calendario, Bluetooth, Alarmas) se procesan en la memoria en tiempo real y se descartan inmediatamente después del cálculo o cuando el widget se actualiza.
+**Almacenamiento Local y Conservación:**
 
-**Retención:**
-
-* **Caché:** Los datos del clima pueden almacenarse temporalmente en caché en su dispositivo para reducir el uso de datos y mejorar el rendimiento.
-* **Preferencias:** La configuración del usuario (Tema, Sistemas de unidades, Interruptor del Norte Verdadero, Estado Plus) se almacena localmente en su dispositivo a través de DataStore.
-
-**Copia de Seguridad de la Configuración premium:**
-
-Para los usuarios de Pixel Compass+, la aplicación puede almacenar una **copia de seguridad local de ciertas configuraciones premium** para permitir la restauración si el usuario reactiva su suscripción mientras la aplicación permanece instalada.
-
-Esta copia de seguridad existe solo en el dispositivo y no se transmite a nuestros servidores.
-
-Si la aplicación se desinstala, la copia de seguridad puede eliminarse permanentemente junto con los datos locales de la aplicación.
+- **Cachés de Clima e Imágenes:** Las respuestas climáticas se almacenan temporalmente en caché en archivos locales dedicados (`weather_cache`), y las imágenes remotas de vista previa se limitan a una caché local en disco de 8 MB para minimizar el uso de almacenamiento y de red.
+- **Preferencias y Tokens:** Los ajustes (temas, unidades, diseños, Norte Verdadero) y tu JWT sin conexión de Plus se almacenan localmente mediante Jetpack DataStore.
+- **Copia de Seguridad Local de la Configuración de Plus (Ventana de 30 Días):** Cuando caduca una suscripción de Plus, Pixel Compass puede guardar una copia de seguridad local de tus preferencias de Plus en tu dispositivo. Al reactivar Plus, esta copia de seguridad permanece disponible para su restauración durante **30 días** antes de caducar automáticamente. Nunca se sube a nuestros servidores y se elimina de forma permanente si desinstalas la aplicación o borras el almacenamiento.
 
 **Eliminación:**
 
-* Usted puede borrar todos los datos almacenados desinstalando la aplicación o borrando el almacenamiento de la aplicación a través de la Configuración de Android.
-* Debido a que Pixel Compass **no opera cuentas de usuario y no mantiene servidores que almacenen datos personales de los usuarios**, **no existen datos personales en el lado del servidor almacenados por nosotros que requieran solicitudes de eliminación**.
+- **Datos en el Dispositivo:** Desinstalar Pixel Compass o borrar el almacenamiento de la aplicación en los Ajustes de Android elimina de inmediato todas las preferencias locales, cachés, registros y copias de seguridad, y restablece el UID anónimo de Firebase del dispositivo.
+- **Datos en el Servidor:** Dado que Pixel Compass no utiliza cuentas personales de usuario, las marcas de derechos de acceso en el servidor dentro de Cloud Firestore están vinculadas exclusivamente a UID anónimos aleatorios y no pueden asociarse con tu identidad personal. Si enviaste correos electrónicos voluntarios de soporte o comentarios y deseas que se elimine esa correspondencia, contáctanos en **support@fertwbr.com**.
+- **Restauración de Compras:** Borrar los datos de la aplicación elimina tu token sin conexión local de Plus. Para restaurar el acceso tras reinstalar, toca **Restaurar Compras** en Ajustes (y sincroniza con tu teléfono en el caso de Wear OS).
 
-**Nota sobre Compras:**
+## 5. Aviso de Navegación y Seguridad
 
-Borrar los datos de la aplicación elimina el indicador local "premium". Para restaurar su estado después de reinstalar o borrar datos, simplemente use la opción **"Restaurar Compras"** en la configuración de la aplicación, la cual revalidará su licencia con Google Play.
+Pixel Compass se basa en sensores de consumo habituales en dispositivos móviles y portátiles.
 
-## 5. Descargo de Responsabilidad de Navegación y Seguridad
+- **No Apto para Navegación Crítica:** No confíes en esta aplicación para navegación aérea, marítima o terrestre crítica para la seguridad.
+- **Interferencias Magnéticas:** Mantén siempre el dispositivo alejado de imanes, estructuras metálicas y fundas o correas magnéticas al tomar lecturas con la brújula.
 
-Pixel Compass es una herramienta de software que utiliza sensores de hardware de nivel de consumidor que se encuentran en los dispositivos móviles.
+## 6. Privacidad de Menores
 
-* **No apto para Navegación Crítica:** **No** confíe en esta aplicación para navegación marítima, de aviación o terrestre profesional donde la inexactitud podría resultar en daños, muerte o daños a la propiedad.
-* **Interferencia:** Las lecturas de la brújula pueden verse gravemente afectadas por interferencias magnéticas de aparatos electrónicos cercanos, baterías, automóviles o fundas protectoras que contengan imanes. Siempre verifique su entorno.
+El Servicio no está dirigido a niños menores de **13** años. Cuando es accesible para usuarios adolescentes de entre **13 y 17** años, Pixel Compass sigue estrictamente los principios de **minimización de datos y privacidad desde el diseño** en cumplimiento de la **LGPD** y el **ECA Digital (Lei nº 15.211/2025)**:
 
-## 6. Privacidad de los Niños
+- Contiene **cero anuncios** y no utiliza identificadores publicitarios.
+- No realiza elaboración de perfiles conductuales ni seguimiento entre aplicaciones.
+- No recopila datos personales innecesarios más allá de lo que es técnicamente necesario para la funcionalidad principal de sensores y clima.
 
-El Servicio no está destinado a ninguna persona menor de **13** años.
+Si eres padre, madre o tutor legal y crees que un menor ha enviado información personal de forma voluntaria a través de nuestros canales de soporte, contáctanos en **support@fertwbr.com** para que podamos eliminarla de inmediato.
 
-Sin embargo, la aplicación puede ser accesible para usuarios adolescentes de entre **13 y 17** años, dependiendo de la configuración de distribución de la plataforma.
+## 7. Ausencia de Seguimiento Conductual, Publicidad o Elaboración de Perfiles
 
-De acuerdo con las leyes brasileñas de protección digital, incluyendo el **ECA Digital (Lei nº 15.211/2025)**, la aplicación sigue los **principios de minimización de datos y privacidad desde el diseño (privacy-by-design)**, especialmente para los usuarios más jóvenes.
+Pixel Compass es una **herramienta utilitaria técnica basada en sensores** y no incluye:
 
-Pixel Compass:
+- Elaboración de perfiles mediante análisis conductual
+- Publicidad dirigida ni redes publicitarias
+- Seguimiento entre aplicaciones o entre servicios
+- Sistemas de manipulación de la participación
 
-* **No** crea perfiles de comportamiento de los usuarios.
-* **No** realiza seguimiento entre aplicaciones o entre servicios.
-* **No** utiliza identificadores de publicidad.
-* **No** recopila datos personales innecesarios más allá de lo que se requiere para la funcionalidad técnica central de la aplicación.
+## 8. Cambios en Esta Política de Privacidad
 
-Si usted es padre o tutor y cree que un niño ha proporcionado información personal más allá de lo que se describe aquí, por favor contáctenos.
+Podemos actualizar esta Política de Privacidad de forma periódica. Te notificaremos sobre cambios importantes actualizando la fecha de "Última actualización" en la parte superior de este documento y mostrando un aviso de actualización de política dentro de la aplicación.
 
-## 7. Sin Seguimiento de Comportamiento ni Elaboración de Perfiles
+## 9. Contáctanos
 
-Pixel Compass está diseñado como una **herramienta técnica basada en sensores** y no incluye sistemas para:
+Si tienes preguntas o solicitudes de privacidad relacionadas con Pixel Compass, contáctanos a través de:
 
-* elaboración de perfiles analíticos de comportamiento
-* publicidad dirigida
-* manipulación de la interacción
-* sistemas de seguimiento social
-
-La mayor parte de los datos utilizados por la aplicación se procesa **localmente en el dispositivo** y se descarta inmediatamente después de su uso.
-
-## 8. Cambios en esta Política de Privacidad
-
-Podemos actualizar nuestra Política de Privacidad de vez en cuando. Le notificaremos cualquier cambio significativo publicando la nueva Política de Privacidad en esta página y actualizando la fecha de "Última Actualización" en la parte superior de este documento.
-
-## 9. Contáctenos
-
-Si tiene alguna pregunta sobre esta Política de Privacidad o las prácticas de esta aplicación, por favor contáctenos en:
-
-**e-mail:** [contact@fertwbr.com](mailto:contact@fertwbr.com)
+- **Correo electrónico:** [support@fertwbr.com](mailto:support@fertwbr.com)
+- **Comentarios en la Aplicación:** **Ajustes > Acerca de y Ayuda > Enviar Comentarios**
+- **Sitio web:** [https://apps.fertwbr.com](https://apps.fertwbr.com)

@@ -1,103 +1,95 @@
-# Términos de Uso para Pixel Compass
+# Términos de Uso de Pixel Compass
 
-**Última Actualización:** 26 de julio de 2026
+**Última actualización:** 17 de marzo de 2026
 
-Por favor, lea estos Términos de Uso ("Términos") cuidadosamente antes de utilizar la aplicación móvil Pixel Compass (el "Servicio") operada por el **fertwbr** ("nosotros", "nos" o "nuestro").
+¡Te damos la bienvenida a Pixel Compass! Estos Términos de Uso ("Términos") explican cómo **fertwbr** ("nosotros", "nos" o "nuestro") opera la aplicación móvil Pixel Compass (el "Servicio").
 
-Al acceder o utilizar el Servicio, usted acepta estar sujeto a estos Términos. Si no está de acuerdo con alguna parte de los términos, entonces no podrá acceder al Servicio.
+Al acceder o utilizar el Servicio, aceptas estos Términos. Si no estás de acuerdo con alguna parte de los Términos, no debes acceder al Servicio.
 
 ## 1. Licencia
 
-Sujeto a su cumplimiento de estos Términos, le otorgamos una licencia limitada, no exclusiva, intransferible y revocable para descargar, instalar y utilizar la Aplicación en sus dispositivos móviles personales únicamente para sus fines personales y no comerciales.
+Sujeto al cumplimiento de estos Términos por tu parte, te otorgamos una licencia limitada, no exclusiva, intransferible y revocable para descargar, instalar y utilizar la aplicación en tus dispositivos móviles personales, exclusivamente para tus fines personales y no comerciales.
 
-## 2. Descargo de Responsabilidad de Garantías (Precisión y Seguridad)
+## 2. Descargo de Responsabilidad (Precisión y Seguridad)
 
-**2.1 No para Navegación Crítica:**
+**2.1 No Destinado a Navegación Crítica:**
 
-El Servicio se proporciona solo con fines informativos, recreativos y educativos. Implica el uso de sensores de nivel de consumidor que están sujetos a desviaciones y errores. **No utilice esta Aplicación para la navegación crítica**, incluyendo, entre otros, la navegación marítima, la aviación o la orientación terrestre profesional donde se requiere una precisión exacta para la seguridad.
+El Servicio se proporciona únicamente con fines informativos, recreativos y educativos. Implica el uso de sensores de nivel de consumo, que están sujetos a variaciones y errores. **No utilices esta aplicación para navegación crítica**, lo que incluye, entre otros ámbitos, la aviación, la navegación marítima o la orientación terrestre profesional en las que se requiera una precisión exacta por motivos de seguridad.
 
-**2.2 Interferencia Ambiental:**
+**2.2 Interferencias Ambientales:**
 
-La precisión de la brújula (Azimut) es altamente susceptible a la interferencia magnética. Los objetos de metal, otros dispositivos electrónicos, las baterías y, específicamente, **las fundas de teléfonos con cierres magnéticos o accesorios MagSafe** pueden causar lecturas incorrectas. No garantizamos la precisión de los datos direccionales, los informes meteorológicos o los datos de elevación proporcionados.
+La precisión de la brújula (acimut) es muy susceptible a las interferencias magnéticas. Los objetos metálicos, otros dispositivos electrónicos, las baterías y, en particular, **las fundas de teléfono con cierres magnéticos o los accesorios MagSafe** pueden provocar lecturas incorrectas. Nosotros no garantizamos la precisión de los datos direccionales, los informes meteorológicos ni los datos de altitud proporcionados.
 
 **2.3 Datos de Terceros:**
 
-Los datos de Clima y Elevación se obtienen de fuentes de terceros (por ejemplo, Google). No somos responsables de la disponibilidad, la precisión o la actualidad de estos datos externos.
+Los datos de clima y de altitud se obtienen de fuentes de terceros (por ejemplo, Google). Nosotros no somos responsables de la disponibilidad, la precisión ni la actualidad de esos datos externos.
 
-**2.4 Información inteligente e integraciones del sistema:**
-
-Las funciones que muestran eventos del sistema (como alarmas, temporizadores, eventos del calendario y el estado de Bluetooth) dependen de las API del sistema operativo Android y del comportamiento de aplicaciones de terceros (como las aplicaciones de reloj OEM). Debido a las variaciones en la forma en que los diferentes fabricantes de dispositivos (OEM) implementan los servicios en segundo plano y las notificaciones, no podemos garantizar una precisión, una puntualidad o una disponibilidad del 100 % de esta información en todos los dispositivos.
-
-## 3. Características premium (Pixel Compass+)
+## 3. Funciones Premium (Pixel Compass+)
 
 **3.1 Suscripciones y Licencias:**
 
-A las características de Pixel Compass+ se puede acceder a través de:
+El acceso a las funciones de Pixel Compass+ puede realizarse de la siguiente manera:
 
-* **Suscripciones:** Un pago recurrente (por ejemplo, Mensual) que se renueva automáticamente a menos que se cancele al menos 24 horas antes del final del período actual.
-* **Licencias de Legado:** Los usuarios que compraron una licencia "Vitalicia" o de una versión específica en el pasado conservan el acceso a las características definidas en el momento de la compra.
+- **Suscripciones:** Un pago recurrente (por ejemplo, mensual) que se renueva de forma automática a menos que se cancele al menos 24 horas antes del final del período vigente.
+- **Licencias Legadas:** Los usuarios que adquirieron en el pasado una licencia "Vitalicia" o de una versión específica conservan el acceso a las funciones definidas en el momento de la compra.
 
 **3.2 Facturación y Reembolsos:**
 
-* Todas las transacciones financieras son manejadas exclusivamente por la **Google Play Store**.
-* Los **Reembolsos** están sujetos a las políticas de reembolso estándar de Google Play.
-* **Cancelación:** Usted puede cancelar su suscripción en cualquier momento a través de la configuración de su Cuenta de Google Play.
+- Todas las transacciones financieras se gestionan exclusivamente a través de **Google Play**.
+- Los **reembolsos** están sujetos a las políticas estándar de reembolso de Google Play.
+- **Cancelación:** Puedes cancelar tu suscripción en cualquier momento desde los ajustes de tu Cuenta de Google en Google Play.
 
 **3.3 Disponibilidad:**
 
-Nos reservamos el derecho de cambiar, suspender o actualizar las características premium (como los diseños de los Widgets, las integraciones o las superposiciones de datos específicos) en cualquier momento.
+Nos reservamos el derecho de modificar, suspender o actualizar las funciones **premium** (como diseños de widgets o superposiciones específicas de datos) en cualquier momento.
 
 **3.4 Copia de Seguridad de Configuración (Pixel Compass+):**
 
-Para los usuarios con una suscripción activa a Pixel Compass+, la aplicación puede almacenar automáticamente una **copia de seguridad local de ciertas configuraciones personalizadas**, como los diseños de los widgets o las preferencias avanzadas de la interfaz de usuario (UI).
+Para los usuarios con una suscripción activa a Pixel Compass+, la aplicación puede guardar de forma automática una **copia de seguridad local de determinados ajustes de configuración personalizados**, como diseños de widgets o configuraciones avanzadas de la interfaz.
 
-Esta copia de seguridad existe únicamente para permitir la restauración de dichas configuraciones si el usuario renueva su suscripción mientras la aplicación permanece instalada en el mismo dispositivo.
+Esta copia de seguridad existe exclusivamente para permitir la restauración de dichos ajustes en caso de que el usuario renueve su suscripción mientras la aplicación permanece instalada en el mismo dispositivo.
 
-Si la aplicación se desinstala, estos datos de la copia de seguridad pueden perderse permanentemente.
-
-**3.5 Mensajes en la aplicación:**
-
-Al utilizar las características premium, usted acepta recibir mensajes transaccionales esenciales en la aplicación proporcionados por el sistema de facturación de Google Play (por ejemplo, alertas sobre problemas de pago, pausas en la suscripción o actualizaciones de estado) directamente en la interfaz de la aplicación.
+Si se desinstala la aplicación, estos datos de copia de seguridad pueden perderse de forma permanente.
 
 ## 4. Propiedad Intelectual
 
-El Servicio y su contenido original (incluyendo el código, los diseños únicos de los widgets y el diseño de la interfaz de usuario), las características y la funcionalidad son y seguirán siendo propiedad exclusiva del fertwbr y de sus licenciantes.
+El Servicio y su contenido original (incluido el código, los diseños exclusivos de widgets y el diseño de la interfaz), sus características y sus funciones son y seguirán siendo propiedad exclusiva de **fertwbr** y sus licenciantes.
 
 ## 5. Limitación de Responsabilidad
 
-En ningún caso el fertwbr será responsable de ningún daño indirecto, incidental, especial, consecuente o punitivo, incluyendo, sin limitación, la pérdida de datos, de uso, de fondo de comercio (goodwill) u otras pérdidas intangibles, que resulten de:
+En ningún caso **fertwbr** será responsable por daños indirectos, incidentales, especiales, consecuentes o punitivos, incluidos, entre otros, pérdida de datos, pérdida de uso, pérdida de fondo de comercio u otras pérdidas intangibles que resulten de:
 
-* Su acceso o uso o incapacidad para acceder o utilizar el Servicio;
-* Cualquier conducta o contenido de cualquier tercero en el Servicio;
-* Errores de navegación o de dirección que resulten de la dependencia del Servicio.
+- Tu acceso al Servicio, el uso del Servicio o tu incapacidad para acceder o utilizar el Servicio;
+- Cualquier conducta o contenido de terceros en el Servicio;
+- Errores de navegación o de dirección que resulten de confiar en el Servicio.
 
 ## 6. Ley Aplicable
 
-Estos Términos se regirán e interpretarán de acuerdo con las leyes de **Brasil**, sin tener en cuenta sus disposiciones sobre conflictos de leyes.
+Estos Términos se rigen por las leyes de **Brasil** y se interpretan de conformidad con ellas, sin perjuicio de sus disposiciones sobre conflicto de leyes.
 
-Esto incluye las regulaciones de protección digital aplicables, como la **Lei Geral de Proteção de Dados (LGPD)** y la **Lei nº 15.211/2025**, comúnmente conocida como **"ECA Digital"**, la cual amplía los principios de protección del **Estatuto da Criança e do Adolescente (ECA)** brasileño a los servicios digitales y a las plataformas en línea.
+Esto incluye normativas aplicables de protección digital, como la **Lei Geral de Proteção de Dados (LGPD)** y la **Lei nº 15.211/2025**, conocida comúnmente como **"ECA Digital"**, que extiende los principios de protección del **Estatuto da Criança e do Adolescente (ECA)** brasileño a los servicios digitales y las plataformas en línea.
 
-Pixel Compass está diseñado para cumplir con estas regulaciones minimizando la recopilación de datos, evitando el seguimiento del comportamiento y procesando la mayor parte de los datos técnicos localmente en el dispositivo del usuario siempre que sea posible.
+Pixel Compass está diseñado para cumplir con estas normativas al minimizar la recopilación de datos, evitar el seguimiento conductual y procesar la mayoría de los datos técnicos de forma local en el dispositivo del usuario siempre que sea posible.
 
 ## 7. Seguridad Digital y Protección de Menores
 
-De acuerdo con las regulaciones brasileñas de seguridad digital, incluyendo el **ECA Digital (Lei nº 15.211/2025)**, adoptamos principios de diseño destinados a reducir la exposición de los datos y a prevenir las prácticas digitales manipulativas.
+De conformidad con las normativas brasileñas de protección digital, incluido el **ECA Digital (Lei nº 15.211/2025)**, aplicamos principios de diseño orientados a reducir la exposición de datos y prevenir prácticas digitales manipuladoras.
 
 Pixel Compass:
 
-* **No** realiza la elaboración de perfiles de comportamiento de los usuarios.
-* **No** rastrea la actividad del usuario entre aplicaciones o servicios.
-* **No** utiliza identificadores de publicidad ni sistemas de publicidad dirigida.
-* **No** intenta influir en el comportamiento del usuario a través de mecanismos de manipulación de la interacción.
+- **No** realiza elaboración de perfiles conductuales de usuarios.
+- **No** rastrea la actividad del usuario entre aplicaciones ni entre servicios.
+- **No** utiliza identificadores publicitarios ni sistemas de publicidad dirigida.
+- **No** intenta influir en el comportamiento del usuario mediante mecanismos de manipulación de la participación.
 
-La aplicación está diseñada principalmente como una **herramienta de utilidad técnica**, y su funcionalidad depende de los sensores del dispositivo en lugar de los datos de comportamiento del usuario.
+La aplicación está concebida principalmente como una **herramienta utilitaria técnica**, y su funcionalidad se basa en los sensores del dispositivo y no en los datos conductuales de los usuarios.
 
 ## 8. Cambios
 
-Nos reservamos el derecho, a nuestra entera discreción, de modificar o reemplazar estos Términos en cualquier momento. Si una revisión es material, intentaremos proporcionar un aviso con al menos 30 días de antelación a través de la Aplicación o de nuestra lista en la tienda antes de que entren en vigor los nuevos términos. Lo que constituye un cambio material se determinará a nuestra entera discreción.
+Nos reservamos el derecho de modificar o sustituir estos Términos, a nuestro exclusivo criterio, en cualquier momento. Cuando una revisión sea importante, procuraremos ofrecer un aviso con al menos 30 días de antelación a través de la aplicación o de nuestra ficha en la tienda antes de que entren en vigor los nuevos términos. Lo que constituya un cambio importante se determinará a nuestro exclusivo criterio.
 
-## 9. Contáctenos
+## 9. Contáctanos
 
-Si tiene alguna pregunta sobre estos Términos, por favor contáctenos en:
+Si tienes preguntas sobre estos Términos, contáctanos en:
 
 **[contact@fertwbr.com](mailto:contact@fertwbr.com)**
