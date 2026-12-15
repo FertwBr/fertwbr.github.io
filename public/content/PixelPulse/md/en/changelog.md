@@ -1,7 +1,36 @@
 # Version History
 Track the evolution of Pixel Pulse. Here you'll find a detailed log of new features, improvements, and fixes for each version.
 
-### Version 1.26.0
+## Version 1.26.1
+*(Released December 15, 2026)*
+
+Version 1.26.1 focuses on rock-solid reliability, smoother visual performance, and a more resilient offline experience across both your phone and watch. By moving app verification to an instant, offline-first architecture, we have eliminated false lockouts caused by spotty connections or out-of-sync device clocks while keeping your app secure.
+
+Alongside these under-the-hood security upgrades, this release brings refined Material 3 polish to Wear OS, smoother skeleton loading animations on mobile, and smarter startup navigation so you can get straight to your compass without interruption.
+
+#### 📱 Phone
+
+*   **Core & Architecture:** Smarter, offline-first verification and smoother rendering foundations.
+    *   **Offline App Signature Verification:** Replaced cloud-dependent UI lockouts with instant, local APK signature verification on startup. Tampered installations are still blocked immediately, while legitimate users offline or on unstable networks are never falsely locked out of the app or their cached Plus features.
+    *   **Clock Skew Detection & Recovery:** Unified verification state handling to gracefully detect device clock mismatches without wiping cached licenses, providing clear guidance and quick access to system date and time settings when a sync issue is detected.
+    *   **Hardware-Efficient Shimmer Engine:** Rebuilt loading shimmer animations using draw-phase rendering with customizable easing curves and multi-color gradients. This eliminates unnecessary layout recompositions, making loading placeholders noticeably smoother across the features carousel, purchase footer, and license cards.
+
+*   **UI & UX Polish:** Cleaner localization and smarter interactions for your plan details.
+    *   **License Card Refinements:** Replaced remaining hardcoded labels on the Flippable License Card with fully localized text and disabled clipboard copy interactions when an order ID is unavailable to prevent empty copies.
+
+#### ⌚ Wear OS
+
+*   **Core & Architecture:** Smarter, offline-first verification and more predictable startup navigation.
+    *   **Offline App Signature Verification:** Replaced cloud-dependent UI lockouts with instant, local APK signature verification on startup. Tampered installations are still blocked immediately, while legitimate users offline or on unstable networks are never falsely locked out of the app or their cached Plus features.
+    *   **Clock Skew Detection & Recovery:** Unified verification state handling to gracefully detect device clock mismatches without wiping cached licenses, providing clear guidance and quick access to system date and time settings when a sync issue is detected.
+    *   **Sequenced Startup Gates:** Coordinated app verification, runtime permissions, onboarding, and policy checks into a reliable startup sequence. Subscription and policy screens now wait for active gates to clear before navigating, preventing overlapping prompts.
+    *   **Persistent Permission Preferences:** Permission rationale dismissals are now saved persistently across sessions so dismissed prompts do not repeatedly reappear, while keeping onboarding completion cleanly separated from legal policy checks.
+
+*   **UI & UX Polish:** Modernized Wear Compose Material 3 visuals and bezel-safe typography.
+    *   **Material 3 Policy Screen:** Migrated the Wear OS policy screen to Wear Compose Material 3, introducing expressive tonal buttons, updated typography, and stabilized list layouts for smoother scrolling on round displays.
+    *   **Bezel-Safe Error Layouts:** Upgraded the verification error screen with circular safe-area insets and dynamic text scaling. The layout now adapts automatically across multiple tiers so text clears the top clock and bottom page indicator without clipping or truncating, even at maximum system font sizes.
+
+## Version 1.26.0
 *(Released December 10, 2026)*
 
 Welcome to **Version 1.26.0**! This landmark release brings major upgrades to speed, storage, reliability, and the **Pixel Pulse+** experience across both Phone and Wear OS. The app is now **up to 40% smaller** and **up to 30% faster**, while introducing smart auto-expiring notifications and seamless Plus settings restoration.
@@ -48,7 +77,7 @@ Under the hood, we have completely modernized our security and background monito
   * **Hardened Data & Log Stability:** Added automatic corruption recovery for saved preferences and strict size caps on internal debug logs to prevent memory issues and ensure long-term stability.
 
 
-### Version 1.26.0 Release Candidate 1
+## Version 1.26.0 Release Candidate 1
 *(Released November 25, 2026)*
 
 Welcome to **Version 1.26.0 Release Candidate 1**! This release candidate focuses heavily on under-the-hood performance engineering, resilient 24-hour background monitoring, and build architecture standardization across both mobile and Wear OS.
@@ -82,7 +111,7 @@ The highlight of this update is the introduction of **Baseline Profiles** and **
   * **Automated 24h Coverage Recovery:** Enhanced `ContinuousMonitoringService` to probe microphone availability at the start of each cycle and run a bounded exponential backoff loop (15s, 30s, 60s), ensuring monitoring automatically resumes as soon as the microphone is released without leaving gaps in 24-hour exposure coverage.
   * **Safe `START_STICKY` Service Recreation:** Hardened `ContinuousMonitoringService` to safely handle null intents during OS-triggered `START_STICKY` recreations. The service now cancels stale restart prompts upon a successful start and proactively prompts the user if foreground service promotion is denied by the system.
 
-### Version 1.26.0 Beta 4
+## Version 1.26.0 Beta 4
 *(Released November 15, 2026)*
 
 Version 1.26.0 Beta 4 is a deep under-the-hood engineering release focused on architectural modularity, aggressive APK size reduction, and runtime stability across both Phone and Wear OS. By decomposing the monolithic preferences layer into domain-scoped repositories, switching native C++ linking to static STL, and enforcing strict resource shrinking and cache caps, this update lays a leaner, faster, and more resilient foundation for the upcoming stable release.
