@@ -1,6 +1,17 @@
 # Version History
 Track the evolution of Pixel Pulse. Here you'll find a detailed log of new features, improvements, and fixes for each version.
 
+## Version 1.26.2
+*(Released December 16, 2026)*
+
+Version 1.26.2 is a focused maintenance and polish update designed to refine the user interface and ensure every screen looks and behaves as intended. By resolving layout inconsistencies on permission prompts and correcting missing descriptive text in the backup settings, this release delivers a cleaner, more reliable day-to-day experience.
+
+#### 📱 Phone
+
+* **Fixes & Stability:** Targeted visual and resource fixes that eliminate interface clutter and ensure accurate descriptions across key screens.
+  * **Clean Permission Screen Layout:** Eliminated a visual bug that caused a duplicate top bar to appear on the Permission Denied screen. By removing the redundant nested container and allowing the main meter screen to manage top bar layout and spacing directly, the permission prompt now renders cleanly with properly aligned padding.
+  * **Export Backup Subtitle Restoration:** Corrected a string resource naming mismatch in Settings so the export backup option displays its intended descriptive subtitle, giving you clear guidance when backing up your data.
+
 ## Version 1.26.1
 *(Released December 15, 2026)*
 
