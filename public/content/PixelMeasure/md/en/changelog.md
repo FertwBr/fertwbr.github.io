@@ -1,7 +1,7 @@
 # Version History
 Track the evolution of Pixel Measure. Here you'll find a detailed log of new features, improvements, and fixes for each version.
 
-### Version 1.0.0 Alpha 3
+## Version 1.0.0 Alpha 3
 *(Released December 23, 2026)*
 
 This milestone alpha release transforms Pixel Measure into a complete end-to-end 3D measurement workspace. Under the hood, we built a fault-tolerant Room database and atomic 3D geometry persistence engine, migrated the History tab into a full-featured **Saved** library with an interactive 360° 3D Orbit Viewer and photo projection engine, and launched a two-step **Export & Share Studio** capable of rendering Material 3 Expressive poster cards with embedded QR codes.
