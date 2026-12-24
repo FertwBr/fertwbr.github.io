@@ -1,6 +1,47 @@
 # Version History
 Track the evolution of Pixel Compass. Here you'll find a detailed log of new features, improvements, and fixes for each version.
 
+## Version 2.1.0
+*(Released December 30, 2026)*
+
+Pixel Compass 2.1.0 refines the 2.0 experience with a fresh wave of Material 3 Expressive polish, the debut of the new **Amber** color theme across both Phone and Wear OS, smarter winter weather intelligence, and major reliability upgrades to Pixel Compass+ billing and entitlement handling.
+
+From fluid staggered animations and jump-free loading transitions to snow-accurate weather alerts and resilient offline subscription protection, this release focuses on making every daily interaction feel smoother, smarter, and effortlessly dependable across your devices.
+
+#### 📱 Phone
+
+* **New Additions**: Expanding your personalization palette and companion app discovery.
+  * **New Amber Theme**: Introduces the warm, vibrant **Amber** theme to the color selector, crafted with full Material 3 tonal palettes for both light and dark modes.
+  * **Expanded Free Theme Tier**: Both **System (Dynamic Color)** and **Pixel Blue** are now included as permanent free-tier themes, preserved cleanly without being reset or overwritten during plan changes or settings backups.
+  * **Companion App Discovery & Detail Sheets**: Adds full-bleed promotional banners and rich modal detail sheets in Settings to explore companion apps like Pixel Pulse and the Pixel Measure closed beta—complete with custom branding, feature highlights, and screenshot previews.
+* **UI & UX Polish**: Smoother motion, expressive loading states, and rock-solid layouts across every screen size.
+  * **Expressive Loading & In-Slot Compass Shimmer**: Separates initial screen loading (now powered by a Material 3 Expressive loading indicator) from the compass shimmer skeleton. The shimmer now crossfades seamlessly inside the exact compass bounds across compact, expanded, tabletop, compass-only, and onboarding layouts—backed by smarter sensor-readiness detection to eliminate layout jumps.
+  * **Staggered Settings Animations**: Settings categories now glide into view with a subtle, sequential pop-in and fade entrance when the screen first loads, playing once cleanly without re-triggering during scrolling or screen updates.
+  * **Fluid Wallpaper Preview Transitions**: Enhances wallpaper configuration previews with coordinated Material 3 Expressive progress indicators, spring-driven scale and fade reveals for single and split views, and smarter dynamic fallback gradients that match chromatic themes cleanly.
+  * **Uniform Highlight Banners**: Locks Settings highlight banner cards to a consistent, font-scale-aware height to prevent layout shifts during auto-scrolling, and routes Wear OS and beta promotions to informative detail sheets instead of abruptly opening external links.
+* **Core & Architecture**: Upgrading visual foundations and localization quality under the hood.
+  * **Full Material 3 Color Scheme Engine**: Consolidates the app's color system into structured Material 3 color schemes with complete surface container roles, delivering sharper contrast and more cohesive tonal depth throughout the interface.
+  * **Global Localization Expansion**: Adds full translations across supported languages for the new Amber theme, wallpaper previews, image loading accessibility states, and Pixel Measure highlights, while fixing apostrophe formatting across French, Canadian French, Italian, and Turkish string resources.
+* **Fixes & Stability**: Smarter winter weather logic, bulletproofing Pixel Compass+ access, and eliminating background edge cases.
+  * **Winter-Accurate Snow Alerts & Trend Insights**: Fixes an issue where precipitation notifications and trend insights displayed rain-specific copy during snowfall. Snow and ice conditions now trigger dedicated snow alerts, snow-clearing insights, and heavy snow warnings—preventing false hydroplaning alerts and properly clearing obsolete snow alerts when precipitation probability drops to 0%.
+  * **Resilient Pixel Compass+ Entitlement Protection**: Hardens purchase verification so temporary network hiccups, clock skew, or partial Play Billing query failures never revoke cached Pixel Compass+ access or active authentication tokens, requiring both one-time and subscription checks to succeed before updating entitlement state.
+  * **Clearer Purchase Restoration Feedback**: Transient backend or verification issues during purchase restoration now display accurate network or verification error messages instead of generic unknown errors, supported by improved diagnostic logging.
+  * **Startup Weather Policy Synchronization**: Fixes a startup race condition by validating persisted Pixel Compass+ credentials immediately at launch, ensuring subscribers receive their proper weather fetch policy right away.
+  * **What's New Scroll Animation Fix**: Eliminates blank gaps when scrolling quickly through the What's New screen by dynamically resolving entrance delays so newly visible cards animate immediately.
+  * **Installed App Banner Detection**: Adds Android 11+ package visibility support and modern package checks so companion app banners accurately detect already-installed apps and stay out of your way.
+  * **Legacy Background Worker Cleanup**: Automatically clears orphaned v1.x widget background tasks during startup maintenance, preventing recurring background errors.
+
+#### ⌚ Wear OS
+
+* **New Additions**: Bringing fresh visual customization directly to your wrist.
+  * **New Amber Theme**: Introduces the warm, vibrant **Amber** color theme to Wear OS, tailored with high-contrast Material 3 tones for smartwatch displays.
+* **Core & Architecture**: Modernizing the Wear OS theming engine for richer depth and smoother performance.
+  * **Full Material 3 Color Scheme Engine**: Upgrades the Wear OS theme system to pre-allocated Material 3 color schemes with complete surface container and dim roles, delivering more refined contrast and faster theme resolution across the watch interface.
+  * **Optimized Theme Selection**: Derives theme palette previews directly from the new color schemes and optimizes list scrolling performance in the theme picker.
+* **Fixes & Stability**: Refining winter weather intelligence and visual accuracy on your smartwatch.
+  * **Winter-Accurate Snow Alerts & Trend Insights**: Fixes an issue where precipitation notifications and trend insights displayed rain-specific copy during snowfall. Snow and ice conditions now trigger dedicated snow alerts, snow-clearing insights, and heavy snow warnings—preventing false hydroplaning alerts and properly clearing obsolete snow alerts when precipitation probability drops to 0%.
+  * **Teal Theme Contrast Refinement**: Corrects the dark primary container tone for the Teal theme to improve visual balance and legibility on Wear OS screens.
+
 ## Version 2.0.0
 *(Released December 25, 2026)*
 
