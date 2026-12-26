@@ -1,6 +1,51 @@
 # Version History
 Track the evolution of Pixel Pulse. Here you'll find a detailed log of new features, improvements, and fixes for each version.
 
+## Version 1.26.3
+*(Released December 26, 2026)*
+
+Pixel Pulse 1.26.3 brings a fresh wave of personalization and Material 3 Expressive polish across both Phone and Wear OS, introducing the new **Amber** and **Night Vision** color themes, unlocking **Emerald** for all users, and refining companion app discovery and foldable layouts.
+
+Under the hood, this update delivers major reliability upgrades—preventing false-positive monitoring alerts during Wear OS Deep Sleep, silencing repetitive restart notifications, and hardening Pixel Pulse+ billing and purchase restoration so your experience stays smooth and dependable every day.
+
+#### 📱 Phone
+
+- **New Additions**: Expanding your personalization palette and companion app discovery.
+  - **New Amber & Night Vision Themes**: Introduces two new color themes to the selector—the warm, vibrant **Amber** palette and the dedicated **Night Vision** (red-light) theme engineered with strict red-channel dark surfaces to preserve night vision in dark environments.
+  - **Expanded Free Theme Tier**: Both **System (Dynamic Color)** and **Emerald** are now permanently available on the free tier, preserved cleanly without being reset or overwritten during plan changes or settings backups.
+  - **Companion App Discovery & Detail Sheets**: Adds full-bleed promotional banners and configurable modal detail sheets in Settings to explore companion apps like the Pixel Measure AR closed beta—complete with branding, feature highlights, screenshot previews, and smart installed-app detection so already-installed apps stay out of your way.
+
+- **UI & UX Polish**: Expressive dialogs, smoother motion, and responsive layouts tailored for every screen size.
+  - **Material 3 Expressive Restart Monitoring Dialog**: Redesigns the Restart Monitoring prompt with a modern rounded card layout, a circular icon badge, full-width expressive action buttons, and tactile haptic feedback on dismissal.
+  - **Foldable & Landscape What's New Cards**: Introduces responsive feature cards in the What's New screen that adapt seamlessly between compact horizontal rows and two-column split layouts on foldables and landscape displays.
+  - **Staggered Settings Animations**: Settings sections now glide into view with a subtle, sequential pop-in and fade entrance on initial load, backed by lifecycle-aware state collection and smarter ViewModel reuse for smoother performance.
+  - **Uniform Highlight Banners**: Locks Settings highlight banner cards to a consistent height to eliminate visual jumps and layout shifts during auto-scrolling.
+
+- **Core & Architecture**: Upgrading visual foundations and expanding global localization.
+  - **Full Material 3 Color Scheme Engine**: Consolidates the app's color system into structured Material 3 color schemes with complete surface container elevation roles and centralized theme resolution, delivering sharper contrast and cohesive tonal depth across light and dark modes.
+  - **Global Localization Expansion**: Adds translations across 29 locales for the new Amber and Night Vision themes, the Pixel Measure beta banner, order ID copy confirmations, and browser error messages.
+
+- **Fixes & Stability**: Smarter background monitoring health checks, bulletproofing Pixel Pulse+ access, and smoother scrolling.
+  - **Smarter Background Service Health Checks & Quieter Prompts**: Replaces the fixed 30-minute heartbeat threshold with a dynamic, interval- and device-aware threshold to prevent healthy continuous monitoring services from being falsely flagged as stopped during Wear OS Deep Sleep or longer intervals. Fresh heartbeats are now recorded at startup and while waiting for another foreground app to release the microphone, and active reactivation prompts no longer re-trigger vibrations or sound alerts during periodic checks.
+  - **Resilient Pixel Pulse+ Entitlement Protection**: Hardens purchase verification so temporary Play Billing query failures or transient backend hiccups never revoke cached Pixel Pulse+ access or active authentication tokens, while resolving a rare deadlock during purchase acknowledgement and adding diagnostic logging.
+  - **Clearer Purchase Restoration & Network Feedback**: Accurately detects wrapped connectivity failures and device clock skew during purchase restoration, displaying specific network or verification error messages instead of generic unknown errors.
+  - **What's New Scroll Animation Fix**: Eliminates blank gaps when scrolling quickly through the What's New screen by dynamically calculating scroll-aware entrance delays so newly visible cards appear immediately.
+
+#### ⌚ Wear OS
+
+- **New Additions**: Bringing fresh visual customization directly to your smartwatch.
+  - **New Amber & Night Vision Themes**: Introduces the warm **Amber** and low-light **Night Vision** color themes to Wear OS, crafted with high-contrast Material 3 palettes optimized for smartwatch displays.
+
+- **UI & UX Polish**: Clearer reactivation guidance crafted with Wear Compose Material 3.
+  - **Redesigned Service Reactivation Screen**: Rebuilds the service reactivation prompt using Wear Compose Material 3 layouts, featuring a circular restart icon badge, clearer sound exposure monitoring copy, improved vertical rhythm, and an explicit "Resume" edge button label for instant clarity.
+
+- **Core & Architecture**: Modernizing the Wear OS theming engine across the app and watch widgets.
+  - **Full Material 3 Color Scheme Engine**: Upgrades Wear OS theming to dedicated Material 3 color schemes with centralized resolution, deriving theme picker previews directly from the new schemes and optimizing list scrolling performance.
+  - **Unified Widget & Tile Theming**: Migrates the Current dB, Last 24h, and Noise Budget watch widgets to the new `EmeraldWearColorScheme` with standardized dynamic color fallback handling and consistent surface container backgrounds.
+
+- **Fixes & Stability**: Eliminating false-positive monitoring alerts during watch sleep states.
+  - **Smarter Background Service Health Checks & Quieter Prompts**: Replaces the fixed 30-minute heartbeat threshold with a dynamic, interval- and device-aware threshold to prevent healthy continuous monitoring services from being falsely flagged as stopped during Wear OS Deep Sleep or longer intervals. Fresh heartbeats are now recorded at startup and while waiting for another foreground app to release the microphone, and active reactivation prompts no longer re-trigger vibrations or sound alerts during periodic checks.
+
 ## Version 1.26.2
 *(Released December 16, 2026)*
 
