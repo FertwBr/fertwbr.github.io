@@ -1,6 +1,57 @@
 # Version History
 Track the evolution of Pixel Pulse. Here you'll find a detailed log of new features, improvements, and fixes for each version.
 
+## Version 1.27.0 Beta 1
+*(Released January 1, 2027)*
+
+Pixel Pulse 1.27.0 Beta 1 delivers a major cross-platform upgrade centered on session tagging, bidirectional Phone and Wear OS synchronization, and Material 3 Expressive UI refinements. Across the meter, history, exposure, and export surfaces, this release introduces a shared Room v9 tagging schema, expressive saving and sharing sheets, high-DPI poster rendering, and zero-allocation visualizer improvements.
+
+Under the hood, this beta also modernizes core storage and animation infrastructure with adaptive SI unit formatting, O(log N) binary-search deletion impact checks, cached GPU wave shaders, and `DrawModifierNode`-backed shimmer skeletons.
+
+#### 📱 Phone
+
+- **New Additions**: Major session organization, tagging, and high-DPI export capabilities.
+  - **Session Tags & Shared Catalog**: Added a shared `SessionPresetTag` catalog (Home, Work, Sleep, Commute, Concert, Outdoors) with `SessionTagSelectorComponents`, `EditSessionTagsDialog`, and `BatchEditSessionTagsDialog` supporting 3-state batch editing, custom tag management, and bidirectional Phone/Wear OS sync for tag, favorite, and rename mutations.
+  - **Expressive Two-Step Session Export & Posters**: Replaced legacy export dialogs and image handlers with `ShareSessionBottomSheet` (`ShareSessionConfigureStep` and `ShareSessionPreviewStep`), introducing `SessionExportDispatcher` and a Canvas-based poster engine (`SessionPosterRenderer`, `PosterChartRenderer`, `PosterHeaderRenderer`) that renders 1440px posters across Editorial Summary, Studio Waveform, Acoustic Data, and Story Minimal styles with smooth Bezier curves, 85 dB safety thresholds, and zero-dependency `QrCodeEncoder` badges.
+  - **Save Session Bottom Sheet**: Replaced `SaveSessionDialog` with `SaveSessionBottomSheet`, featuring a trimmed waveform preview, editable title, inline preset/custom tag management, dynamic footprint estimates, and an inverse `MeterSnackbarHost` confirmation.
+  - **Fluid & Dynamic Wave Background Visualizers**: Enabled `FluidWaveVisualizer` and `DynamicWaveVisualizer` inside `MeterBackgroundVisualizer` with `BlendEffectBackground`, and restored the visualizer style `CarouselSelector` in `CustomizationSettingsContent`.
+- **UI & UX Polish**: Expressive controls, redesigned history cards, and structural skeleton loading.
+  - **Adaptive Meter Controls & Save Action**: Added `rememberExpressiveInteractionState` for latched press/squish morphing, surfaced a responsive Save action in `MeterButtons` (compact circle on narrow screens, pill on expanded/foldable layouts), and unlocked `MeterActionType.SAVE` for toolbar customization while updating default presets to include `THEME`.
+  - **MeterToolbarEditor Redesign**: Extracted toolbar components to `ui.components.settings.toolbar`, added decoupled `ToolbarDragDropState` drag-and-drop with hysteresis and corner removal badges, and aligned `CarouselSelector` corner shapes.
+  - **History Cards & Filtering**: Redesigned `SessionItem` with dynamic corner radii, sliding selection badges, tabular acoustic readouts, unboxed `MinimalWaveformChart` trimming, and single-line tag rows; upgraded `HistoryContextualAppBar` and `HistoryFilterBar` with 4 sort modes, quick filter + tag checkboxes, and removable tag chips.
+  - **Shimmer Skeletons & Crossfades**: Added `HistoryLoadingState` and conditional `ExposureLoadingState` shimmer skeletons (gated on Plus and active monitoring), plus `AnimatedContent` crossfades for loading, empty, and content states.
+  - **Session Player & Header Refinements**: Smoothed `ZoomableWaveform` with quadratic Bezier curves, converted playback metadata to tonal pills, added `navigationBarsPadding()`, and unified History top/status bar color transitions via a hoisted `LazyListState`.
+- **Core & Architecture**: Non-destructive database migration, modularized screens, and SI storage accounting.
+  - **Room v9 Migration & Repository Hardening**: Added non-destructive `MIGRATION_8_9` with `tags` column and list `TypeConverters`, DAO queries resetting `lastSyncedTimestamp` for peer propagation, and `CancellationException`-safe `executeIoSafely` in `SessionRepository`.
+  - **SI Storage Formatters & Byte Tracking**: Added `CountingInputStream`/`CountingOutputStream` in `BackupCore` for encrypted backup sizes, `StorageFormatters.kt` (`formatStorageSize`) with rollover protection, and Room footprint estimators (`estimateSessionSizeBytes`, `estimateExposureEntriesSizeBytes`).
+  - **History Modularization**: Split `HistoryListLayout.kt` into `HistoryExpandedLayout`, `HistoryGroupedList`, `HistoryListContent`, and `HistoryListScaffold`, extracted `HistoryFilterBottomSheet.kt`, and moved state models into `HistoryUiState.kt`.
+  - **Off-Main-Thread Pipelines**: Moved `HistoryViewModel` section grouping, tag extraction, and contextual date formatting to `Dispatchers.Default`.
+- **Improvements & Performance**: Zero-allocation rendering and exact impact calculations.
+  - **Binary-Search Deletion Impact**: Exposed sorted `allTimestamps` in `ExposureDaysState.Success` and replaced duration math in `DeleteByPeriodScreen` with O(log N) binary search bounds (`findLowerBoundIndex`, `findUpperBoundIndex`).
+  - **Shimmer & Wave Rendering**: Migrated `shimmerEffect` to a `DrawModifierNode` (`ShimmerModifierElement`/`ShimmerModifierNode`), added zero-allocation `FluidWaveBuffers` and `PhoneFluidBrushCache` for phone wave rendering, and updated storage strings for dynamic unit formatting.
+- **Fixes & Stability**: Targeted bug fixes across dialogs, layouts, and resources.
+  - **DeleteConfirmationDialog & Plurals**: Added `isPermanent` mode (recycle bin vs. irreversible delete), cumulative multi-session size estimates, and `pluralStringResource` localization.
+  - **Saved List & Meter Labels**: Kept `SavedSearchBar` and `SavedFilterBar` mounted during loading to prevent layout jumps, added a dedicated `button_save` string, and fixed the duplicate `HearingHealthViewModel.kt.kt` filename.
+
+#### ⌚ Wear OS
+
+- **New Additions**: Watch-native tagging, batch editing, and automatic phone sync.
+  - **Session Tagging & Sync**: Added `WearSessionTagsOverlay` combining shared `SessionPresetTag` presets with synced phone tags, exposed `allAvailableTags` and `toggleTag` on `WearSessionDetailViewModel`, and enabled automatic sync for tag, favorite, rename, and delete edits.
+  - **Batch Tag Editing**: Added `toggleTagForSelected` and `selectedCommonTags` in `WearHistoryViewModel` with a batch Edit Tags action in `SelectionBottomPanel`.
+  - **History Filtering**: Added `WearHistoryFilter` and multi-tag filtering off the main thread, plus `WearHistoryFilterOverlay` for Favorites, Watch, Phone, Live Monitoring, and synced tags.
+- **UI & UX Polish**: Circular-display card redesigns and pinned edge actions.
+  - **3-Row HistorySessionItem**: Redesigned cards with tabular numerals (`tnum`), dynamic `DecibelLevel.getInterpolatedColor()` accents, animated selection indicators, and inline primary tag pills with `+N` overflow badges.
+  - **SaveSessionScreen & Filter Bar**: Pinned the primary Save action to a Wear Material 3 `EdgeButton` with scaffold clearance, grouped Resume/Tags/Discard into a 3-button row, and moved Filters into a scroll-aware bottom overlay panel alongside `BulkSyncButton`.
+- **Core & Architecture**: Shared persistence and verification alignment.
+  - **Room v9 Migration & Repository Hardening**: Added non-destructive `MIGRATION_8_9` with `tags` column and list `TypeConverters`, DAO queries resetting `lastSyncedTimestamp` for peer propagation, and `CancellationException`-safe `executeIoSafely` in `SessionRepository`.
+  - **SI Storage Formatters & Byte Tracking**: Added `CountingInputStream`/`CountingOutputStream` in `BackupCore` for encrypted backup sizes, `StorageFormatters.kt` (`formatStorageSize`) with rollover protection, and Room footprint estimators (`estimateSessionSizeBytes`, `estimateExposureEntriesSizeBytes`).
+  - **Verification Alignment**: Delegated `WearMainViewModel.isAppVerified` to `AppVerificationStateHolder` for offline APK SHA-256 signature validation with automatic debug bypass.
+- **Improvements & Performance**: Smoother motion and cached shaders.
+  - **DynamicWaveVisualizer Optimization**: Added `DynamicWaveBuffers` and `DynamicWaveBrushCache` to eliminate per-frame shader allocations and smooth history envelopes with quadratic Bezier splines while preserving Wear OS orbiting glow spheres.
+- **Fixes & Stability**: Input responsiveness and localization fixes.
+  - **Theme String Mismatch**: Fixed swapped `theme_name_amber` ("Amber") and `theme_name_red_light` ("Night Vision") values in `strings.xml`.
+  - **Expressive Controls & Flicker**: Adopted `rememberExpressiveInteractionState` with `releaseDelayMillis = 0L` across `MeterControls`, `SessionPlayerScreen`, and `SaveSessionScreen`, preserved `lastPressDurationMillis` on releases, and kept `ActiveControls` mounted across `RECORDING` and `PAUSED` states.
+
 ## Version 1.26.3
 *(Released December 26, 2026)*
 
