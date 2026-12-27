@@ -1,96 +1,90 @@
-# Fernando Vaz | Software Engineer
+# Fernando Vaz | Portfolio & App Ecosystem Portal
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Cloudflare Pages](https://img.shields.io/badge/Cloudflare%20Pages-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlebard&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue)
-![Material Design 3](https://img.shields.io/badge/Material%20Design%203-7555fa?style=for-the-badge&logo=materialdesign&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer%20Motion-111827?style=for-the-badge&logo=framer&logoColor=0055FF)
+![Material Design 3](https://img.shields.io/badge/Material%203%20Expressive-7555FA?style=for-the-badge&logo=materialdesign&logoColor=white)
 
-This repository contains the source code for my professional portfolio and the official landing pages for my mobile application suite. It is designed to showcase my technical proficiency in front-end architecture, UI/UX implementation, full-stack automation, and modern web performance.
+Source code for my personal portfolio and the unified web ecosystem powering **Pixel Compass**, **Pixel Pulse**, **Pixel Measure**, and **Gemini Expressive** — currently running **v4.5.0** on Cloudflare Pages.
 
-**🌐 Live at:** [fertwbr.com](https://fertwbr.com)
+**Live Portals:** [fertwbr.com](https://fertwbr.com) · [apps.fertwbr.com](https://apps.fertwbr.com) · [tools.fertwbr.com/geminiexpressive](https://tools.fertwbr.com/geminiexpressive)
 
-## 🎯 Purpose
+---
 
-This project is a personal showcase of my programming standards, architectural decisions, and design philosophy. It demonstrates:
-* **Advanced UI Engineering:** Implementation of Material Design 3 and dynamic tonal palettes.
-* **Complex State Management:** Orchestrating multi-language support, theme synchronization, and markdown content parsing.
-* **Performance & Motion:** High-performance animations and smooth-scrolling experiences.
-* **Tooling & Automation:** Creating custom scripts to automate localization workflows using AI.
+## Purpose
 
-## 🚀 Technical Highlights
+This repository serves as a production showcase of modern front-end architecture, edge-computed SEO, Material 3 Expressive design discipline, and AI-driven automation:
 
-### ☁️ Cloudflare Pages Migration & Hybrid Routing
-The site has moved from standard GitHub Pages to a **Cloudflare Pages** infrastructure to support advanced routing requirements:
-* **Domain Strategy:** Separation of concerns using `fertwbr.com` for the portfolio and `apps.fertwbr.com` for the application ecosystem.
-* **Legacy Compatibility:** A hybrid redirect chain ensures old `fertwbr.github.io` links (including case-sensitive paths like `/PixelCompass`) are seamlessly redirected to the new canonical domains via server-side rules.
-* **SPA Routing:** Full support for client-side routing with proper fallback handling for deep links.
+- **Material 3 Expressive Design System:** Strict flat tonal surface hierarchy (`surfaceContainerLowest` through `surfaceContainerHighest`), dynamic color extraction via `@material/material-color-utilities`, and adaptive navigation across mobile, tablet, and desktop.
+- **Multi-Domain Edge Architecture:** Single SPA codebase serving three distinct hostnames with Cloudflare Edge Middleware (`HTMLRewriter`), deterministic canonical URLs, and a serverless URL shortener.
+- **Zero-Overhead Multilingual Documentation:** Custom Markdown parsers paired with an incremental **Gemini API** translation pipeline maintaining docs across 6 languages.
+- **Full-Stack Serverless Tooling:** Custom Cloudflare Pages Functions powering live Google Play ratings and a 4-step Resend Support Wizard with Base64 attachments.
 
-### 🤖 AI-Driven Localization Pipeline
-To maintain documentation across **6 languages** without manual overhead, I engineered a custom build-time solution:
-* **Incremental Translation:** A Node.js script scans English changelogs and compares them against target languages using AST-like parsing.
-* **Gemini API Integration:** Utilizes the **Google Gemini 3 Flash** model to translate *only* missing version blocks, preserving Markdown structure and technical terminology.
-* **Smart Rate Limiting:** Implements a "save-as-you-go" strategy with delays to respect API quotas while ensuring data persistence.
+---
 
-### 💬 Serverless Feedback & Support API
-A fully custom, serverless feedback engine built from scratch (`/feedback`), designed to reduce friction and improve report quality:
-* **Cloudflare Functions & Resend:** Deployed a secure Cloudflare Pages Function that handles POST requests and interfaces with the **Resend API** to dispatch support tickets and localized auto-replies.
-* **Interactive Support Wizard:** A 4-step interactive flow that guides users through categorizing issues and securely attaching screenshots via Base64 encoding.
-* **Context-Aware & Drafts:** Detects the source app (Pixel Pulse vs. Compass), pre-fills context, and uses `localStorage` to auto-save user input, preventing data loss.
-* **Dynamic Email Theming:** Automated support emails feature responsive Light and Dark mode theming (`color-scheme`) to adapt to the user's email client.
+## Technical Highlights
 
-### 🎨 Dynamic Material Theming
-* **Real-time Generation:** Uses `@material/material-color-utilities` to generate accessible color schemes from a seed color.
-* **Global Persistence:** Theme preferences are saved globally and restored on reload.
-* **URL Control:** Supports query parameters (e.g., `?color=...`) to dynamically override the theme seed for sharing.
-* **Surface Logic:** Advanced calculation for surface colors and elevation overlays.
+### Multi-Domain Routing, Edge SEO & URL Shortener
+- **Domain Strategy:** Hostname-aware routing serving the portfolio at `fertwbr.com`, the Android & Wear OS app hub at `apps.fertwbr.com`, and browser tools at `tools.fertwbr.com`.
+- **Cloudflare Edge Middleware (`HTMLRewriter`):** Intercepts HTML responses at the edge to inject route-specific Open Graph tags, Twitter cards, `<title>`, and `theme-color` metadata for every product, changelog, and tool route.
+- **Built-in URL Shortener:** Dedicated Cloudflare Pages Function expanding compact share links (e.g., `/s/pc/c/...`, `/compass/beta`, `/pulse/beta`, `/measure/beta`) cleanly without redirect loops.
+- **Canonical & Legacy Safeguards:** Deterministic domain mapping for canonical tags, automatic `JSON-LD` (`SoftwareApplication` / `BrowserExtension`) structured data, static crawler fallbacks, and seamless redirects for legacy `fertwbr.github.io` URLs.
 
-### 🌍 Advanced Internationalization (i18n)
-* **Multi-Language:** Full support for **English, Portuguese, Spanish, German, Hindi, and Japanese**.
-* **Smart Language Detection:** Intelligent Timezone parsing to display geographically correct flags (via FlagCDN) and persistent "Auto" mode.
-* **Locale Management:** Scalable dictionary system with separate locale files, deep-merge fallback logic, and fully translated Material theme names.
+### Material 3 Expressive UI & Adaptive Navigation
+- **Unified Tonal Surfaces:** Migrated away from legacy glassmorphism and arbitrary radial glows to solid Material 3 Expressive tonal surfaces with consistent light/dark/auto mode persistence and URL seed overrides (`?color=...`).
+- **Responsive Navigation Suite:** Dedicated, Framer Motion–animated navigation per breakpoint — `TopBarDesktop` + collapsible `SidebarDesktop` (Drawer/Rail + dual-scroll right portal + dynamic footer offset), `NavbarTablet` (expanding search bar), and `NavbarMobile` (smart primary/secondary row grouping).
+- **Cinematic Scrollytelling & Media:** Pure CSS Pixel Phone & Pixel Watch device frames, scroll-driven animations via **Lenis**, and `IntersectionObserver`-driven autoplaying demo videos for browser extensions.
 
-### ⚡ UX & Performance
-* **Lenis Scroll:** Integration of `lenis` for smooth inertial scrolling.
-* **Cinematic Scrollytelling:** High-fidelity CSS-only device mocks (Pixel Phones & Watches) with scroll-driven animations and dynamic UI simulations inside the frames.
-* **Resilience:** Custom `ErrorBoundary` for graceful failures and `OfflineNotice` for network state feedback.
-* **Page Transitions:** Orchestrated exit/enter animations using `Framer Motion` and a reusable `PageTransition` component.
+### Secure Distribution (`/download`) & Early Access (`/beta`)
+- **Anti-APK Download Portals:** Dedicated localized `/download` views for Pixel Compass, Pixel Pulse, and Pixel Measure featuring latest stable release badges, dynamic hardware requirement checks (Magnetometer, Microphone, ARCore), and proactive warnings against modified third-party APKs.
+- **Dedicated Beta Hubs:** `BetaViewer` dynamically filters unstable releases (`alpha`, `beta`, `rc`) directly from Markdown changelogs with clear testing disclaimers and Play Store opt-in intents.
 
-### 📝 Markdown Content Engine
-The site features a custom-built engine to parse and render Markdown documentation directly:
-* **Full-Screen Routing:** Support for direct links to specific app updates (e.g., `.../changelog/:versionId`) rendering clean, full-screen article layouts.
-* **Platform Tags:** Automatically extracts and renders platform-specific badges (📱 Phone, ⌚ Wear OS) based on markdown section headers.
-* **Async Scroll Handling:** A custom `HashScrollHandler` ensures deep links work correctly even with asynchronous content loading.
+### Markdown Content Engine & Rich Email Sharing
+- **Modular Viewers & Parsers:** Dedicated parsers and viewers for Changelogs, Roadmaps (with rich text and responsive Markdown-to-card tables), Help & FAQ, Technical Overviews, Plus comparisons, Privacy Policies, and Terms of Use.
+- **Full-Screen Version Routing:** Direct shareable routes (`/changelog/:versionId`) with sequential Previous/Next navigation, platform badges (Phone / Wear OS / Web), and scrollable Table of Contents portals.
+- **Rich Email Sharing Engine:** Generates cross-client inline-styled HTML email embeds directly from Markdown release notes with smart topic extraction, plain-text clipboard fallback, and toast feedback.
 
-## 📱 Integrated App Ecosystem
+### Serverless APIs (`/api/feedback` & `/api/rating`)
+- **4-Step Support Wizard (`/feedback`):** Context-aware (`?source=`) wizard with `localStorage` draft persistence, client-side validation, Base64 screenshot attachments, and a Cloudflare Pages Function dispatching themed Light/Dark support tickets and localized auto-replies via the **Resend API**.
+- **Live Play Store Rating API (`/api/rating`):** Cached Cloudflare Pages Function fetching live star ratings and review counts for the `RatingBadge` component with offline fallbacks.
 
-The site hosts dedicated environments for my Android projects, featuring **Deep Linking** and **Google Play** integration:
+### AI-Driven Localization Pipeline (6 Languages)
+- **Supported Locales:** English (`en`), Portuguese (`pt`), Spanish (`es`), German (`de`), Hindi (`hi`), and Japanese (`ja`), with timezone-aware FlagCDN region mapping (`DynamicLanguageFlag`) and deep-merge English fallbacks.
+- **Incremental Gemini Translation:** Custom Node.js automation powered by the **Gemini API** that translates only missing changelog releases while preserving Markdown hierarchy and technical terminology, paired with an interactive `AutoTranslateBadge` letting readers toggle between translated and original English text.
 
-* **Pixel Pulse:** High-fidelity audio analysis and hearing health tools.
-* **Pixel Compass:** Premium navigation suite utilizing advanced sensor fusion.
-* **Smart Redirects:** Implemented logic (`RedirectToStore`) that attempts to open the installed Android app via Intent URL scheme and gracefully falls back to the Play Store.
+---
 
-## 🛠️ Tech Stack
+## Integrated Product Ecosystem
 
-* **Front-end:** React 18 (Vite)
-* **Hosting:** Cloudflare Pages (Functions/Middleware)
-* **Languages:** JavaScript (ES6+), Node.js (Automation Scripts)
-* **APIs:** Google Gemini API (`@google/generative-ai`), Resend API
-* **Design System:** Material Design 3 (M3)
-* **Animation:** Framer Motion
-* **Scrolling:** Lenis
-* **Routing:** React Router DOM v6
-* **Data Parsing:** Remark / Rehype / Gray-matter
+- **[Pixel Compass](https://apps.fertwbr.com/pixelcompass)** — Navigation, sensor fusion, AGSL Level, and Weather suite for Android & Wear OS.
+- **[Pixel Pulse](https://apps.fertwbr.com/pixelpulse)** — Acoustic health, WHO / ITU-T H.870 Noise Dose analytics, and session recorder for Android & Wear OS.
+- **[Pixel Measure](https://apps.fertwbr.com/pixelmeasure)** — ARCore spatial ruler with 3D extrusion, 360° model viewer, and poster exports for Android.
+- **[Gemini Expressive](https://tools.fertwbr.com/geminiexpressive)** — Material You browser extension for Chrome, Firefox, and Edge enhancing Google Gemini.
 
-## 📄 License & Intellectual Property
+---
+
+## Tech Stack
+
+| Layer | Technologies |
+| :--- | :--- |
+| **Front-end** | React 18, Vite, React Router DOM v6, Modular Semantic CSS |
+| **Design & Motion** | Material Design 3 (`@material/material-color-utilities`), Framer Motion, Lenis Scroll |
+| **Edge & Serverless** | Cloudflare Pages, Cloudflare Pages Functions, `HTMLRewriter` Middleware |
+| **APIs & Automation** | Google Gemini API (`@google/generative-ai`), Resend API, Node.js scripts |
+| **Content & Parsing** | `react-markdown`, `remark-gfm`, `rehype-raw`, `rehype-slug`, custom Markdown parsers |
+
+---
+
+## License & Intellectual Property
 
 Copyright © 2026 **Fernando Vaz Bela (fertwbr)**.
 
-The source code and design assets in this repository are **not** intended for redistribution, cloning, or commercial use. This project exists solely as a demonstration of professional skills. Please refer to the [LICENSE](LICENSE) file for more details.
+The source code and design assets in this repository are **not** intended for redistribution, cloning, or commercial use. This project exists solely as a portfolio and official web portal for the listed applications. See the [LICENSE](LICENSE) file for details.
 
 ---
 
 <p align="center">
-  Developed with precision by <b>Fernando Vaz</b>
+  Developed by <b>Fernando Vaz</b>
 </p>
