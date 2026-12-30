@@ -1,6 +1,32 @@
 # Version History
 Track the evolution of Pixel Compass. Here you'll find a detailed log of new features, improvements, and fixes for each version.
 
+## Version 2.1.1
+*(Released January 1, 2027)*
+
+Version 2.1.1 delivers a refined Material 3 Expressive overhaul to the floating toolbar customization experience alongside stronger subscription resilience for Pixel Compass Plus members.
+
+From smoother, flicker-free drag-and-drop editing to smarter protection against temporary verification hiccups, this update focuses on everyday polish, accessibility, and uninterrupted access to your tools.
+
+#### 📱 Phone
+
+- **UI & UX Polish**: A redesigned, more expressive toolbar customization experience with smoother interactions and improved accessibility.
+  - **Overhauled FAB Toolbar Editor**: Redesigned the toolbar editor with a horizontally scrollable centered dock, a dynamic animated inspection header, and a streamlined single-row bar for available action chips, making it faster and more intuitive to preview and customize your quick actions.
+  - **Flicker-Free Drag-and-Drop Reordering**: Introduced a dedicated drag-and-drop state manager that decouples slot reordering from layout recomposition, delivering fluid, responsive rearrangement without visual flicker.
+  - **Material 3 Expressive Action Controls**: Updated draggable toolbar items and available action chips with animated surface transitions, tap-to-inspect feedback, direct removal badges, and custom pill surfaces with clear active and disabled states.
+  - **Improved Accessibility**: Added descriptive accessibility labels for toolbar action removal controls to provide a clearer experience for screen reader users.
+- **Fixes & Stability**: Strengthened subscription continuity and backend diagnostics to prevent false interruptions for Plus subscribers.
+  - **Resilient Plus Entitlement Verification**: Prevented temporary App Check or Play Integrity verification failures from revoking active Pixel Compass Plus entitlements or showing false expiration notices when Google Play confirms an active purchase. Cached Plus access and offline verification remain intact, and the app can retry immediately once verification recovers.
+  - **Enhanced Backend Error Diagnostics**: Added structured logging for backend verification errors—including error codes and clock-skew detection—to help diagnose and resolve rare verification issues faster.
+- **Core & Architecture**: Streamlined internal settings components for cleaner organization and visual consistency.
+  - **Standardized Settings Components**: Consolidated settings UI components, previews, and toolbar editor modules into a unified architecture with shared list-item shape utilities, ensuring consistent styling and easier maintenance across the app.
+
+#### ⌚ Wear OS
+
+**Fixes & Stability**: Strengthened subscription continuity and backend diagnostics to prevent false interruptions for Plus subscribers.
+  - **Resilient Plus Entitlement Verification**: Prevented temporary App Check or Play Integrity verification failures from revoking active Pixel Compass Plus entitlements or showing false expiration notices when Google Play confirms an active purchase. Cached Plus access and offline verification remain intact, and the app can retry immediately once verification recovers.
+  - **Enhanced Backend Error Diagnostics**: Added structured logging for backend verification errors—including error codes and clock-skew detection—to help diagnose and resolve rare verification issues faster.
+
 ## Version 2.1.0
 *(Released December 30, 2026)*
 
